@@ -8,7 +8,23 @@ const XPAG_PAY_LINK_EXPRESS = (process.env.XPAG_PAY_LINK_EXPRESS || 'qbgPlK2l').
 const XPAG_ENV = (process.env.XPAG_ENV || 'production').toLowerCase();
 const XPAG_CLIENT_ID = process.env.XPAG_CLIENT_ID || '';
 const XPAG_CLIENT_SECRET = process.env.XPAG_CLIENT_SECRET || '';
+const XPAG_WEBHOOK_SECRET = process.env.XPAG_WEBHOOK_SECRET || '';
 const XPAG_AUTO_CONVERT_TO = (process.env.XPAG_AUTO_CONVERT_TO || 'BRL').trim().toUpperCase();
+
+const orderTrackingMap = new Map();
+
+function saveOrderTrackingContext(reference, ctx) {
+  if (!reference) return;
+  if (orderTrackingMap.size >= 500) {
+    const firstKey = orderTrackingMap.keys().next().value;
+    orderTrackingMap.delete(firstKey);
+  }
+  orderTrackingMap.set(String(reference), Object.assign({ savedAt: Date.now() }, ctx || {}));
+}
+
+function getOrderTrackingContext(reference) {
+  return reference ? (orderTrackingMap.get(String(reference)) || null) : null;
+}
 
 function getPayLinkCode(shippingMethod) {
   return shippingMethod === 'express' ? XPAG_PAY_LINK_EXPRESS : XPAG_PAY_LINK_STANDARD;
@@ -155,7 +171,7 @@ async function xpagRequest(method, path, payload = null, attempt = 0) {
   return { status: res.status, data };
 }
 
-function verifyWebhookSignature(rawBodyBuffer, signatureHeader, secret = XPAG_CLIENT_SECRET) {
+function verifyWebhookSignature(rawBodyBuffer, signatureHeader, secret = (XPAG_WEBHOOK_SECRET || XPAG_CLIENT_SECRET)) {
   if (!secret || !signatureHeader || !rawBodyBuffer) return false;
   const expected = crypto.createHmac('sha256', secret).update(rawBodyBuffer).digest('hex');
   const a = Buffer.from(expected, 'utf8');
@@ -200,7 +216,10 @@ module.exports = {
   XPAG_ENV,
   XPAG_CLIENT_ID,
   XPAG_CLIENT_SECRET,
+  XPAG_WEBHOOK_SECRET,
   XPAG_AUTO_CONVERT_TO,
+  saveOrderTrackingContext,
+  getOrderTrackingContext,
   getPayLinkCode,
   chargeXpagPayLink,
   checkXpagPayLinkStatus,

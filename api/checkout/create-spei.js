@@ -1,6 +1,7 @@
 const {
   getPayLinkCode,
   chargeXpagPayLink,
+  saveOrderTrackingContext,
   readJsonBody,
   sendJson
 } = require('../_lib/xpag');
@@ -58,6 +59,19 @@ module.exports = async function handler(req, res) {
   const amount = Number(d.amount) || (shippingMethod === 'express' ? 648.99 : 599.00);
   const shippingCost = shippingMethod === 'express' ? 49.99 : 0.00;
   const subtotal = Math.round((amount - shippingCost) * 100) / 100;
+
+  const tracking = body.tracking || {};
+  const forwardedFor = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+  saveOrderTrackingContext(d.reference, {
+    email,
+    phone: phoneDigits,
+    fullName,
+    fbp: tracking.fbp || '',
+    fbc: tracking.fbc || '',
+    eventSourceUrl: tracking.eventSourceUrl || '',
+    clientIp: forwardedFor || (req.socket && req.socket.remoteAddress) || '',
+    userAgent: req.headers['user-agent'] || ''
+  });
 
   return sendJson(res, 200, {
     ok: true,

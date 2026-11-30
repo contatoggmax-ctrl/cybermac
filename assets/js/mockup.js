@@ -464,6 +464,14 @@
         if (cartApi) {
           cartApi.addItemAndOpen(DEFAULT_PDP_PRODUCT, selectedQty);
         }
+        if (window.CYBERMAC_META && window.CYBERMAC_META.trackAddToCart) {
+          window.CYBERMAC_META.trackAddToCart({
+            id: DEFAULT_PDP_PRODUCT.id,
+            name: DEFAULT_PDP_PRODUCT.name,
+            value: DEFAULT_PDP_PRODUCT.price * selectedQty,
+            qty: selectedQty
+          });
+        }
       });
     });
 

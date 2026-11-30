@@ -4,7 +4,8 @@
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
     { "source": "/sodimac-mx", "destination": "/index.html" },
-    { "source": "/checkout", "destination": "/checkout.html" }
+    { "source": "/checkout", "destination": "/checkout.html" },
+    { "source": "/webhooks/xpag", "destination": "/api/webhooks/xpag" }
   ],
   "headers": [
     {

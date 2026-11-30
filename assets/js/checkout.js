@@ -295,6 +295,15 @@
     document.getElementById('conf-total').textContent = formatMxn(order.amount || getTotals().total);
 
     clearPurchasedCart();
+    if (window.CYBERMAC_META && window.CYBERMAC_META.trackPurchase) {
+      const totalItems = state.cartItems.reduce(function (acc, it) { return acc + (Number(it.qty) || 1); }, 0) || 1;
+      window.CYBERMAC_META.trackPurchase({
+        eventId: order.reference || order.external_id || ('spei_' + Date.now()),
+        value: Number(order.amount || getTotals().total),
+        id: '1428654',
+        numItems: totalItems
+      });
+    }
     setStage('confirmed');
   }
 
@@ -326,6 +335,11 @@
     if (state.pollTimer) { clearInterval(state.pollTimer); state.pollTimer = null; }
 
     try {
+      const tracking = (window.CYBERMAC_META && window.CYBERMAC_META.getTrackingParams)
+        ? window.CYBERMAC_META.getTrackingParams()
+        : { fbp: '', fbc: '' };
+      tracking.eventSourceUrl = window.location.href;
+
       const res = await fetch('/api/checkout/create-spei', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -333,7 +347,8 @@
           email: state.email,
           address: state.address,
           shippingMethod: state.shippingMethod,
-          items: state.cartItems.map(function (it) { return { id: it.id, qty: it.qty }; })
+          items: state.cartItems.map(function (it) { return { id: it.id, qty: it.qty }; }),
+          tracking: tracking
         })
       });
       const data = await res.json();
@@ -373,6 +388,16 @@
     }
 
     loadDraft();
+
+    if (window.CYBERMAC_META && window.CYBERMAC_META.trackInitiateCheckout) {
+      const totals = getTotals();
+      const totalItems = state.cartItems.reduce(function (acc, it) { return acc + (Number(it.qty) || 1); }, 0) || 1;
+      window.CYBERMAC_META.trackInitiateCheckout({
+        id: '1428654',
+        value: totals.total,
+        numItems: totalItems
+      });
+    }
 
     const step1 = document.getElementById('step-indicator-1');
     if (step1) {
