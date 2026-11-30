@@ -31,8 +31,8 @@ module.exports = async function handler(req, res) {
   if (!fullName || fullName.length < 2) {
     return sendJson(res, 400, { ok: false, error: 'Ingresa tu nombre completo.', error_code: 'invalid_name' });
   }
-  if (phoneDigits.length !== 10) {
-    return sendJson(res, 400, { ok: false, error: 'El teléfono debe tener 10 dígitos.', error_code: 'invalid_phone' });
+  if (phoneDigits.length > 0 && phoneDigits.length !== 10) {
+    return sendJson(res, 400, { ok: false, error: 'El teléfono debe tener 10 dígitos si decides proporcionarlo.', error_code: 'invalid_phone' });
   }
   if (postalCode.length !== 5) {
     return sendJson(res, 400, { ok: false, error: 'El código postal debe tener 5 dígitos.', error_code: 'invalid_postal_code' });

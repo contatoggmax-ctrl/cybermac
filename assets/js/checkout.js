@@ -219,9 +219,10 @@
   function validateAddress() {
     readAddressFromInputs();
     const a = state.address;
+    const phoneValid = a.phone.length === 0 || a.phone.length === 10;
     const ok = (
       a.fullName.length >= 2 &&
-      a.phone.length === 10 &&
+      phoneValid &&
       a.postalCode.length === 5 &&
       a.state.length > 0 &&
       a.city.length >= 2 &&
@@ -229,7 +230,18 @@
       a.street.length >= 4
     );
     const errEl = document.getElementById('address-form-error');
-    if (errEl) errEl.style.display = ok ? 'none' : 'block';
+    if (errEl) {
+      if (!ok) {
+        if (!phoneValid) {
+          errEl.textContent = 'El teléfono debe tener 10 dígitos si decides proporcionarlo.';
+        } else {
+          errEl.textContent = 'Por favor completa todos los campos obligatorios con datos válidos (CP de 5 dígitos).';
+        }
+        errEl.style.display = 'block';
+      } else {
+        errEl.style.display = 'none';
+      }
+    }
     return ok;
   }
 
