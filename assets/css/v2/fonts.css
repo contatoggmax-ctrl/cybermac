@@ -1,0 +1,15 @@
+/* Complete Offline Lato & Sodimac Icon Fonts */
+@font-face { font-family: 'Lato'; src: url('../../fonts/Lato-Light_f196f843a2.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('../../fonts/Lato-LightItalic_c13fe7fc3c.woff2') format('woff2'); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('../../fonts/Lato-Regular_63bf17569b.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('../../fonts/Lato-Italic_53aa89735a.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('../../fonts/Lato-Bold_71499017f6.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('../../fonts/Lato-BoldItalic_ca457bdf93.woff2') format('woff2'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('../../fonts/Lato-Black_246fbfacae.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face {
+  font-family: 'sodimac';
+  src: url('../../fonts/sodimac_035d36038c.woff2') format('woff2'), url('../../fonts/sodimac_36c0906c70.woff') format('woff'), url('../../fonts/sodimac_c27e469e80.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}

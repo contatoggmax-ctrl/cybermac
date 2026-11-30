@@ -1,0 +1,91 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* home collapse */
+.home-collapse {
+    padding: 0 !important;
+    /*border-radius: 200px*/
+    height: auto;
+    max-height: 186px;
+    overflow: hidden;
+}
+.home-collapse > div {
+    max-width: 100%;
+    flex-wrap: nowrap;
+   /* background-color: whitesmoke;*/
+    padding: 16px;
+}
+.home-collapse > div div {
+    max-width: 8rem !important;
+}
+.home-collapse > div div img {
+    max-width: 100% !important;
+    /*border: solid 4px #0139a5;*/
+    /*padding: 4px;*/
+}
+.home-collapse div[font-size="0.875"] {
+    margin-top: 6px !important;
+    background-color: #fff;
+    border-radius: 16px;
+}
+/*
+.home-collapse a div:last-child {
+    text-decoration: none !important;
+    font-weight: bold;
+    margin-top: 8px !important;
+    position: relative;
+    display: block;
+}
+*/
+/*
+.home-collapse picture::after {
+    background: #1b2940;
+    position: absolute;
+    content: url(https://www.sodimac.cl/static/cross/stars.png);
+    padding: 2px 4px 0;
+    border-radius: 4px;
+    top: 86px;
+}
+*/
+@media (max-width: 768px) {
+    .home-collapse {
+        overflow-x: scroll;
+        border-radius: 0;
+    }
+    .home-collapse > div {
+        width: 100%;
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        padding: 0 0 8px;
+        background-color: transparent;
+    }
+    .home-collapse > div div {
+        width: 100px !important;
+        max-width: 146px !important;
+        margin: 0px 6px !important;
+        display: block;
+        position: relative;
+    }
+    .home-collapse div[font-size="0.875"]{
+        font-size: 14px !important;
+        text-decoration: none;
+    }
+    
+    /*
+    .home-collapse > div > div:last-child {
+        background: #0072ce;
+        border-radius: 4px;
+        padding: 4px 13px;
+        color: #fff;
+        text-decoration: none;
+        right: auto !important;
+        margin: 0 auto 0;
+        bottom: 0;
+        max-width: fit-content !important;
+    }
+    .home-collapse > div > div:last-child::after {
+        display: none;
+    }
+    */
+}

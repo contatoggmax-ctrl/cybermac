@@ -1,0 +1,551 @@
+/* Sodimac México — Offline Cart Drawer (cs-drawer-panel & cs-cart-sidebar) */
+
+.cs-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(52, 62, 73, 0.55);
+  z-index: 99998;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.cs-drawer-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.cs-drawer-panel.jsx-840040398 {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  height: 100vh;
+  height: 100dvh;
+  width: 466px;
+  max-width: 466px;
+  background-color: #ffffff;
+  box-shadow: -6px 0 28px rgba(0, 0, 0, 0.18);
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  font-family: 'Lato', sans-serif;
+  color: #333333;
+  transform: translateX(100%);
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.28s ease;
+}
+
+.cs-drawer-panel.jsx-840040398.is-open {
+  transform: translateX(0);
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.cs-drawer-handle.jsx-840040398 {
+  display: none;
+}
+
+.cs-drawer-handle-bar.jsx-840040398 {
+  display: block;
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: #d1d5db;
+}
+
+@media (max-width: 767.98px) {
+  .cs-drawer-panel.jsx-840040398 {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto;
+    max-height: 88vh;
+    max-height: 88dvh;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -6px 28px rgba(0, 0, 0, 0.22);
+    transform: translateY(100%);
+  }
+
+  .cs-drawer-panel.jsx-840040398.is-open {
+    transform: translateY(0);
+  }
+
+  .cs-drawer-handle.jsx-840040398 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0 2px;
+    flex-shrink: 0;
+    cursor: grab;
+  }
+}
+
+.cs-drawer-close.jsx-840040398 {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #343e49;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background-color 0.15s ease;
+}
+
+.cs-drawer-close.jsx-840040398:hover {
+  background-color: #f3f4f6;
+}
+
+.cs-drawer-header.jsx-840040398 {
+  padding: 20px 56px 16px 24px;
+  border-bottom: 1px solid #eaeaea;
+  flex-shrink: 0;
+}
+
+.cs-drawer-header.jsx-840040398 h1.jsx-2363038983 {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+  color: #333333;
+}
+
+.cs-drawer-body.jsx-840040398 {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.cs-cart-sidebar-scroll.jsx-2363038983 {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 0 24px;
+}
+
+.cs-cart-sidebar-list.jsx-2363038983 {
+  display: flex;
+  flex-direction: column;
+}
+
+.cs-cart-item.jsx-3144482293 {
+  padding: 20px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.cs-cart-item-main.jsx-3144482293 {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.cs-cart-item-media.jsx-3144482293 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.cs-cart-item-select.jsx-3144482293 {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-container.jsx-3612063680 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+}
+
+.checkbox-container.jsx-3612063680 input.hidden.jsx-3612063680 {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  pointer-events: none;
+}
+
+.checkbox.jsx-3612063680 {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  border: 1.5px solid #8e8e8e;
+  background-color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  color: transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.checkbox.checkbox--selected.checkbox--primary.jsx-3612063680 {
+  background-color: #0072ce;
+  border-color: #0072ce;
+  color: #ffffff;
+}
+
+.checkbox.jsx-3612063680:not(.checkbox--selected) svg {
+  opacity: 0;
+}
+
+.cs-cart-item-image.jsx-3144482293 {
+  width: 76px;
+  height: 76px;
+  border-radius: 6px;
+  border: 1px solid #efefef;
+  background-color: #ffffff;
+  padding: 4px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cs-cart-item-image.jsx-3144482293 img.image.jsx-1975547009 {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.cs-cart-item-details.jsx-3144482293 {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-cart-item-header.jsx-3144482293 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cs-cart-item-title.jsx-3144482293 {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  line-height: 19px;
+  color: #333333;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.cs-cart-item-title.jsx-3144482293 .brand.jsx-2325152765 {
+  font-weight: 700;
+  font-size: 13px;
+  color: #4a4a4a;
+}
+
+.cs-cart-item-title-divider.jsx-3144482293 {
+  display: inline-block;
+  width: 1px;
+  height: 12px;
+  background-color: #cccccc;
+  margin: 0 6px;
+  vertical-align: -1px;
+}
+
+.cs-cart-item-title.jsx-3144482293 .name.jsx-1763816528 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #333333;
+}
+
+.cs-cart-item-remove.jsx-3144482293 {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: #636363;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.cs-cart-item-remove.jsx-3144482293:hover {
+  color: #e4022d;
+  background-color: #fff0f3;
+}
+
+/* Cross-Price Tokens inside Cart Drawer (works identically on index.html and product.html) */
+.cs-cart-item-prices.jsx-1485786765 .cross-price-wrapper.jsx-894333770,
+.cs-cart-item-prices.jsx-1485786765 .price-wrapper.jsx-894333770 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.cs-cart-item-prices.jsx-1485786765 .cross-price.jsx-117617630 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.1;
+}
+
+.cs-cart-item-prices.jsx-1485786765 .price-badge-wrapper.jsx-117617630,
+.cs-cart-item-prices.jsx-1485786765 .badge-content.jsx-893646702 {
+  display: inline-flex;
+  align-items: center;
+}
+
+.cs-cart-item-prices.jsx-1485786765 .badge.jsx-893646702 {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 5px;
+  padding: 0 5px;
+  height: 18px;
+  font-family: 'Lato', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  box-sizing: border-box;
+}
+
+.cs-cart-item-prices.jsx-1485786765 .cross-price-container.jsx-117617630,
+.cs-cart-item-prices.jsx-1485786765 .cross-price-item.jsx-2240793000 {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.cs-cart-item-prices.jsx-1485786765 .cross-small-size-price.jsx-2240793000 .price-symbol.jsx-2240793000 {
+  color: #333333;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  margin-right: 2px;
+}
+
+.cs-cart-item-prices.jsx-1485786765 .cross-small-size-price.jsx-2240793000 .price-value.jsx-2240793000 {
+  color: #333333;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.cs-cart-item-prices.jsx-1485786765 .cross-small-size-price.jsx-2240793000 .crossed.jsx-2240793000 {
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: #717171;
+  color: #717171;
+  font-weight: 400;
+  font-size: 12px;
+  margin-right: 0;
+}
+
+/* Quantity Stepper inside Cart Drawer */
+.cs-cart-item-quantity.jsx-3144482293 {
+  margin-top: 2px;
+}
+
+.counter-input.jsx-3554436588 {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.counter-input.jsx-3554436588 .button--generic.jsx-729647226 {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #343e49;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.counter-input.jsx-3554436588 .button--generic.jsx-729647226:hover:not([disabled]) {
+  border-color: #0072ce;
+  color: #0072ce;
+  background-color: #f4f9ff;
+}
+
+.counter-input.jsx-3554436588 .button--generic.jsx-729647226[disabled] {
+  background-color: #f5f5f5;
+  border-color: #e5e5e5;
+  color: #b5b5b5;
+  cursor: not-allowed;
+}
+
+.counter-input.jsx-3554436588 .icon.jsx-3554436588 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-box.jsx-2762109935 {
+  display: inline-flex;
+  align-items: center;
+}
+
+.input-box__content.jsx-2762109935 {
+  width: 48px;
+  height: 32px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  background-color: #ffffff;
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #333333;
+  box-sizing: border-box;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.input-box__content.jsx-2762109935:focus {
+  border-color: #0072ce;
+}
+
+.input-box__content.jsx-2762109935::-webkit-outer-spin-button,
+.input-box__content.jsx-2762109935::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Empty State inside Cart Drawer */
+.cs-cart-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 56px 16px;
+  gap: 12px;
+  color: #4a4a4a;
+}
+
+.cs-cart-empty-state__title {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #333333;
+  margin: 4px 0 0;
+}
+
+.cs-cart-empty-state__subtitle {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  color: #717171;
+  margin: 0;
+}
+
+/* Footer Summary & Actions */
+.cs-cart-sidebar-footer.jsx-2363038983 {
+  padding: 16px 24px 20px;
+  border-top: 1px solid #eaeaea;
+  background-color: #ffffff;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.05);
+  flex-shrink: 0;
+}
+
+.cs-cart-sidebar-summary.jsx-2363038983 {
+  margin-bottom: 16px;
+}
+
+.cs-cart-sidebar-summary-row.jsx-2363038983 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cs-cart-sidebar-summary-label.jsx-2363038983 {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.cs-cart-sidebar-summary-value.jsx-2363038983 {
+  font-family: 'Lato', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.cs-cart-sidebar-actions.jsx-2363038983 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cs-cart-sidebar-btn.jsx-2363038983 {
+  flex: 1 1 50%;
+  height: 44px;
+  border-radius: 4px;
+  font-family: 'Lato', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.cs-cart-sidebar-btn.secondary.jsx-2363038983 {
+  background-color: #ffffff;
+  border: 1.5px solid #0072ce;
+  color: #0072ce;
+}
+
+.cs-cart-sidebar-btn.secondary.jsx-2363038983:hover {
+  background-color: #f0f7ff;
+}
+
+.cs-cart-sidebar-btn.primary.jsx-2363038983 {
+  background-color: #0072ce;
+  border: 1.5px solid #0072ce;
+  color: #ffffff;
+}
+
+.cs-cart-sidebar-btn.primary.jsx-2363038983:hover:not([disabled]) {
+  background-color: #005ba4;
+  border-color: #005ba4;
+}
+
+.cs-cart-sidebar-btn.primary.jsx-2363038983[disabled] {
+  background-color: #e1e1e1;
+  border-color: #e1e1e1;
+  color: #717171;
+  cursor: not-allowed;
+}

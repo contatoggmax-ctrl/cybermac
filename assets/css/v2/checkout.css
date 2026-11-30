@@ -1,0 +1,1070 @@
+/* Sodimac México — Checkout 3 Etapas + Pago Local SPEI (XPag Global) */
+
+:root {
+  --sodimac-blue: #0072CE;
+  --sodimac-blue-dark: #005AA3;
+  --sodimac-dark: #343E49;
+  --sodimac-text: #333333;
+  --sodimac-muted: #666666;
+  --sodimac-border: #E0E0E0;
+  --sodimac-bg: #F5F5F5;
+  --sodimac-header-bg: #F1F1F1;
+  --sodimac-green: #007F2A;
+  --sodimac-red: #DD0021;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--sodimac-bg);
+  color: var(--sodimac-text);
+  min-height: 100vh;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  touch-action: pan-y;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Header */
+.checkout-header {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E5E5E5;
+  width: 100%;
+}
+
+.checkout-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 11px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.checkout-logo-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.checkout-logo-img {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+
+.checkout-contact {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: #6B7280;
+  white-space: nowrap;
+}
+
+.checkout-contact-help {
+  color: #6B7280;
+}
+
+.checkout-contact-label {
+  color: #6B7280;
+}
+
+.checkout-contact-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #343E49;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.checkout-contact-phone:hover {
+  color: var(--sodimac-blue);
+}
+
+/* Main Container */
+.checkout-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px 44px;
+}
+
+/* Chakra Steps Timeline */
+.timeline-container {
+  max-width: 540px;
+  margin: 0 auto 16px;
+}
+
+.chakra-steps {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.chakra-step-item {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  text-align: center;
+}
+
+.chakra-step-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 14px;
+  left: calc(50% + 20px);
+  width: calc(100% - 40px);
+  height: 2px;
+  background-color: #D1D5DB;
+  z-index: 0;
+}
+
+.chakra-step-item.is-completed:not(:last-child)::after {
+  background-color: var(--sodimac-blue);
+}
+
+.step-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+  background-color: #FFFFFF;
+  border: 2px solid #D1D5DB;
+  color: #717171;
+  transition: all 0.2s ease;
+}
+
+.chakra-step-item.is-completed .step-circle {
+  background-color: var(--sodimac-blue);
+  border-color: var(--sodimac-blue);
+  color: #FFFFFF;
+  cursor: pointer;
+}
+
+.chakra-step-item.is-active .step-circle {
+  background-color: #FFFFFF;
+  border-color: var(--sodimac-blue);
+  color: var(--sodimac-blue);
+  box-shadow: 0 0 0 3px rgba(0, 114, 206, 0.16);
+}
+
+.step-label {
+  margin-top: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #717171;
+}
+
+.chakra-step-item.is-completed .step-label,
+.chakra-step-item.is-active .step-label {
+  color: var(--sodimac-dark);
+}
+
+/* Stage Visibility */
+.checkout-stage {
+  display: none;
+}
+
+.checkout-stage.is-active {
+  display: block;
+}
+
+/* Stage 1: Email Identification Card */
+.email-card-wrap {
+  max-width: 540px;
+  margin: 24px auto 0;
+  background: #FFFFFF;
+  border-radius: 8px;
+  padding: 32px 28px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  border: 1px solid #EBEBEB;
+}
+
+.email-card-title {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+  text-align: center;
+}
+
+.checkout-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--sodimac-text);
+  margin-bottom: 4px;
+}
+
+.checkout-input,
+.checkout-select {
+  width: 100%;
+  height: 36px;
+  padding: 0 11px;
+  border: 1px solid #C4C4C4;
+  border-radius: 4px;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  color: #333333;
+  background-color: #FFFFFF;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.checkout-input:focus,
+.checkout-select:focus {
+  border-color: var(--sodimac-blue);
+  box-shadow: 0 0 0 2px rgba(0, 114, 206, 0.15);
+}
+
+.checkout-input.is-invalid {
+  border-color: var(--sodimac-red);
+}
+
+.field-error {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--sodimac-red);
+  display: none;
+}
+
+.field-error.is-visible {
+  display: block;
+}
+
+.chakra-btn-primary {
+  width: 100%;
+  height: 42px;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--sodimac-blue);
+  color: #FFFFFF;
+  font-family: 'Lato', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.15s ease;
+}
+
+.chakra-btn-primary:hover:not(:disabled) {
+  background-color: var(--sodimac-blue-dark);
+}
+
+.chakra-btn-primary:disabled {
+  background-color: #D1D5DB;
+  color: #717171;
+  cursor: not-allowed;
+}
+
+.chakra-btn-secondary {
+  height: 40px;
+  padding: 0 16px;
+  border: 1.5px solid var(--sodimac-blue);
+  border-radius: 4px;
+  background-color: #FFFFFF;
+  color: var(--sodimac-blue);
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.chakra-btn-secondary:hover {
+  background-color: #F0F7FF;
+}
+
+/* Two-Column Layout (Stage 2 & 3) */
+.layout-content-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 18px;
+  align-items: start;
+}
+
+.layout-left-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkout-card {
+  background: #FFFFFF;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  padding: 15px 18px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.checkout-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.checkout-card-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkout-card-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+}
+
+/* Address Holder Bar (Matching Sodimac Etapa 2) */
+.address-holder-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  background-color: #FAFAFA;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.address-holder-bar:hover {
+  border-color: var(--sodimac-blue);
+}
+
+.address-holder-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.address-holder-pin {
+  width: 18px;
+  height: 22px;
+  color: var(--sodimac-blue);
+  flex-shrink: 0;
+}
+
+.address-holder-text {
+  font-size: 14px;
+  color: #333333;
+  line-height: 1.4;
+}
+
+.address-holder-text strong {
+  color: var(--sodimac-dark);
+}
+
+.address-edit-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--sodimac-blue);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  flex-shrink: 0;
+}
+
+/* Mexican Address Form Grid */
+.address-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 12px;
+}
+
+.address-form-grid .full-span {
+  grid-column: 1 / -1;
+}
+
+/* Delivery Options (Standard Gratis vs Express MX$ 49.99) */
+.delivery-options-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.delivery-option-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 13px;
+  border: 1.5px solid #D1D5DB;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #FFFFFF;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.delivery-option-card.is-selected {
+  border-color: var(--sodimac-blue);
+  background-color: #F4F9FF;
+}
+
+.delivery-option-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.delivery-option-left input[type="radio"] {
+  margin-top: 2px;
+  accent-color: var(--sodimac-blue);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.delivery-option-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+  margin: 0 0 2px;
+}
+
+.delivery-option-desc {
+  font-size: 12px;
+  color: var(--sodimac-muted);
+  margin: 0;
+  line-height: 1.3;
+}
+
+.delivery-price-free {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--sodimac-green);
+  white-space: nowrap;
+}
+
+.delivery-price-paid {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+  white-space: nowrap;
+}
+
+/* Right Summary Card */
+.summary-card {
+  background: #FFFFFF;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  padding: 16px 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 16px;
+}
+
+.summary-title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+  padding-bottom: 8px;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+.summary-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.summary-item-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.summary-item-img {
+  width: 52px;
+  height: 52px;
+  border: 1px solid #EEEEEE;
+  border-radius: 4px;
+  object-fit: contain;
+  padding: 2px;
+  background: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.summary-item-info {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.summary-item-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #333333;
+  margin: 0 0 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.summary-item-meta {
+  font-size: 12px;
+  color: #666666;
+}
+
+.summary-item-price {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333333;
+  white-space: nowrap;
+}
+
+.summary-totals {
+  border-top: 1px solid #EEEEEE;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #4A4A4A;
+}
+
+.summary-row.is-total {
+  border-top: 1px solid #EEEEEE;
+  padding-top: 8px;
+  margin-top: 2px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+}
+
+/* Stage 3: SPEI Payment Box */
+.spei-review-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 12.5px;
+}
+
+.spei-hero-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #EEEEEE;
+  margin-bottom: 18px;
+}
+
+.spei-badge-instant {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background-color: #E8F5E9;
+  color: #1B5E20;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.spei-banks-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.spei-bank-pill {
+  padding: 3px 8px;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+  background-color: #F9FAFB;
+  font-size: 11px;
+  font-weight: 700;
+  color: #4B5563;
+}
+
+.spei-status-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  background-color: #FFF8E1;
+  border: 1px solid #FFE082;
+  color: #795548;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.spei-pulse-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #F59E0B;
+  display: inline-block;
+  margin-right: 8px;
+  animation: speiPulse 1.4s infinite;
+}
+
+@keyframes speiPulse {
+  0% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.3); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.spei-data-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.spei-data-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid #DCE6F2;
+  border-radius: 6px;
+  background-color: #F8FBFF;
+}
+
+.spei-data-box.is-clabe {
+  border: 2px solid var(--sodimac-blue);
+  background-color: #F0F7FF;
+}
+
+.spei-data-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 4px;
+}
+
+.spei-data-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+  word-break: break-all;
+}
+
+.spei-data-box.is-clabe .spei-data-value {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  color: #004E8C;
+}
+
+.copy-btn {
+  padding: 8px 14px;
+  border-radius: 4px;
+  border: 1px solid var(--sodimac-blue);
+  background-color: #FFFFFF;
+  color: var(--sodimac-blue);
+  font-family: 'Lato', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.copy-btn.is-primary {
+  background-color: var(--sodimac-blue);
+  color: #FFFFFF;
+}
+
+.copy-btn.is-copied {
+  background-color: var(--sodimac-green);
+  border-color: var(--sodimac-green);
+  color: #FFFFFF;
+}
+
+.spei-exact-warning {
+  padding: 10px 14px;
+  border-radius: 6px;
+  background-color: #FEF2F2;
+  border: 1px solid #FECACA;
+  color: #991B1B;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.spei-steps-list {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14px;
+  color: #4B5563;
+  line-height: 1.6;
+}
+
+.sandbox-box {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border: 1px dashed #6366F1;
+  border-radius: 6px;
+  background-color: #EEF2FF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Confirmation Screen */
+.success-card {
+  max-width: 680px;
+  margin: 12px auto 0;
+  background: #FFFFFF;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  padding: 36px 28px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.success-icon-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: #E8F5E9;
+  color: var(--sodimac-green);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.success-details-box {
+  text-align: left;
+  margin: 24px 0;
+  padding: 18px;
+  border-radius: 6px;
+  background-color: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+/* Mobile Summary Sticky Bar */
+.mobile-summary-bar {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .checkout-header-inner {
+    padding: 9px 14px;
+  }
+
+  .checkout-contact-help {
+    display: none;
+  }
+
+  .checkout-main {
+    padding: 10px 12px 115px;
+  }
+
+  .timeline-container {
+    margin: 0 auto 10px;
+  }
+
+  .layout-content-container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .layout-right-section {
+    display: none;
+  }
+
+  .checkout-card {
+    padding: 12px 14px;
+  }
+
+  .address-form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 10px;
+  }
+
+  .address-form-grid .mobile-full-span {
+    grid-column: 1 / -1;
+  }
+
+  .delivery-options-list {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .mobile-summary-bar {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #FFFFFF;
+    border-top: 1px solid #E5E7EB;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+    padding: 10px 14px 12px;
+    z-index: 100;
+  }
+
+  .mobile-summary-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    cursor: pointer;
+  }
+
+  .mobile-summary-drawer {
+    display: none;
+    max-height: 220px;
+    overflow-y: auto;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #EEEEEE;
+  }
+
+  .mobile-summary-drawer.is-open {
+    display: block;
+  }
+
+  .spei-data-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .spei-data-box.is-clabe .spei-data-value {
+    font-size: 16px;
+    letter-spacing: 0.04em;
+  }
+}
+
+/* Stage 3: Payment Method Selector & Security Trust Card */
+.payment-method-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 2px solid var(--sodimac-blue);
+  border-radius: 6px;
+  background-color: #F4F9FF;
+  cursor: pointer;
+}
+
+.payment-method-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.payment-method-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.payment-method-left input[type="radio"] {
+  accent-color: var(--sodimac-blue);
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.payment-method-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+  margin: 0;
+}
+
+.payment-spei-logo {
+  height: 26px;
+  width: auto;
+  display: block;
+}
+
+.payment-method-desc {
+  margin: 0;
+  font-size: 13px;
+  color: #4A5568;
+  line-height: 1.4;
+  padding-left: 27px;
+}
+
+.security-trust-card {
+  background: #FFFFFF;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  padding: 12px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.security-trust-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.security-trust-title {
+  margin: 0 0 2px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--sodimac-dark);
+}
+
+.security-trust-text {
+  margin: 0;
+  font-size: 12px;
+  color: var(--sodimac-muted);
+  line-height: 1.4;
+}
+
+/* SPEI Payment Modal Overlay */
+.spei-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(52, 62, 73, 0.62);
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.spei-modal-backdrop.is-open {
+  display: flex;
+}
+
+.spei-modal-panel {
+  width: 100%;
+  max-width: 560px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.22);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.spei-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 24px;
+  border-bottom: 1px solid #E5E7EB;
+  background-color: #FAFAFA;
+  border-radius: 8px 8px 0 0;
+}
+
+.spei-modal-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.spei-modal-close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #343E49;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.spei-modal-close:hover {
+  background-color: #EAEAEA;
+}
+
+.spei-modal-body {
+  padding: 22px 24px 24px;
+}
+
+@media (max-width: 600px) {
+  .spei-modal-backdrop {
+    padding: 0;
+    align-items: flex-end;
+  }
+
+  .spei-modal-panel {
+    max-width: 100%;
+    max-height: 90vh;
+    border-radius: 14px 14px 0 0;
+  }
+
+  .spei-modal-header {
+    padding: 16px 18px;
+    border-radius: 14px 14px 0 0;
+  }
+
+  .spei-modal-body {
+    padding: 18px 18px 24px;
+  }
+}

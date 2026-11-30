@@ -1,0 +1,246 @@
+/* Last Update: 05-06-23 */
+
+#content-in-page {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+
+
+/***************** GRID *****************/
+.desc-row {
+	width: 100%;
+	height: auto;
+	clear: both;
+	display: flex;
+	align-items: stretch;
+	justify-content: center;
+	flex-wrap: wrap;
+	box-sizing: border-box;
+}
+
+.desc-row>p {
+ 	width: 100%;
+ 	margin-left: 10px;
+}
+
+.desc-row.direction-col {
+	flex-direction: column;
+}
+
+.desc-col {
+	width: 100%;
+}
+
+.desc-col-left {
+	padding: 0 10px;
+	flex: 1;
+	/*background: #ddd;*/
+}
+
+.desc-col-right {
+	padding: 0 10px;
+	flex: 1;
+	/*background: #eee;*/
+}
+
+
+
+
+/***************** SPACER *****************/
+.desc-spacer {
+	display: block;
+	width: 100%;
+	height: 60px;
+	clear: both;
+	position: relative;
+}
+
+.desc-spacer:before {
+	content: '';
+	position: absolute;
+	right: 0;
+	top: 50%;
+	width: 100%;
+	height: 2px;
+	background: #ccc;
+}
+
+.desc-spacer.full:before {
+	width: 100%;
+}
+
+.desc-spacer.hidden:before {
+	display: none;
+}
+
+
+
+
+
+
+/***************** TEXT *****************/
+.content-descriptor-title {
+	font-family: 'Lato', sans-serif;
+    font-weight: 600 !important;
+    font-size: 24px !important;
+    line-height: 24px !important;
+    text-align: left;
+    color: #333333;
+    margin-bottom: 5px !important;
+    margin-top: 0 !important;
+}
+
+.content-descriptor-text {
+	font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%px;
+    text-align: left;
+    color: #333333;
+    margin-bottom: 10px !important;
+    margin-top: 0 !important;
+}
+
+.desc-list {
+	margin: 0;
+	padding-left: 20px;
+}
+
+.desc-list li {
+	font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%px;
+    color: #333333;
+    margin-bottom: 10px !important;
+}
+
+
+
+
+
+/***************** IMAGES *****************/
+.full-banner{
+	width: 100%;
+	height: auto;
+}
+
+
+
+
+
+
+/***************** MODULE 1 *****************/
+#desc-module-1 {}
+
+
+
+
+/*****************  MODULE 2 *****************/
+#desc-module-2 {}
+
+
+
+
+/*****************  MODULE 3 *****************/
+#desc-module-3 .desc-col-right {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+
+
+/*****************  MODULE 4 *****************/
+#desc-module-4 .desc-col-left {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+
+
+/*****************  MODULE 5 *****************/
+#desc-module-5 {}
+
+
+
+/*****************  MODULE 6 *****************/
+#desc-module-6 p {
+	text-align: center;
+	max-width: 70%;
+}
+
+#desc-module-6 .content-descriptor-title {
+	margin-top: 15px !important;
+}
+
+
+
+/*****************  MODULE 7 *****************/
+#desc-module-7 .content-descriptor-title {
+	margin-top: 15px !important;
+}
+
+
+
+/*****************  MODULE 8 *****************/
+#desc-module-8 {
+	flex-flow: column nowrap;
+}
+	
+#desc-module-8 .desc-col-right {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+
+#desc-module-8 iframe {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+}
+
+
+
+
+
+/***************** MOBILE *****************/
+@media only screen and (max-width: 450px) {
+
+	/*****************  GRID *****************/
+	.desc-row {
+		flex-direction: column;
+	}
+
+
+	/*****************  TEXT *****************/
+	.desc-row>p {
+	 	width: 93%;
+	}
+
+
+	/*****************  MODULE 4 *****************/
+	#desc-module-4 {
+		flex-direction: column-reverse;
+	}
+
+
+	/*****************  MODULE 6 *****************/
+	#desc-module-6 p {
+		text-align: left;
+		max-width: 100%;
+	}
+
+	/*****************  MODULE 6 *****************/
+	#desc-module-8 {
+		flex-flow: column nowrap;
+	}
+
+}
+
+
+
+
+

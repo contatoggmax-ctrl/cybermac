@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Checkout | Sodimac México</title>
+  <link rel="icon" href="assets/icons/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/v2/fonts.css" />
+  <link rel="stylesheet" href="assets/css/v2/checkout.css" />
+</head>
+<body>
+  <header class="checkout-header">
+    <div class="checkout-header-inner">
+      <a href="index.html" name="falabella-logo" class="checkout-logo-link" aria-label="Volver a Sodimac México">
+        <img alt="Sodimac México" src="assets/icons/logo-cybermac.png" class="checkout-logo-img" />
+      </a>
+      <div class="checkout-contact">
+        <span class="checkout-contact-help">¿Necesitas ayuda?</span>
+        <span class="checkout-contact-label">Llámanos al</span>
+        <a href="tel:8004198520" class="checkout-contact-phone">(800) 419 8520</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="checkout-main">
+    <!-- Timeline 3 Etapas -->
+    <div class="timeline-container">
+      <ol class="chakra-steps" id="checkout-timeline">
+        <li class="chakra-step-item is-completed" data-testid="step-data-test-id-Carro" id="step-indicator-1">
+          <div class="step-circle" title="Volver a tienda / carrito">1</div>
+          <span class="step-label">Carro</span>
+        </li>
+        <li class="chakra-step-item is-active" data-testid="step-data-test-id-Entrega" id="step-indicator-2">
+          <div class="step-circle">2</div>
+          <span class="step-label">Entrega</span>
+        </li>
+        <li class="chakra-step-item" data-testid="step-data-test-id-Pago" id="step-indicator-3">
+          <div class="step-circle">3</div>
+          <span class="step-label">Pago</span>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Empty Cart Fallback -->
+    <section id="stage-empty" class="checkout-stage">
+      <div class="email-card-wrap" style="text-align:center;">
+        <h2 class="email-card-title">Tu carro está vacío</h2>
+        <p style="color:#666; font-size:15px; margin-bottom:22px;">Agrega productos en Sodimac México antes de continuar al checkout.</p>
+        <a href="product.html" class="chakra-btn-primary" style="text-decoration:none;">Ver producto destacado</a>
+      </div>
+    </section>
+
+    <!-- ETAPA 1 (Sub-etapa Email): Ingresa tu correo electrónico -->
+    <section id="stage-email" class="checkout-stage is-active">
+      <div class="email-card-wrap">
+        <p class="email-card-title">Ingresa tu correo electrónico para continuar</p>
+        <div style="margin-bottom: 16px;">
+          <label class="checkout-label" for="email">Correo electrónico:</label>
+          <input
+            id="email"
+            type="email"
+            autocomplete="email"
+            placeholder="Ingresa correo electrónico"
+            class="checkout-input"
+          />
+          <div id="email-error" class="field-error">Ingresa un correo electrónico válido (ej. nombre@correo.com).</div>
+        </div>
+        <button type="button" id="continueButton" class="chakra-btn-primary" disabled>Continuar</button>
+      </div>
+    </section>
+
+    <!-- ETAPA 2: Entrega (Exclusivamente Envío a domicilio: Gratis vs Express MX$ 49.99) -->
+    <section id="stage-delivery" class="checkout-stage">
+      <div class="layout-content-container">
+        <div class="layout-left-section">
+          <!-- Dirección de entrega -->
+          <div class="checkout-card">
+            <div class="checkout-card-header">
+              <div class="checkout-card-title-row">
+                <svg viewBox="0 0 34 43" class="address-holder-pin">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M0.558594 17.3679C0.558594 8.07436 7.83801 0.537598 16.815 0.537598C25.7919 0.537598 33.0714 8.07436 33.0714 17.3679C33.0714 30.2376 16.815 42.1198 16.815 42.1198C16.815 42.1198 0.558594 30.2376 0.558594 17.3679ZM30.3336 17.3681C30.3336 9.61649 24.2691 3.30986 16.8151 3.30986C9.36111 3.30986 3.29663 9.61649 3.29663 17.3681C3.29663 25.7261 11.9314 34.5866 16.8014 38.6062C20.6858 35.3767 30.3336 26.4296 30.3336 17.3681Z" fill="currentColor"></path>
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.16602 16.3789C9.16602 12.0024 12.5918 8.45752 16.8151 8.45752C21.0383 8.45752 24.4641 12.0024 24.4641 16.3789C24.4641 20.752 21.0383 24.2969 16.8151 24.2969C12.5918 24.2969 9.16602 20.752 9.16602 16.3789Z" fill="currentColor"></path>
+                </svg>
+                <h2 class="checkout-card-title">Dirección de envío</h2>
+              </div>
+              <button type="button" id="toggle-address-edit" class="address-edit-link" style="display:none;">Editar dirección</button>
+            </div>
+
+            <!-- Saved Address Preview -->
+            <div id="address-summary-bar" class="address-holder-bar" style="display:none;" data-testid="testId-ShippingAddressHolder-button">
+              <div class="address-holder-left">
+                <div class="address-holder-text">
+                  <strong>Dirección — </strong><span id="address-summary-text"></span>
+                </div>
+              </div>
+              <span style="color:#0072CE; font-weight:700; font-size:13px;">Cambiar</span>
+            </div>
+
+            <!-- Inline Mexican Address Form -->
+            <form id="address-form" class="address-form-grid" novalidate>
+              <div class="mobile-full-span">
+                <label class="checkout-label" for="addr-name">Nombre y apellido *</label>
+                <input id="addr-name" type="text" class="checkout-input" placeholder="Ej. Juan Pérez López" required />
+              </div>
+              <div>
+                <label class="checkout-label" for="addr-phone">Teléfono (10 dígitos) *</label>
+                <input id="addr-phone" type="tel" maxlength="10" class="checkout-input" placeholder="Ej. 5512345678" required />
+              </div>
+              <div>
+                <label class="checkout-label" for="addr-cp">Código Postal *</label>
+                <input id="addr-cp" type="text" inputmode="numeric" maxlength="5" class="checkout-input" placeholder="Ej. 06700" required />
+              </div>
+              <div>
+                <label class="checkout-label" for="addr-state">Estado *</label>
+                <select id="addr-state" class="checkout-select" required>
+                  <option value="">Selecciona un estado</option>
+                  <option value="Ciudad de México">Ciudad de México</option>
+                  <option value="Estado de México">Estado de México</option>
+                  <option value="Jalisco">Jalisco</option>
+                  <option value="Nuevo León">Nuevo León</option>
+                  <option value="Puebla">Puebla</option>
+                  <option value="Querétaro">Querétaro</option>
+                  <option value="Guanajuato">Guanajuato</option>
+                  <option value="Veracruz">Veracruz</option>
+                  <option value="Yucatán">Yucatán</option>
+                  <option value="Quintana Roo">Quintana Roo</option>
+                  <option value="Baja California">Baja California</option>
+                  <option value="Chihuahua">Chihuahua</option>
+                  <option value="Coahuila">Coahuila</option>
+                  <option value="Michoacán">Michoacán</option>
+                  <option value="San Luis Potosí">San Luis Potosí</option>
+                  <option value="Sinaloa">Sinaloa</option>
+                  <option value="Sonora">Sonora</option>
+                  <option value="Otro">Otro estado de México</option>
+                </select>
+              </div>
+              <div>
+                <label class="checkout-label" for="addr-city">Alcaldía o Municipio *</label>
+                <input id="addr-city" type="text" class="checkout-input" placeholder="Ej. Cuauhtémoc" required />
+              </div>
+              <div class="mobile-full-span">
+                <label class="checkout-label" for="addr-colonia">Colonia *</label>
+                <input id="addr-colonia" type="text" class="checkout-input" placeholder="Ej. Roma Norte" required />
+              </div>
+              <div class="full-span">
+                <label class="checkout-label" for="addr-street">Calle, número exterior e interior *</label>
+                <input id="addr-street" type="text" class="checkout-input" placeholder="Ej. Av. Álvaro Obregón 185, Depto 4" required />
+              </div>
+              <div class="full-span">
+                <label class="checkout-label" for="addr-ref">Referencias de entrega (opcional)</label>
+                <input id="addr-ref" type="text" class="checkout-input" placeholder="Entre qué calles, color de fachada, etc." />
+              </div>
+              <div class="full-span" id="address-form-error" class="field-error" style="color:#DD0021; font-size:12px; display:none;">
+                Por favor completa todos los campos obligatorios con datos válidos (teléfono de 10 dígitos y CP de 5 dígitos).
+              </div>
+            </form>
+          </div>
+
+          <!-- Envío a domicilio (Única modalidad: Estándar Gratis vs Express MX$ 49.99) -->
+          <div class="checkout-card">
+            <div class="checkout-card-header">
+              <div class="checkout-card-title-row">
+                <svg viewBox="0 0 26 27" style="width:24px; height:24px; color:#0072CE;">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M2.4375 6.44745C2.4375 5.54999 3.16504 4.82245 4.0625 4.82245H13.8125C14.71 4.82245 15.4375 5.54999 15.4375 6.44745V8.88495H19.8525C20.4233 8.88495 20.9522 9.18443 21.2459 9.67389L23.3309 13.1489C23.4825 13.4015 23.5625 13.6905 23.5625 13.985V18.6349C23.5625 19.5324 22.835 20.2599 21.9375 20.2599H21.0226C20.6618 21.6617 19.3894 22.6974 17.875 22.6974C16.273 22.6974 14.9417 21.5383 14.674 20.013C14.4243 20.1695 14.129 20.2599 13.8125 20.2599H10.4601C10.0993 21.6617 8.82687 22.6974 7.3125 22.6974C5.78969 22.6974 4.51149 21.6501 4.15894 20.2365C3.18416 20.0873 2.4375 19.2452 2.4375 18.2287V17.8224C2.4375 17.3737 2.80127 17.0099 3.25 17.0099C3.69873 17.0099 4.0625 17.3737 4.0625 17.8224V18.2287C4.0625 18.3473 4.1133 18.454 4.19432 18.5282C4.59085 17.181 5.83682 16.1974 7.3125 16.1974C8.82687 16.1974 10.0993 17.2332 10.4601 18.6349H13.8125V13.7599V6.44745H4.0625V7.25995C4.0625 7.70868 3.69873 8.07245 3.25 8.07245C2.80127 8.07245 2.4375 7.70868 2.4375 7.25995V6.44745ZM15.4375 12.9474V10.5099H19.8525L21.315 12.9474H15.4375ZM15.4375 14.5724H21.9375V18.6349H21.0226C20.6618 17.2332 19.3894 16.1974 17.875 16.1974C16.9043 16.1974 16.033 16.623 15.4375 17.2977V14.5724Z" fill="currentColor"></path>
+                </svg>
+                <h2 class="checkout-card-title" data-testid="delivery-group-label">Envío a domicilio</h2>
+              </div>
+            </div>
+
+            <div class="delivery-options-list" role="radiogroup" aria-label="Opciones de envío a domicilio">
+              <label class="delivery-option-card is-selected" data-shipping="standard" id="ship-opt-standard">
+                <div class="delivery-option-left">
+                  <input type="radio" name="shippingMethod" value="standard" checked />
+                  <div>
+                    <p class="delivery-option-title">Envío Estándar</p>
+                    <p class="delivery-option-desc">Llega de 3 a 5 días hábiles de 8 a 19 h</p>
+                  </div>
+                </div>
+                <span class="delivery-price-free" data-testid="free-shipment-label">Gratis</span>
+              </label>
+
+              <label class="delivery-option-card" data-shipping="express" id="ship-opt-express">
+                <div class="delivery-option-left">
+                  <input type="radio" name="shippingMethod" value="express" />
+                  <div>
+                    <p class="delivery-option-title">Envío Express</p>
+                    <p class="delivery-option-desc">Entrega prioritaria de 24 a 48 horas</p>
+                  </div>
+                </div>
+                <span class="delivery-price-paid" data-testid="express-shipment-price">MX$ 49.99</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resumen Desktop -->
+        <aside class="layout-right-section">
+          <div class="summary-card">
+            <h3 class="summary-title">Resumen de tu compra</h3>
+            <div class="summary-items" id="desktop-summary-items"></div>
+            <div class="summary-totals">
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="desktop-subtotal">MX$ 0.00</span>
+              </div>
+              <div class="summary-row">
+                <span>Costo de envío</span>
+                <span id="desktop-shipping" style="color:#007F2A; font-weight:700;">Gratis</span>
+              </div>
+              <div class="summary-row is-total">
+                <span>Total</span>
+                <span id="desktop-total" data-testid="checkout-desktop-total">MX$ 0.00</span>
+              </div>
+            </div>
+            <button type="button" id="goToPayDesktop" class="chakra-btn-primary">Ir a pagar</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ETAPA 3: Pago Local México (SPEI Instantáneo via XPag Global) -->
+    <section id="stage-payment" class="checkout-stage">
+      <div class="layout-content-container">
+        <div class="layout-left-section">
+          <div class="spei-review-strip">
+            <div>
+              <strong>Entrega a domicilio:</strong> <span id="review-address-line"></span>
+              <span style="margin:0 8px; color:#CCC;">|</span>
+              <span id="review-shipping-line"></span>
+            </div>
+            <button type="button" id="backToDeliveryBtn" class="address-edit-link">Editar entrega</button>
+          </div>
+
+          <div class="checkout-card">
+            <div class="checkout-card-header" style="margin-bottom:14px;">
+              <h2 class="checkout-card-title">Selecciona tu método de pago</h2>
+            </div>
+
+            <label class="payment-method-card" for="pay-method-spei" id="pay-method-spei-card">
+              <div class="payment-method-top">
+                <div class="payment-method-left">
+                  <input type="radio" id="pay-method-spei" name="paymentMethod" value="spei" checked />
+                  <div>
+                    <p class="payment-method-name">Transferencia bancaria SPEI</p>
+                  </div>
+                </div>
+                <img src="assets/icons/spei-logo.svg" alt="SPEI" class="payment-spei-logo" />
+              </div>
+              <p class="payment-method-desc">
+                Paga al instante desde la aplicación o banca en línea de cualquier banco en México. Confirmación automática sin comisiones adicionales.
+              </p>
+              <div class="spei-banks-row" style="margin-bottom:0; padding-left:30px;" aria-label="Bancos compatibles">
+                <span class="spei-bank-pill">BBVA</span>
+                <span class="spei-bank-pill">Banorte</span>
+                <span class="spei-bank-pill">Santander</span>
+                <span class="spei-bank-pill">Citibanamex</span>
+                <span class="spei-bank-pill">Nu México</span>
+                <span class="spei-bank-pill">Banco Azteca</span>
+                <span class="spei-bank-pill">Mercado Pago</span>
+              </div>
+            </label>
+          </div>
+
+          <!-- Card de Seguridad y Protección -->
+          <div class="security-trust-card">
+            <img src="assets/icons/security_lock.svg" alt="Compra segura" class="security-trust-icon" />
+            <div>
+              <h3 class="security-trust-title">Compra 100% segura y protegida</h3>
+              <p class="security-trust-text">
+                Tus datos personales y tu transferencia SPEI se procesan mediante conexión cifrada. Tu pedido queda respaldado por la Garantía de Satisfacción de Sodimac México.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="layout-right-section">
+          <div class="summary-card">
+            <h3 class="summary-title">Resumen del pedido</h3>
+            <div class="summary-items" id="payment-summary-items"></div>
+            <div class="summary-totals">
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="payment-subtotal">MX$ 0.00</span>
+              </div>
+              <div class="summary-row">
+                <span>Envío</span>
+                <span id="payment-shipping">Gratis</span>
+              </div>
+              <div class="summary-row is-total">
+                <span>Total a pagar</span>
+                <span id="payment-total" data-testid="payment-desktop-total">MX$ 0.00</span>
+              </div>
+            </div>
+            <button type="button" id="payWithSpeiDesktop" class="chakra-btn-primary">Pagar con SPEI</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONFIRMACIÓN DE PAGO -->
+    <section id="stage-confirmed" class="checkout-stage">
+      <div class="success-card" data-testid="checkout-confirmed-screen">
+        <div class="success-icon-circle">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h1 style="margin:0 0 8px; font-size:24px; color:#343E49;">¡Gracias por tu compra!</h1>
+        <p style="margin:0; font-size:15px; color:#555;">Tu pago vía SPEI ha sido confirmado exitosamente.</p>
+
+        <div class="success-details-box">
+          <div><strong>Número de pedido:</strong> <span id="conf-order-id">---</span></div>
+          <div><strong>Folio SPEI / Referencia:</strong> <span id="conf-e2e">---</span></div>
+          <div><strong>Correo de confirmación:</strong> <span id="conf-email">---</span></div>
+          <div><strong>Dirección de envío:</strong> <span id="conf-address">---</span></div>
+          <div><strong>Método de envío:</strong> <span id="conf-shipping">---</span></div>
+          <div><strong>Total pagado:</strong> <span id="conf-total" style="color:#007F2A; font-weight:700;">---</span></div>
+        </div>
+
+        <a href="index.html" class="chakra-btn-primary" style="max-width:280px; margin:0 auto; text-decoration:none;">Volver a la tienda</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de Pago SPEI (se abre al hacer clic en Pagar con SPEI, sin cronómetro) -->
+  <div id="spei-modal-backdrop" class="spei-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="spei-modal-title">
+    <div class="spei-modal-panel" data-testid="spei-payment-modal">
+      <div class="spei-modal-header">
+        <div class="spei-modal-title-group">
+          <img src="assets/icons/spei-logo.svg" alt="SPEI" style="height:26px; width:auto;" />
+          <h2 id="spei-modal-title" style="margin:0; font-size:17px; font-weight:700; color:#343E49;">Transferencia Bancaria SPEI</h2>
+        </div>
+        <button type="button" id="closeSpeiModalBtn" class="spei-modal-close" aria-label="Cerrar">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M1 1 L23 23"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M23 1 L1 23"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="spei-modal-body">
+        <!-- Loading State -->
+        <div id="spei-loading" style="padding:36px 0; text-align:center;">
+          <p style="font-size:16px; font-weight:700; color:#343E49; margin:0 0 6px;">Generando tu CLABE interbancaria...</p>
+          <p style="font-size:13px; color:#666; margin:0;">Conectando con el sistema de pagos SPEI</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="spei-error-box" style="display:none; padding:18px; border-radius:6px; background:#FEF2F2; border:1px solid #FECACA;">
+          <p id="spei-error-msg" style="margin:0 0 12px; color:#991B1B; font-weight:700; font-size:14px;"></p>
+          <button type="button" id="retrySpeiBtn" class="chakra-btn-secondary">Intentar nuevamente</button>
+        </div>
+
+        <!-- Active SPEI Instructions -->
+        <div id="spei-instructions" style="display:none;">
+          <div class="spei-status-banner">
+            <div><span class="spei-pulse-dot"></span>Esperando confirmación de tu transferencia</div>
+          </div>
+
+          <div class="spei-data-grid">
+            <div class="spei-data-box is-clabe">
+              <div>
+                <div class="spei-data-label">CLABE Interbancaria (18 dígitos)</div>
+                <div class="spei-data-value" id="spei-clabe-display" data-testid="spei-clabe-value">---</div>
+              </div>
+              <button type="button" class="copy-btn is-primary" id="copy-clabe-btn">Copiar CLABE</button>
+            </div>
+
+            <div class="spei-data-box">
+              <div>
+                <div class="spei-data-label">Monto exacto a transferir</div>
+                <div class="spei-data-value" id="spei-amount-display" data-testid="spei-amount-value">MX$ 0.00</div>
+              </div>
+              <button type="button" class="copy-btn" id="copy-amount-btn">Copiar monto</button>
+            </div>
+
+            <div class="spei-data-box">
+              <div>
+                <div class="spei-data-label">Banco destino</div>
+                <div class="spei-data-value" id="spei-bank-display">FINCO PAY</div>
+              </div>
+            </div>
+
+            <div class="spei-data-box">
+              <div>
+                <div class="spei-data-label">Beneficiario</div>
+                <div class="spei-data-value" id="spei-beneficiary-display">XPag Global</div>
+              </div>
+            </div>
+
+            <div class="spei-data-box">
+              <div>
+                <div class="spei-data-label">Referencia</div>
+                <div class="spei-data-value" id="spei-ref-display">---</div>
+              </div>
+              <button type="button" class="copy-btn" id="copy-ref-btn">Copiar</button>
+            </div>
+          </div>
+
+          <div class="spei-exact-warning">
+            <strong>Importante:</strong> Transfiere el <strong>monto exacto</strong> indicado arriba para que tu pago se acredite de forma automática.
+          </div>
+
+          <h4 style="margin:0 0 8px; font-size:14px; color:#343E49;">Instrucciones para pagar</h4>
+          <ol class="spei-steps-list">
+            <li>Ingresa a la aplicación o banca en línea de tu banco y selecciona <strong>Transferir / SPEI</strong>.</li>
+            <li>Pega la <strong>CLABE de 18 dígitos</strong> y verifica el banco destino.</li>
+            <li>Ingresa el monto exacto y confirma. Esta ventana se actualizará automáticamente al recibir tu pago.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Sticky Bottom Summary (visible on Stage 2 & Stage 3 on <= 900px) -->
+  <div class="mobile-summary-bar" id="mobile-summary-bar" style="display:none;">
+    <div id="mobile-summary-drawer" class="mobile-summary-drawer">
+      <div id="mobile-summary-items" class="summary-items" style="margin-bottom:10px;"></div>
+      <div class="summary-row" style="margin-bottom:4px;">
+        <span>Subtotal</span>
+        <span id="mobile-subtotal">MX$ 0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Envío</span>
+        <span id="mobile-shipping">Gratis</span>
+      </div>
+    </div>
+    <div class="mobile-summary-toggle" id="mobile-summary-toggle">
+      <span style="font-size:16px; font-weight:700; color:#343E49;">Total: <span id="mobile-total" data-testid="checkout-mobile-total">MX$ 0.00</span></span>
+      <span id="mobile-summary-arrow" style="font-size:13px; color:#0072CE; font-weight:700;">Ver detalle ▲</span>
+    </div>
+    <button type="button" id="goToPayMobile" class="chakra-btn-primary">Ir a pagar</button>
+    <button type="button" id="payWithSpeiMobile" class="chakra-btn-primary" style="display:none;">Pagar con SPEI</button>
+  </div>
+
+  <script src="assets/js/checkout.js"></script>
+</body>
+</html>

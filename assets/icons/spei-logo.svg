@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="32" viewBox="0 0 84 32" fill="none">
+  <rect width="84" height="32" rx="4" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <path d="M12 10h6l-3 12H9l3-12z" fill="#003B71"/>
+  <path d="M19 10h6l-3 12h-6l3-12z" fill="#0072CE"/>
+  <text x="29" y="21" font-family="Lato, Arial, sans-serif" font-size="14" font-weight="900" letter-spacing="0.5" fill="#003B71">SPEI</text>
+</svg>

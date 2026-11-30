@@ -1,0 +1,1916 @@
+{
+  "https://www.sodimac.com.mx/static/styles/burbujas-cyber2.css": {
+    "folder": "cssV2",
+    "filename": "burbujas-cyber2_152ab606c0.css",
+    "ext": ".css",
+    "relativePath": "assets/css/v2/burbujas-cyber2_152ab606c0.css"
+  },
+  "https://www.sodimac.com.mx/css/falabella/landingWhite.css": {
+    "folder": "cssV2",
+    "filename": "landingWhite_106eb76a23.css",
+    "ext": ".css",
+    "relativePath": "assets/css/v2/landingWhite_106eb76a23.css"
+  },
+  "https://static.falabella.io/content-renderer/f9bbaed4/_next/static/css/413932f506b0410e.css": {
+    "folder": "cssV2",
+    "filename": "413932f506b0410e_a70d49956b.css",
+    "ext": ".css",
+    "relativePath": "assets/css/v2/413932f506b0410e_a70d49956b.css"
+  },
+  "https://static.falabella.io/content-renderer/f9bbaed4/_next/static/css/f63efabd58e2561f.css": {
+    "folder": "cssV2",
+    "filename": "f63efabd58e2561f_72bc01ed76.css",
+    "ext": ".css",
+    "relativePath": "assets/css/v2/f63efabd58e2561f_72bc01ed76.css"
+  },
+  "https://static.falabella.io/content-renderer/f9bbaed4/_next/static/css/ce402ee96c190fc2.css": {
+    "folder": "cssV2",
+    "filename": "ce402ee96c190fc2_7534b62915.css",
+    "ext": ".css",
+    "relativePath": "assets/css/v2/ce402ee96c190fc2_7534b62915.css"
+  },
+  "https://static.falabella.io/content-renderer/f9bbaed4/_next/static/css/c015b361e82b3f6c.css": {
+    "folder": "cssV2",
+    "filename": "c015b361e82b3f6c_9594daec30.css",
+    "ext": ".css",
+    "relativePath": "assets/css/v2/c015b361e82b3f6c_9594daec30.css"
+  },
+  "https://www.sodimac.cl/static/in-page/content_in_page.css": {
+    "folder": "cssV2",
+    "filename": "content_in_page_5eb05e2cce.css",
+    "ext": ".css",
+    "relativePath": "assets/css/v2/content_in_page_5eb05e2cce.css"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/fonts/Lato-Light.woff2": {
+    "folder": "fonts",
+    "filename": "Lato-Light_f196f843a2.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/Lato-Light_f196f843a2.woff2"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/fonts/Lato-Regular.woff2": {
+    "folder": "fonts",
+    "filename": "Lato-Regular_63bf17569b.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/Lato-Regular_63bf17569b.woff2"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/fonts/Lato-Italic.woff2": {
+    "folder": "fonts",
+    "filename": "Lato-Italic_53aa89735a.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/Lato-Italic_53aa89735a.woff2"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/fonts/Lato-Bold.woff2": {
+    "folder": "fonts",
+    "filename": "Lato-Bold_71499017f6.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/Lato-Bold_71499017f6.woff2"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/fonts/Lato-Black.woff2": {
+    "folder": "fonts",
+    "filename": "Lato-Black_246fbfacae.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/Lato-Black_246fbfacae.woff2"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/icons/fonts/sodimac.woff2?fu3jcb": {
+    "folder": "fonts",
+    "filename": "sodimac_035d36038c.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/sodimac_035d36038c.woff2"
+  },
+  "https://www.sodimac.com.mx/fonts/sodimac.woff?fu3jcb": {
+    "folder": "fonts",
+    "filename": "sodimac_36c0906c70.woff",
+    "ext": ".woff",
+    "relativePath": "assets/fonts/sodimac_36c0906c70.woff"
+  },
+  "https://www.sodimac.com.mx/fonts/sodimac.ttf?fu3jcb": {
+    "folder": "fonts",
+    "filename": "sodimac_c27e469e80.ttf",
+    "ext": ".ttf",
+    "relativePath": "assets/fonts/sodimac_c27e469e80.ttf"
+  },
+  "https://www.sodimac.com.mx/fonts/sodimac.svg?fu3jcb": {
+    "folder": "icons",
+    "filename": "sodimac_c01c85b745.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/sodimac_c01c85b745.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blt81992037b3a68062/64e8cbd72ca0795c4a0752e1/location_pin.svg": {
+    "folder": "icons",
+    "filename": "location_pin_9f4844a7ac.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/location_pin_9f4844a7ac.svg"
+  },
+  "https://www.sodimac.com.mx/static/bot-opinion/img/danos-tu-opinion.svg": {
+    "folder": "icons",
+    "filename": "danos-tu-opinion_d1dc018785.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/danos-tu-opinion_d1dc018785.svg"
+  },
+  "https://www.sodimac.com.mx/static/bot-opinion/img/mob-danos-tu-opinion.svg": {
+    "folder": "icons",
+    "filename": "mob-danos-tu-opinion_2db279831b.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/mob-danos-tu-opinion_2db279831b.svg"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blt20200aeb7f9d12ce/Lato.css": {
+    "folder": "cssV2",
+    "filename": "Lato_627bccabab.css",
+    "ext": ".css",
+    "relativePath": "assets/css/v2/Lato_627bccabab.css"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt4f1281350de24a19/685e7e01c4e1f4929d8deb76/Union.svg": {
+    "folder": "icons",
+    "filename": "Union_31e7df6b3d.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/Union_31e7df6b3d.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt774145f0f0ebcb42/685e7d61c3f5b9468240840e/hr-3-search-desktop.svg": {
+    "folder": "icons",
+    "filename": "hr-3-search-desktop_b8b3684045.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/hr-3-search-desktop_b8b3684045.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt5c6846b38087c79c/6b08b754dae41d6cfac7787e/bnn-cross-Paypal-mob.gif?auto=webp&quality=70&width=90p": {
+    "folder": "images",
+    "filename": "bnn-cross-Paypal-mob_42a757a090.gif",
+    "ext": ".gif",
+    "relativePath": "assets/images/bnn-cross-Paypal-mob_42a757a090.gif"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt3edf799ea9ffb6d8/6aecf734d1a90dac2a3fb325/Burbujas_Sup%C3%A9riores_web-Burbujas_Sup%C3%A9riores_app-bf2026-NAVIDAD.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-Burb_00deea649d.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-Burb_00deea649d.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltbe381dbe3a282687/6ad6607df822dcdcc58054d3/Burbujas_Sup%C3%A9riores_app-bf2026-MUEBLESJARDIN-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_app-bf20_3c5797b269.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_app-bf20_3c5797b269.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt7883a60bbe3818f8/6b059a659d4b521456491c6b/Recurso_32.png": {
+    "folder": "images",
+    "filename": "Recurso_32_bb708b5a67.png",
+    "ext": ".png",
+    "relativePath": "assets/images/Recurso_32_bb708b5a67.png"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltcda532a048100d7f/6ad6607d75da6122993d574f/Burbujas_Sup%C3%A9riores_app-bf2026-ELECTRODOMESTICOS-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_app-bf20_10e3be1da8.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_app-bf20_10e3be1da8.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt246204850a2faa9c/6ad6608698f3c83442b7bdd5/Burbujas_Sup%C3%A9riores_web-Burbujas_Sup%C3%A9riores_app-bf2026-HERRAMIENTAS-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-Burb_95b26eda7e.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-Burb_95b26eda7e.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt6f9c9db66372ddbf/6ad6607dea473270f131143e/Burbujas_Sup%C3%A9riores_app-bf2026-PUERTAS-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_app-bf20_3b17adedd9.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_app-bf20_3b17adedd9.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt6cb4777611034e29/6ad69111f822dc9dca805710/Burbujas_Sup%C3%A9riores_web-Burbujas_Sup%C3%A9riores_app-bf2026-CONSTRUCTOR-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-Burb_422ba286a0.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-Burb_422ba286a0.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt876e5b9dc49ea560/6b092b5eeb41e259954048f7/VTN-CYBER-27NOV-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "VTN-CYBER-27NOV-MOB_d410ed45b9.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-27NOV-MOB_d410ed45b9.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf72a320334829bfa/6b0898fbdae41d341cc777f4/VTN-CYBER-MUEBLES-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "VTN-CYBER-MUEBLES-MOB_b070eb0c99.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-MUEBLES-MOB_b070eb0c99.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt7a4c96892e9d4701/6b09d09b9d4b521a5849330a/VTN-CYBER-AIRE-LIBRE-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "VTN-CYBER-AIRE-LIBRE-MOB_c371569222.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-AIRE-LIBRE-MOB_c371569222.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltabf1837df64fb6d5/6b075788456a436885134a5f/VTN-CYBER-PISOS-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "VTN-CYBER-PISOS-MOB_83e455a156.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-PISOS-MOB_83e455a156.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blta7a86f7e9da4c1f0/6b08980d1312d1371531010b/VTN-CYBER-BANO-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "VTN-CYBER-BANO-MOB_8136f705f5.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-BANO-MOB_8136f705f5.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt71f5577f899d9326/6b04d78c1406636230c87251/VTN-CYBER-LINEA-BLANCA-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "VTN-CYBER-LINEA-BLANCA-MOB_038c09e5a1.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-LINEA-BLANCA-MOB_038c09e5a1.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt35df731a4a76dce1/6b0771a0247fd21ce38a591f/VTN-CYBER-JARDIN-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "VTN-CYBER-JARDIN-MOB_fc84918843.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-JARDIN-MOB_fc84918843.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt68372d9c7254c4f2/6b051f5beb41e246b84031ac/Muebles-de-Oficina-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Muebles-de-Oficina-DESK_6fde94b8f4.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Muebles-de-Oficina-DESK_6fde94b8f4.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt34bf3ec6d2b2ba7c/6b051f5b247fd251c98a4bf0/Colchones-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Colchones-DESK_36e1646404.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Colchones-DESK_36e1646404.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltab939751354321b4/6b051f5b51237979cee290f4/Escaleras-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Escaleras-DESK_726a03fad1.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Escaleras-DESK_726a03fad1.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltb1d7511e9de1775d/6b052062407782127d58e6e9/Botes-de-Basura-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Botes-de-Basura-DESK_27d055ae32.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Botes-de-Basura-DESK_27d055ae32.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blte99cfcbdaa670b54/6b051f5b58ed8e199c229f49/Climatizaci%C3%B3n-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Climatizaci_n-DESK_374fc7fdfa.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Climatizaci_n-DESK_374fc7fdfa.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd6ab40064928fe2d/6b051f5beb41e261f44031a8/Hornos-y-Parrillas-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Hornos-y-Parrillas-DESK_4c0e15b7e0.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Hornos-y-Parrillas-DESK_4c0e15b7e0.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt3785d014ef82c002/6b051f5b4474748868001a36/Pisos-Vinilicos-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Pisos-Vinilicos-DESK_60952a16d7.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Pisos-Vinilicos-DESK_60952a16d7.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blta346b9f171644916/6b051f5b1312d14ab830eb63/Obra-Gruesa-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Obra-Gruesa-DESK_32b3ff0b28.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Obra-Gruesa-DESK_32b3ff0b28.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc99803f40b731fb9/6b07755358ed8e9cf822ac4d/OPU-DESK.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "OPU-DESK_f18167d48f.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/OPU-DESK_f18167d48f.jpg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_001/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_52c06f873e.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_52c06f873e.webp"
+  },
+  "https://media.falabella.com/sodimacMX/100161_300/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_17a56940d4.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_17a56940d4.webp"
+  },
+  "https://media.falabella.com/sodimacMX/905925_1/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_fc820e6970.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_fc820e6970.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blt05ce47e85bef68f3/64c12e914cd57962e4a5666c/Oportunidad_unica.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "Oportunidad_unica_73e81bd921.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/Oportunidad_unica_73e81bd921.svg"
+  },
+  "https://media.falabella.com/sodimacMX/619426_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_614ea125cf.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_614ea125cf.webp"
+  },
+  "https://media.falabella.com/sodimacMX/126195_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_8aab2959ee.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_8aab2959ee.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9100997_400/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_d4a582ada6.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_d4a582ada6.webp"
+  },
+  "https://media.falabella.com/sodimacMX/585734_02/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_674fc557dc.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_674fc557dc.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9050248_02/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_47ffac7100.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_47ffac7100.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9176004_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_5e8197996c.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_5e8197996c.webp"
+  },
+  "https://media.falabella.com/sodimacMX/926639_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_7d59cba9e5.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_7d59cba9e5.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9069526_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_b1d6b993f7.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_b1d6b993f7.webp"
+  },
+  "https://media.falabella.com/sodimacMX/827789_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_694b36255e.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_694b36255e.webp"
+  },
+  "https://media.falabella.com/sodimacMX/8993335_001/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_b4bc667475.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_b4bc667475.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9047204_400/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_c398c101b8.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_c398c101b8.webp"
+  },
+  "https://media.falabella.com/sodimacMX/139246_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_d7670d7ebf.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_d7670d7ebf.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9179488_03/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_b7513579cb.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_b7513579cb.webp"
+  },
+  "https://media.falabella.com/sodimacMX/942596_002/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_6e17afc8cf.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_6e17afc8cf.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9105433_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_387faf384d.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_387faf384d.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltfb47d4d3b41528c1/6b0471bf10f470547113e7b0/Landing-grid-grande--desk-y-mob-comedores.jpg?auto=webp&quality=70&width=100p": {
+    "folder": "images",
+    "filename": "Landing-grid-grande--desk-y-_344878458d.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Landing-grid-grande--desk-y-_344878458d.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blta5d0a2548d0dc28e/6b0471bf4499b40a8c512792/Landing-grid--chica-desk-y-mob-closet.jpg?auto=webp&quality=70&width=100p": {
+    "folder": "images",
+    "filename": "Landing-grid--chica-desk-y-m_26fe4c6773.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Landing-grid--chica-desk-y-m_26fe4c6773.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt3754cfc4ed8dc2d4/6b0471c010f4709a4e13e7b4/Landing-grid--chica-desk-y-mob-sofa.jpg?auto=webp&quality=70&width=100p": {
+    "folder": "images",
+    "filename": "Landing-grid--chica-desk-y-m_00cd6e0878.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Landing-grid--chica-desk-y-m_00cd6e0878.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf7719657be63f233/6b0471bfda47c4217abde2cb/Landing-grid--chica-desk-y-mobm-ubles.jpg?auto=webp&quality=70&width=100p": {
+    "folder": "images",
+    "filename": "Landing-grid--chica-desk-y-m_b67def3f75.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Landing-grid--chica-desk-y-m_b67def3f75.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt75054f53fb3a0ecf/6b0471c0dae41dfcd5c75f31/Landing-grid--chica-desk-y-mob-sillones.jpg?auto=webp&quality=70&width=100p": {
+    "folder": "images",
+    "filename": "Landing-grid--chica-desk-y-m_33cf9e6c65.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Landing-grid--chica-desk-y-m_33cf9e6c65.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc8595a195b28d774/6b09b4e410f4706e1e140374/holding-mob-jardinjpg.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "holding-mob-jardinjpg_49bd017cd5.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-mob-jardinjpg_49bd017cd5.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc628845ea1f40f29/6b09b4e480e5411ba547b5e1/holding-mob-cocina.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "holding-mob-cocina_87620488d6.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-mob-cocina_87620488d6.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc348c6f41d843331/6b09b4e4175b8e297e4ae8e5/holding-mob-alimentos.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "holding-mob-alimentos_5212885f7a.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-mob-alimentos_5212885f7a.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc6652b72d3384c0b/6b09c552389323a962ea2c2e/grande-holding-mob-juegos.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-juegos_0461b61ec0.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-juegos_0461b61ec0.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt36b8641528e0cf30/6b09b784e4fef34bb5ff1d09/holding-mob-mesas.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "holding-mob-mesas_583121411d.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-mob-mesas_583121411d.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltb1c1fd20190d6086/6b09b7834499b4f4c451433a/holding-mob-bancas.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "holding-mob-bancas_a02a5bf8fc.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-mob-bancas_a02a5bf8fc.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltfa76adb0126f6521/6b0485964e093dd663470b94/grande-holding-mob-asadores4.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-asadores4_42e52abf22.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-asadores4_42e52abf22.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt4cee06c08bd5005c/6b04859610f470363313e859/grande-holding-mob-pergolas.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-pergolas_8854c07520.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-pergolas_8854c07520.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt4fc1bf03e59b8123/6b0485901312d11efb30e794/grande-holding-desk-camping.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-desk-camping_659d540fb1.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-desk-camping_659d540fb1.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc3436a4d35b13b5a/6b0504e551237980f8e29093/BNN-COMPLETO-CYBER-MASCOTAS-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "BNN-COMPLETO-CYBER-MASCOTAS-_dcccd8566f.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/BNN-COMPLETO-CYBER-MASCOTAS-_dcccd8566f.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9f1e86772a2b0219/6b0486fb1312d17c3f30e7a7/grande-holding-mob-hornos.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-hornos_666a8faf6e.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-hornos_666a8faf6e.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd8d715e08ab74665/6b0486fbda47c4e025bde455/grande-holding-mob-licuadora.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-licuadora_12215e33bd.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-licuadora_12215e33bd.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf4e1e328f9f7c79b/6b0486fbafd786b84ab3b973/grande-holding-mob-cafeterias.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-cafeteria_a0779b962e.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-cafeteria_a0779b962e.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt2d7bf85dd8377d17/6b0486fb58ed8ed289229bda/grande-holding-mob-freidoras.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-freidoras_7463f7a241.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-freidoras_7463f7a241.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltca5b03ac0820690f/6b09cef0907b6a6eb5135827/grande-holding-mob-estantes.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-estantes_2551448bd0.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-estantes_2551448bd0.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9c479475fe5b6d16/6b09cef1e56da3a956092850/grande-holding-mob-espejos.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-espejos_32e406f88f.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-espejos_32e406f88f.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt85598345094a1c5b/6b09cef15123794a6ce2a982/grande-holding-mob-ropa-de-cama.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "grande-holding-mob-ropa-de-c_44d92b38e4.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-ropa-de-c_44d92b38e4.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt85ed2d05f8b4d307/6b051980247fd2821f8a4bdf/BNN-COMPLETO-CYBER-LIMPIEZA-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "BNN-COMPLETO-CYBER-LIMPIEZA-_86ecfef624.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/BNN-COMPLETO-CYBER-LIMPIEZA-_86ecfef624.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc827fed5aaf7ba1f/6b0519fa3e1698fa3b595521/BNN-DOBLE-CYBER-COCINA-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "BNN-DOBLE-CYBER-COCINA-MOB_c9edce458b.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/BNN-DOBLE-CYBER-COCINA-MOB_c9edce458b.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt371a36278366060f/6b0519c0da47c4c478bde75b/BNN-DOBLE-CYBER-ILUMINACION-MOB.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "BNN-DOBLE-CYBER-ILUMINACION-_0519fe74f9.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/BNN-DOBLE-CYBER-ILUMINACION-_0519fe74f9.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt5437c6e2dc3c5d06/6b021f625fe6e6fcf982f70a/holding-banner-hidrolavadora-mob.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "holding-banner-hidrolavadora_1c6c0f25c2.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-banner-hidrolavadora_1c6c0f25c2.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9547748e916e7afb/6b021f84b2a29265f6746cb3/holding-banner-organizacion-mob.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "holding-banner-organizacion-_c24d45c883.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-banner-organizacion-_c24d45c883.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blta77c00fafcc1e995/6b0226aee56da38eed090907/Killer-Herramientas_con_descuento_CYBER_2026-8867267.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "Killer-Herramientas_con_desc_db623032a7.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Killer-Herramientas_con_desc_db623032a7.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf80adfdfb446105c/6b05d379456a436caf134271/Killer-Herramientas_con_descuento_CYBER_2026-258253.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "Killer-Herramientas_con_desc_171de34648.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Killer-Herramientas_con_desc_171de34648.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltda65fa09ddae8cf5/6b0226ae5fe6e6213a82f710/Killer-Herramientas_con_descuento_CYBER_2026-938602.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "Killer-Herramientas_con_desc_07bd30faa9.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Killer-Herramientas_con_desc_07bd30faa9.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt12c53253cb4b1b7d/6b0226afb2a292ea6e746cb7/Killer-Herramientas_con_descuento_CYBER_2026-9096582.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "Killer-Herramientas_con_desc_1c2a8481f5.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Killer-Herramientas_con_desc_1c2a8481f5.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt21bc90655e0f1fc4/6b0226ae10f4708b1713e26e/Killer-Herramientas_con_descuento_CYBER_2026-116769.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "Killer-Herramientas_con_desc_ccbf3cc6d3.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Killer-Herramientas_con_desc_ccbf3cc6d3.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt00a1fca67c0b8289/6b0226ae82d8ae36a4543355/Killer-Herramientas_con_descuento_CYBER_2026-13273X.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "Killer-Herramientas_con_desc_8f76ba50de.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Killer-Herramientas_con_desc_8f76ba50de.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltee9afd0ff025930b/6b02369fda47c42e81bddddd/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-tinacos.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_2fd3a3249a.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_2fd3a3249a.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt729dd89fbc7aa3d1/6b02369e4474741430001086/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-puertas.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_8879555c0c.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_8879555c0c.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt719321e40c4223d9/6b02369f5fe6e6fc0f82f716/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-pintura.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_2bb449d6fe.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_2bb449d6fe.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt67829fbe090b2b35/6b02369e4077822f4f58dcb5/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-escalera.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_f7a4b3ccc2.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_f7a4b3ccc2.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltce87cc054e24ca45/6b02369e44b2921e33f72436/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-toldo.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_04fa0b24c9.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_04fa0b24c9.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blta60b4c73aa9b9634/6b02369f32e91e1d5f75cde2/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-tanque.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_df4239a96a.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_df4239a96a.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blte3084a2f415d528c/6b08898dafd786bb90b3d3c6/killer_web-abrerejas-CYBER_2026-correct.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "killer_web-abrerejas-CYBER_2_c4a59a0084.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/killer_web-abrerejas-CYBER_2_c4a59a0084.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd1b48681d3997154/6b04530bafd786dcbcb3b635/killer_web-Cerradura-CYBER_2026.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "killer_web-Cerradura-CYBER_2_c757d8e854.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/killer_web-Cerradura-CYBER_2_c757d8e854.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt25aad6cffc987b02/6b04530bd43c5fcaf96669d4/killer_web-Diablos_de_carga-CYBER_2026.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "killer_web-Diablos_de_carga-_119883faba.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/killer_web-Diablos_de_carga-_119883faba.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf433b94777c5a6bd/6b04530b4499b43420512574/killer_web-Ropa_de_Seguridad-CYBER_2026.jpg?auto=webp&height=300&width=300": {
+    "folder": "images",
+    "filename": "killer_web-Ropa_de_Seguridad_87448a472a.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/killer_web-Ropa_de_Seguridad_87448a472a.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt75bfa4203cf5edae/6b05b9b14474744e97001dc0/Art%C3%ADculos_ferreteria-CYBER26-HOME.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "Art_culos_ferreteria-CYBER26_af6c051012.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Art_culos_ferreteria-CYBER26_af6c051012.jpg"
+  },
+  "https://media.falabella.com/sodimacMX/718548_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_302d8553b0.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_302d8553b0.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9002022_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_82c294a5ce.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_82c294a5ce.webp"
+  },
+  "https://media.falabella.com/sodimacMX/9186123_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_8e49448bd0.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_8e49448bd0.webp"
+  },
+  "https://media.falabella.com/sodimacMX/582379_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_6e81722b85.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_6e81722b85.webp"
+  },
+  "https://media.falabella.com/sodimacMX/896713_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_66f293eb2f.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_66f293eb2f.webp"
+  },
+  "https://media.falabella.com/sodimacMX/672076_01/w=276,h=276,fit=pad": {
+    "folder": "images",
+    "filename": "w_276_h_276_fit_pad_d52b3af63b.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_276_h_276_fit_pad_d52b3af63b.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt7a225e0e9429d961/6a3adfbf267c4220b5ff9228/banner-clima-mob.jpg?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "banner-clima-mob_feedd9a14e.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/banner-clima-mob_feedd9a14e.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc41259a7c614d421/694f1092cf745963efbc1938/1cemix.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "1cemix_d8b2b38776.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/1cemix_d8b2b38776.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt17c1a353849fce08/694f10a4908bb13b9dc76391/makita.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "makita_95e387bc45.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/makita_95e387bc45.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blta78cf46802c6ccb0/694f109250dc7c9f79a09829/3Bticino.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "3Bticino_ce56e47d1a.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/3Bticino_ce56e47d1a.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt711d2093cf420ba8/694f10a48221537d030e19bd/byn-bauker.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "byn-bauker_988b1a9738.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/byn-bauker_988b1a9738.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd9195ceaaf52f40a/694f10925bc781ba77472fcb/5Mabe.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "5Mabe_1038f31a01.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/5Mabe_1038f31a01.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt8622605d9c879cfb/694f10a4cf74596879bc1940/lg.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "lg_863077e197.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/lg_863077e197.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt5d05c525100c14f7/694f10a4db99064fa3eb71c0/porcelanite.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "porcelanite_702ccd1560.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/porcelanite_702ccd1560.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt57e1c28806d60c18/694f1092c52b647e1ee0ef8e/8Kolor.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "8Kolor_0030052b22.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/8Kolor_0030052b22.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt3534cf6257c8a60d/694f109267fae375aa049b2e/9Truper.webp?auto=webp&disable=upscale&quality=70&width=720": {
+    "folder": "images",
+    "filename": "9Truper_d3626bf33c.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/9Truper_d3626bf33c.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt6964797da5ebd5b2/695be07f2146dbf478f886c5/icono_constructor.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "icono_constructor_9fc25f1306.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/icono_constructor_9fc25f1306.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltb032b415fe6c4a44/695be5f1b83bb80b589c09f2/facturacion.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "facturacion_9224be86b9.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/facturacion_9224be86b9.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltee0d689feb1ab075/695be944a750433f35956a60/Whats_ap.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "Whats_ap_7fadf1a4ce.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/Whats_ap_7fadf1a4ce.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt2ceaf20cc39ec12b/695beae7ec41044a0c72fd5f/ico-home-phone.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "ico-home-phone_fa1f674e6d.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/ico-home-phone_fa1f674e6d.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf8f54d29db429725/695bed93a750430cfe956a82/Icons_for_icons_and_info.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "Icons_for_icons_and_info_ff11f5e085.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/Icons_for_icons_and_info_ff11f5e085.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt46cd7c20d7139387/689239453af4c72bc0fc8eb7/ico-home-centro-de-ayuda.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "ico-home-centro-de-ayuda_1a47847522.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/ico-home-centro-de-ayuda_1a47847522.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt2e864a9754b6adea/695beef08a58bd4f228c4416/icono-servicios.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "icono-servicios_f239b1e7e8.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/icono-servicios_f239b1e7e8.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltcc3d940e991a80ca/695bf0e219f3d44ada946335/Compresor.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "Compresor_cf7f7751b7.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/Compresor_cf7f7751b7.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd0d211dc9fabd9cd/695bf155a750435322956aa0/ico-info-dudas-quejas.svg?auto=webp&quality=70&width=100p": {
+    "folder": "icons",
+    "filename": "ico-info-dudas-quejas_8462f78753.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/ico-info-dudas-quejas_8462f78753.svg"
+  },
+  "https://ads.go2perseo.com/trk_o?px=MM%2f%2f9%2fDdLpE%3d&adv_sub=SUBID": {
+    "folder": "images",
+    "filename": "trk_o_c84972a3c3.gif",
+    "ext": ".gif",
+    "relativePath": "assets/images/trk_o_c84972a3c3.gif"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt981517cd95bc95f1/685e7c967539ef5d51770bd7/logo-sodimac-header.svg": {
+    "folder": "icons",
+    "filename": "logo-sodimac-header_d68403458b.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/logo-sodimac-header_d68403458b.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blt12bfc7a09b55ab55/6538d0cfd31953c6b30dbd57/gray_geofinder.svg": {
+    "folder": "icons",
+    "filename": "gray_geofinder_9ceab46b94.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/gray_geofinder_9ceab46b94.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt42ab8bbca43d7a0f/6af515ae2b6f9e53024d3ff5/Campan%CC%83as_y_Especiales.png": {
+    "folder": "images",
+    "filename": "Campan_as_y_Especiales_ebf90325b0.png",
+    "ext": ".png",
+    "relativePath": "assets/images/Campan_as_y_Especiales_ebf90325b0.png"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt95a0504e3a9a904b/68de87e533892a94d3a72931/tree.svg": {
+    "folder": "icons",
+    "filename": "tree_572ef0576b.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/tree_572ef0576b.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt88457e47f29b0a84/68de87efb2e79d7dc00e8cdc/fridge.svg": {
+    "folder": "icons",
+    "filename": "fridge_8d90020614.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/fridge_8d90020614.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/bltd1f574a4b1cca96a/68de8800b2e79d23a50e8cee/futon.svg": {
+    "folder": "icons",
+    "filename": "futon_02d532a9c1.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/futon_02d532a9c1.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blta4a4b425e4aede98/68de87ef1b16f70459dd3c87/plant.svg": {
+    "folder": "icons",
+    "filename": "plant_a95d28ab95.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/plant_a95d28ab95.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt829dec6f75cabf36/68de87e576b3780ba85ecc3c/grill-03.svg": {
+    "folder": "icons",
+    "filename": "grill-03_73d6644c50.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/grill-03_73d6644c50.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt4358c507827df4d7/68de87f076b378c4705ecc40/wc.svg": {
+    "folder": "icons",
+    "filename": "wc_2dc4aac7bd.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/wc_2dc4aac7bd.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt5daf0883faf8de75/68de8806e943491e528e6dee/floor.svg": {
+    "folder": "icons",
+    "filename": "floor_1c77c672f9.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/floor_1c77c672f9.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/bltf30a3bf9f6f470be/68de87f927ff812cd6fb92b9/home-service.svg": {
+    "folder": "icons",
+    "filename": "home-service_fcd4c1bc00.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/home-service_fcd4c1bc00.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt5f1942db26a92131/68de87f9190660ba2e49d9b7/lamp.svg": {
+    "folder": "icons",
+    "filename": "lamp_fcdb049b57.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/lamp_fcdb049b57.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt62861e4b0a214fc6/68de87f9b2e79d6f590e8cea/deco.svg": {
+    "folder": "icons",
+    "filename": "deco_5dd5cc7e26.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/deco_5dd5cc7e26.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt248a878dcb150565/68de87efda1109e6f246a07a/broom.svg": {
+    "folder": "icons",
+    "filename": "broom_40a5eaa94f.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/broom_40a5eaa94f.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt75d5712ec179240b/68de87df2af7557352033456/decor.svg": {
+    "folder": "icons",
+    "filename": "decor_2564ea7de6.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/decor_2564ea7de6.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt0e9206628035ee41/68de87f4a74015a85f0c0eda/performance.svg": {
+    "folder": "icons",
+    "filename": "performance_533aebe893.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/performance_533aebe893.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt64a85d5d02920b6c/68de87eaf24ae205145cde34/door-window.svg": {
+    "folder": "icons",
+    "filename": "door-window_2f61c06525.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/door-window_2f61c06525.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blta0370fc127908415/68de8800a48b8824dbf227d1/shelf.svg": {
+    "folder": "icons",
+    "filename": "shelf_d457a87e66.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/shelf_d457a87e66.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt67e56a5afb923a24/68de87dec511056b6c5b07c8/electricity.svg": {
+    "folder": "icons",
+    "filename": "electricity_123556559b.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/electricity_123556559b.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blte7ca75dc316e210b/68de87efd56ee2e1d3a0497e/bathroom_faucet.svg": {
+    "folder": "icons",
+    "filename": "bathroom_faucet_cbf01c58a6.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/bathroom_faucet_cbf01c58a6.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt4e7649bc1c9ec7df/68de87de1b16f7651cdd3c83/screw.svg": {
+    "folder": "icons",
+    "filename": "screw_02a8b74b53.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/screw_02a8b74b53.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/bltbabe0bfa3daad785/68de87de64143b7ee85c0f61/wheelbarrow.svg": {
+    "folder": "icons",
+    "filename": "wheelbarrow_e064350d1f.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/wheelbarrow_e064350d1f.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd3f9110aad54940b/6b08b756447474774c002ebb/bnn-cross-Paypal-desk.gif?auto=webp&quality=70&width=90p": {
+    "folder": "images",
+    "filename": "bnn-cross-Paypal-desk_e5e548ce9a.gif",
+    "ext": ".gif",
+    "relativePath": "assets/images/bnn-cross-Paypal-desk_e5e548ce9a.gif"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltb28ed4ab9e60431a/6aecf734c4629584c617f892/Burbujas_Sup%C3%A9riores_web-Burbujas_Sup%C3%A9riores_web-bf2026-NAVIDAD.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-Burb_eef6f58b2f.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-Burb_eef6f58b2f.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt0c55a5cc734297da/6ad6607d7a4b456a88dcbfe5/Burbujas_Sup%C3%A9riores_web-bf2026-MUEBLESJARDIN-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-bf20_7cf158cd6b.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-bf20_7cf158cd6b.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blte5d3f58634834653/6b059a65456a43ec96134076/Recurso_31.png": {
+    "folder": "images",
+    "filename": "Recurso_31_d16f080d87.png",
+    "ext": ".png",
+    "relativePath": "assets/images/Recurso_31_d16f080d87.png"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt559992f14b538149/6ad6607d6d19161bba15c0f1/Burbujas_Sup%C3%A9riores_web-bf2026-ELECTRODOMESTICOS-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-bf20_5bac7a3dcf.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-bf20_5bac7a3dcf.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt501748b6c61ced99/6ad690691e0a13c2b17ef034/Burbujas_Sup%C3%A9riores_web-Burbujas_Sup%C3%A9riores_web-bf2026-HERRAMIENTAS-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-Burb_d71471fa23.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-Burb_d71471fa23.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt63c350a05c5d32eb/6ad6607d1e0a13a6ad7eedf3/Burbujas_Sup%C3%A9riores_web-bf2026-PUERTAS-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-bf20_63843a7c68.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-bf20_63843a7c68.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt909f115392441a15/6ad69111bcf6e07638e57ff1/Burbujas_Sup%C3%A9riores_web-Burbujas_Sup%C3%A9riores_web-bf2026-CONSTRUCTOR-100.jpg": {
+    "folder": "images",
+    "filename": "Burbujas_Sup_riores_web-Burb_ccd9f16121.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Burbujas_Sup_riores_web-Burb_ccd9f16121.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blte272bd91028036a3/6b092b5f82d8ae6a025452e3/VTN-CYBER-27NOV-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1920": {
+    "folder": "images",
+    "filename": "VTN-CYBER-27NOV-DESK_47e9bdbca2.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-27NOV-DESK_47e9bdbca2.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf4892a3c5d9c1c53/6b08885432e09085a498f893/VTN-CYBER-MUEBLES-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1920": {
+    "folder": "images",
+    "filename": "VTN-CYBER-MUEBLES-DESK_33e4056c71.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-MUEBLES-DESK_33e4056c71.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt8c31be867c8df68e/6b09d09ce4fef33fdeff1da8/VTN-CYBER-AIRE-LIBRE-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1920": {
+    "folder": "images",
+    "filename": "VTN-CYBER-AIRE-LIBRE-DESK_76bd77a3ab.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-AIRE-LIBRE-DESK_76bd77a3ab.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt1897655558db2a94/6b075765eb41e2488e40404f/VTN-CYBER-PISOS-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1920": {
+    "folder": "images",
+    "filename": "VTN-CYBER-PISOS-DESK_2bbbb9a762.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-PISOS-DESK_2bbbb9a762.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt713beca18cb656d4/6b0758eb1312d1773230fafb/VTN-CYBER-BANO-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1920": {
+    "folder": "images",
+    "filename": "VTN-CYBER-BANO-DESK_e8b98810c5.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-BANO-DESK_e8b98810c5.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltfbef932464bcb4a1/6b04d78d44747446980018f4/VTN-CYBER-LINEA-BLANCA-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1920": {
+    "folder": "images",
+    "filename": "VTN-CYBER-LINEA-BLANCA-DESK_a6d4357dc4.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-LINEA-BLANCA-DESK_a6d4357dc4.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt6a137f47841aa202/6b076c57e4fef336e7ff1373/VTN-CYBER-JARDIN-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1920": {
+    "folder": "images",
+    "filename": "VTN-CYBER-JARDIN-DESK_54cc80f609.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/VTN-CYBER-JARDIN-DESK_54cc80f609.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt68372d9c7254c4f2/6b051f5beb41e246b84031ac/Muebles-de-Oficina-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Muebles-de-Oficina-DESK_19cbdd6f92.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Muebles-de-Oficina-DESK_19cbdd6f92.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt34bf3ec6d2b2ba7c/6b051f5b247fd251c98a4bf0/Colchones-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Colchones-DESK_071de8d571.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Colchones-DESK_071de8d571.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltab939751354321b4/6b051f5b51237979cee290f4/Escaleras-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Escaleras-DESK_8095c3b837.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Escaleras-DESK_8095c3b837.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltb1d7511e9de1775d/6b052062407782127d58e6e9/Botes-de-Basura-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Botes-de-Basura-DESK_345193af53.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Botes-de-Basura-DESK_345193af53.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blte99cfcbdaa670b54/6b051f5b58ed8e199c229f49/Climatizaci%C3%B3n-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Climatizaci_n-DESK_1f4b61a637.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Climatizaci_n-DESK_1f4b61a637.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd6ab40064928fe2d/6b051f5beb41e261f44031a8/Hornos-y-Parrillas-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Hornos-y-Parrillas-DESK_d8ac2a947a.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Hornos-y-Parrillas-DESK_d8ac2a947a.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt3785d014ef82c002/6b051f5b4474748868001a36/Pisos-Vinilicos-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Pisos-Vinilicos-DESK_55f88ce4c9.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Pisos-Vinilicos-DESK_55f88ce4c9.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blta346b9f171644916/6b051f5b1312d14ab830eb63/Obra-Gruesa-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Obra-Gruesa-DESK_3a680c4e1f.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Obra-Gruesa-DESK_3a680c4e1f.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc99803f40b731fb9/6b07755358ed8e9cf822ac4d/OPU-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "OPU-DESK_c7d9639504.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/OPU-DESK_c7d9639504.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9ea755f3ae747da0/6b04922fafd7863ac7b3b9b3/grande-holding-desk-articulos-de-mesa.gif?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-desk-articulo_c81f93c921.gif",
+    "ext": ".gif",
+    "relativePath": "assets/images/grande-holding-desk-articulo_c81f93c921.gif"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt85b59ea5558b82c8/6b04922dda47c493abbde4bd/grande-holding-mob-articulos-de-cocina.gif?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-articulos_62f5b8f912.gif",
+    "ext": ".gif",
+    "relativePath": "assets/images/grande-holding-mob-articulos_62f5b8f912.gif"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltb3508d34da1594da/6b04922c650fcc74d484256c/grande-holding-mob-alimentos.gif?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-alimentos_3098d62467.gif",
+    "ext": ".gif",
+    "relativePath": "assets/images/grande-holding-mob-alimentos_3098d62467.gif"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt560dc9a7022456c3/6b09ca2bafd7863204b3d908/grande-holding-desk-juego-de-balcon.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-desk-juego-de_3c052ec010.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-desk-juego-de_3c052ec010.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9d6cbde32f650ef1/6b048596cb1a0e34318a40b1/grande-holding-mob-muebles-jardin.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-muebles-j_c1324088d6.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-muebles-j_c1324088d6.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9308406fa4bea5c8/6b04859532e91e090475d2f5/grande-holding-mob-banca-de-jardin.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-banca-de-_5647313007.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-banca-de-_5647313007.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltfa76adb0126f6521/6b0485964e093dd663470b94/grande-holding-mob-asadores4.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-asadores4_7b8b2bb8dd.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-asadores4_7b8b2bb8dd.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt4cee06c08bd5005c/6b04859610f470363313e859/grande-holding-mob-pergolas.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-pergolas_af97b4ca98.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-pergolas_af97b4ca98.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt4fc1bf03e59b8123/6b0485901312d11efb30e794/grande-holding-desk-camping.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-desk-camping_9a93e186e1.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-desk-camping_9a93e186e1.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltb6d68a9019f8e9ff/6b050f2feb41e27c2b40318f/BNN-COMPLETO-CYBER-MASCOTAS-DESK.jpg?auto=webp&quality=70&width=90p": {
+    "folder": "images",
+    "filename": "BNN-COMPLETO-CYBER-MASCOTAS-_560f6f66cf.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/BNN-COMPLETO-CYBER-MASCOTAS-_560f6f66cf.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9f1e86772a2b0219/6b0486fb1312d17c3f30e7a7/grande-holding-mob-hornos.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-hornos_c1e2e12f76.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-hornos_c1e2e12f76.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd8d715e08ab74665/6b0486fbda47c4e025bde455/grande-holding-mob-licuadora.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-licuadora_72fccc3884.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-licuadora_72fccc3884.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf4e1e328f9f7c79b/6b0486fbafd786b84ab3b973/grande-holding-mob-cafeterias.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-cafeteria_71cc7dd91c.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-cafeteria_71cc7dd91c.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt2d7bf85dd8377d17/6b0486fb58ed8ed289229bda/grande-holding-mob-freidoras.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-freidoras_f861c4bed2.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-mob-freidoras_f861c4bed2.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt731e09540deab19b/6b04c3d50ad6ef5166d31ccf/grande-holding-desk-estantes.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-desk-estantes_028e3e6cfb.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/grande-holding-desk-estantes_028e3e6cfb.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc2b4f643ed96e3a5/6b04c3d6faa40b58e2f777ae/grande-holding-mob-espejos.gif?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-espejos_1cfd3b5b0b.gif",
+    "ext": ".gif",
+    "relativePath": "assets/images/grande-holding-mob-espejos_1cfd3b5b0b.gif"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt3634a907a6c01d2c/6b04c3d60ad6ef40b9d31cd3/grande-holding-mob-ropa-de-cama.gif?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "grande-holding-mob-ropa-de-c_1fc523a7f8.gif",
+    "ext": ".gif",
+    "relativePath": "assets/images/grande-holding-mob-ropa-de-c_1fc523a7f8.gif"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltb18de97b84fa65b7/6b0519873893234c2eea13ed/BNN-COMPLETO-CYBER-LIMPIEZA-DESK.jpg?auto=webp&quality=70&width=90p": {
+    "folder": "images",
+    "filename": "BNN-COMPLETO-CYBER-LIMPIEZA-_f224b6f11e.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/BNN-COMPLETO-CYBER-LIMPIEZA-_f224b6f11e.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf83b69e9c60a9e82/6b051a1144b292342df72ee1/BNN-DOBLE-CYBER-COCINA-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "BNN-DOBLE-CYBER-COCINA-DESK_1f547aed0a.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/BNN-DOBLE-CYBER-COCINA-DESK_1f547aed0a.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt0d6824dbbd2155ac/6b0519de1406631bbbc87444/BNN-DOBLE-CYBER-ILUMINACION-DESK.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "BNN-DOBLE-CYBER-ILUMINACION-_a4cad1717d.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/BNN-DOBLE-CYBER-ILUMINACION-_a4cad1717d.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9bbdbdfd1355e75b/6b021f510ad6ef1f8ed314c2/holding-banner-hidrolavadora-desk.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "holding-banner-hidrolavadora_4c65210fe4.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-banner-hidrolavadora_4c65210fe4.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt69f7afc30372f4c0/6b021f7310f470d78413e26a/holding-banner-organizacion-desk.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "holding-banner-organizacion-_986f19b515.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/holding-banner-organizacion-_986f19b515.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltcbd02c7d1d6b719e/6b02369f1406630aa9c8695a/Bannner_Grande-Todo_lo_que_necesitas_Web_App-tinacos.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Bannner_Grande-Todo_lo_que_n_70d8d83a2b.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Bannner_Grande-Todo_lo_que_n_70d8d83a2b.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt729dd89fbc7aa3d1/6b02369e4474741430001086/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-puertas.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_e254f9a4bd.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_e254f9a4bd.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt719321e40c4223d9/6b02369f5fe6e6fc0f82f716/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-pintura.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_f555087169.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_f555087169.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt67829fbe090b2b35/6b02369e4077822f4f58dcb5/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-escalera.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_63d98022f8.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_63d98022f8.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltce87cc054e24ca45/6b02369e44b2921e33f72436/Holding_Banner-Todo_lo_que_necesitas_Mediano_Web-toldo.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Holding_Banner-Todo_lo_que_n_b3a4888abf.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Holding_Banner-Todo_lo_que_n_b3a4888abf.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt16d8f793d8d5e844/6b02369f407782346e58dcb9/Bannner_Grande-Todo_lo_que_necesitas_Web_App-tanque.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "Bannner_Grande-Todo_lo_que_n_619edffe20.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/Bannner_Grande-Todo_lo_que_n_619edffe20.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltdbdb92950f35de25/6b05b9c9cb1a0e2fd98a48a1/banner_carrusel_desk-Art%C3%ADculos_ferreteria-CYBER26-HOME.jpg?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "banner_carrusel_desk-Art_cul_166df4a38d.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/banner_carrusel_desk-Art_cul_166df4a38d.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blte46b836dab4803a2/6a3adfd2f2acfe5b49d5357f/banner-clima-desk.jpg?auto=webp&quality=70&width=90p": {
+    "folder": "images",
+    "filename": "banner-clima-desk_b66bc2d678.jpg",
+    "ext": ".jpg",
+    "relativePath": "assets/images/banner-clima-desk_b66bc2d678.jpg"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltc41259a7c614d421/694f1092cf745963efbc1938/1cemix.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "1cemix_93129ff5b1.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/1cemix_93129ff5b1.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt17c1a353849fce08/694f10a4908bb13b9dc76391/makita.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "makita_e318f95380.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/makita_e318f95380.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blta78cf46802c6ccb0/694f109250dc7c9f79a09829/3Bticino.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "3Bticino_f0f09b0d81.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/3Bticino_f0f09b0d81.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt711d2093cf420ba8/694f10a48221537d030e19bd/byn-bauker.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "byn-bauker_c060273839.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/byn-bauker_c060273839.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd9195ceaaf52f40a/694f10925bc781ba77472fcb/5Mabe.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "5Mabe_efc9e04b0a.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/5Mabe_efc9e04b0a.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt8622605d9c879cfb/694f10a4cf74596879bc1940/lg.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "lg_dda060b894.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/lg_dda060b894.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt5d05c525100c14f7/694f10a4db99064fa3eb71c0/porcelanite.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "porcelanite_a3a71ed4ba.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/porcelanite_a3a71ed4ba.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt57e1c28806d60c18/694f1092c52b647e1ee0ef8e/8Kolor.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "8Kolor_c54780a963.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/8Kolor_c54780a963.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt3534cf6257c8a60d/694f109267fae375aa049b2e/9Truper.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "9Truper_aa8d9912cc.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/9Truper_aa8d9912cc.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltee404ba2a87453cb/694f1092b6d249f4ff6908ea/10Scotchbrite.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "10Scotchbrite_d14c42f0ed.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/10Scotchbrite_d14c42f0ed.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt316bdc5052e2a7f5/694f109282a6f131ae40b78f/11Redline.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "11Redline_887684711a.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/11Redline_887684711a.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt1ea84faa72a7c7fd/694f10929f412a6cd2ee1325/12Bozovich.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "12Bozovich_44027c7030.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/12Bozovich_44027c7030.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt5e87cfbd1ef01cf9/694f151327125e620fdb0e17/13Bosch.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "13Bosch_7c37e38246.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/13Bosch_7c37e38246.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt3234fea0001859a3/694f10925bc7813a3d472fcd/14Black-Decker.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "14Black-Decker_baeaab335e.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/14Black-Decker_baeaab335e.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt2e855757eb5166cc/694f1092762a59dd0720bf04/15Rotoplast.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "15Rotoplast_2d672cfc9b.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/15Rotoplast_2d672cfc9b.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf02b482694c1574f/694f109ca88d5c2a00b33581/16Scheneider-Electric.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "16Scheneider-Electric_1b1c9d3947.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/16Scheneider-Electric_1b1c9d3947.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt28b62343425cad3b/694f109c8965beecc1ba3940/17Crest.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "17Crest_c43534f130.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/17Crest_c43534f130.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt0b7a500bd80b37ff/694f10a49f412a1094ee132d/mohawk.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "mohawk_05b11fc123.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/mohawk_05b11fc123.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltbc404b7941d9c8ca/694f10a49f412a25daee132b/byn-topex.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "byn-topex_01bab290cc.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/byn-topex_01bab290cc.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt05b625c570121b71/694f109ccedfd5859c42019c/20Spring-Air.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "20Spring-Air_67d856075a.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/20Spring-Air_67d856075a.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt2eb342104925e934/694f109c82a6f1253f40b793/21Maderkit.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "21Maderkit_5f07b3cbf6.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/21Maderkit_5f07b3cbf6.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt09c33cf6cdd7a3a1/694f109c762a59544920bf08/22Aksi.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "22Aksi_5296d1a27b.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/22Aksi_5296d1a27b.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt59408a62fe9eb7c9/694f109c4cc07a1c362867a4/23Casa-Bonita.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "23Casa-Bonita_5c37eac1e1.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/23Casa-Bonita_5c37eac1e1.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt7506dcc41a112ec6/694f109c82a6f11d2d40b797/24Husqvarna.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "24Husqvarna_d27ff9a647.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/24Husqvarna_d27ff9a647.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltd8f86d8cc5645c06/694f109c414d9603fc8d8b36/25Evans.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "25Evans_04ccfa5590.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/25Evans_04ccfa5590.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/bltf69ab726fd9fbc0e/694f109ccf7459312fbc193c/26Weber.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "26Weber_cb7ec2c6e2.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/26Weber_cb7ec2c6e2.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt841b2aa32ff350ad/694f109cb6d24959336908ee/27Vileda.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "27Vileda_48e94c874f.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/27Vileda_48e94c874f.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt8b2ddf3d5f91295a/694f10a46fc979b2d2f6d0c0/28klimber.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "28klimber_611223795c.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/28klimber_611223795c.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt9c3ccda113d1a1cf/694f10a450dc7cba70a0982d/29mr-beef.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "29mr-beef_3ce8e15659.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/29mr-beef_3ce8e15659.webp"
+  },
+  "https://images.falabella.com/v3/assets/blt2899e0474d2bc695/blt85c58e841929c4c7/694f10a4908bb107a3c76393/30Just-Home-Collection.webp?auto=webp&disable=upscale&quality=70&width=1280": {
+    "folder": "images",
+    "filename": "30Just-Home-Collection_2393f50ed5.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/30Just-Home-Collection_2393f50ed5.webp"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt597366abd567d83d/69287c1749709bd4d8eba7a6/save.svg": {
+    "folder": "icons",
+    "filename": "save_37b46118da.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/save_37b46118da.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt2899e0474d2bc695/blt1478cba2354c8626/685e7db80090ec47e7729f7f/carritodesk.svg": {
+    "folder": "icons",
+    "filename": "carritodesk_0382b1c450.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/carritodesk_0382b1c450.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/myList.svg": {
+    "folder": "icons",
+    "filename": "myList_41f29d29d8.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/myList_41f29d29d8.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/cmrIcon.svg": {
+    "folder": "icons",
+    "filename": "cmrIcon_8dd6168097.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/cmrIcon_8dd6168097.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/Heart-filled-3.svg": {
+    "folder": "icons",
+    "filename": "Heart-filled-3_17afbba105.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/Heart-filled-3_17afbba105.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/fonts/Lato-LightItalic.woff2": {
+    "folder": "fonts",
+    "filename": "Lato-LightItalic_c13fe7fc3c.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/Lato-LightItalic_c13fe7fc3c.woff2"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/b2b-my-lists-filled.svg": {
+    "folder": "icons",
+    "filename": "b2b-my-lists-filled_b5c5fc21dd.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/b2b-my-lists-filled_b5c5fc21dd.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/heart.svg": {
+    "folder": "icons",
+    "filename": "heart_a809a982f5.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/heart_a809a982f5.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/cmrIcon-mx.svg": {
+    "folder": "icons",
+    "filename": "cmrIcon-mx_66af1bc333.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/cmrIcon-mx_66af1bc333.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/cmrIcon-alt.svg": {
+    "folder": "icons",
+    "filename": "cmrIcon-alt_c665ddaa12.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/cmrIcon-alt_c665ddaa12.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/fonts/Lato-BoldItalic.woff2": {
+    "folder": "fonts",
+    "filename": "Lato-BoldItalic_ca457bdf93.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/Lato-BoldItalic_ca457bdf93.woff2"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/sodimac.svg": {
+    "folder": "icons",
+    "filename": "sodimac_f6fd4b228e.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/sodimac_f6fd4b228e.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/tottus.svg": {
+    "folder": "icons",
+    "filename": "tottus_773f0206bd.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/tottus_773f0206bd.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/falabella.svg": {
+    "folder": "icons",
+    "filename": "falabella_c9ddedebb8.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/falabella_c9ddedebb8.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/fcomIcon.svg": {
+    "folder": "icons",
+    "filename": "fcomIcon_b7dc89a84c.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/fcomIcon_b7dc89a84c.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/mPlazaIcon.svg": {
+    "folder": "icons",
+    "filename": "mPlazaIcon_083e60e06d.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/mPlazaIcon_083e60e06d.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/b2b-my-lists.svg": {
+    "folder": "icons",
+    "filename": "b2b-my-lists_43c6a1f05e.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/b2b-my-lists_43c6a1f05e.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/myListFilled.svg": {
+    "folder": "icons",
+    "filename": "myListFilled_356aa1aa51.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/myListFilled_356aa1aa51.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/chileExpressIcon.svg": {
+    "folder": "icons",
+    "filename": "chileExpressIcon_98fac1bbc7.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/chileExpressIcon_98fac1bbc7.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/heart3.svg": {
+    "folder": "icons",
+    "filename": "heart3_df93355fac.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/heart3_df93355fac.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/sybillaIcon.svg": {
+    "folder": "icons",
+    "filename": "sybillaIcon_61ad6df6c6.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/sybillaIcon_61ad6df6c6.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/whatsapp.svg": {
+    "folder": "icons",
+    "filename": "whatsapp_eaa174cd06.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/whatsapp_eaa174cd06.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blt4197d5f25cc52c2c/65e5c8fd2c8bef058d623675/desktop_green.svg": {
+    "folder": "icons",
+    "filename": "desktop_green_19351bae10.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/desktop_green_19351bae10.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blt51db4e1838375ebb/65e5c8fd3b4c4f05dc7af6cc/mobile_user_green.svg": {
+    "folder": "icons",
+    "filename": "mobile_user_green_735b13fa11.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/mobile_user_green_735b13fa11.svg"
+  },
+  "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltb316e686f5b8a270/64e75fbcffe8ee1bbc3e7a48/falabella.svg": {
+    "folder": "icons",
+    "filename": "falabella_4b81f26d91.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/falabella_4b81f26d91.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt6a203fe6c6a9b6dd/blt2e9c3ad3a013aef7/Camera.svg": {
+    "folder": "icons",
+    "filename": "Camera_46ebec4d1d.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/Camera_46ebec4d1d.svg"
+  },
+  "https://images.sodimac.com/v3/assets/blt6a203fe6c6a9b6dd/blt26802c968d21ef6e/search-product-detail.svg": {
+    "folder": "icons",
+    "filename": "search-product-detail_1489710a25.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/search-product-detail_1489710a25.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_21/w=1500,h=1500,fit=cover": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_fit_cover_dada1ba8a0.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_fit_cover_dada1ba8a0.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_001/w=1500,h=1500,fit=cover": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_fit_cover_251b6a1ecf.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_fit_cover_251b6a1ecf.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_03/w=1500,h=1500,fit=cover": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_fit_cover_9473a87784.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_fit_cover_9473a87784.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_01/w=1500,h=1500,fit=cover": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_fit_cover_164d82fb66.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_fit_cover_164d82fb66.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_27/w=1500,h=1500,fit=cover": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_fit_cover_e65f53c1b3.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_fit_cover_e65f53c1b3.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_26/w=1500,h=1500,fit=cover": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_fit_cover_98b4793ed4.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_fit_cover_98b4793ed4.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_12/w=1500,h=1500,fit=cover": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_fit_cover_dbe860b688.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_fit_cover_dbe860b688.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_13/w=1500,h=1500,fit=cover": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_fit_cover_ca0cff4182.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_fit_cover_ca0cff4182.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_001/w=1004,h=1500,fit=pad": {
+    "folder": "images",
+    "filename": "w_1004_h_1500_fit_pad_af4c03e828.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1004_h_1500_fit_pad_af4c03e828.webp"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/etamIcon.svg": {
+    "folder": "icons",
+    "filename": "etamIcon_ecbe44fdc1.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/etamIcon_ecbe44fdc1.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_13/w=1500,h=1500": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_0b221c13aa.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_0b221c13aa.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_21/w=1500,h=1500": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_9c26a1a8ef.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_9c26a1a8ef.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_27/w=1500,h=1500": {
+    "folder": "images",
+    "filename": "w_1500_h_1500_605a91edf5.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1500_h_1500_605a91edf5.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_001/w=100,h=100,fit=pad": {
+    "folder": "images",
+    "filename": "w_100_h_100_fit_pad_c339452cda.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_100_h_100_fit_pad_c339452cda.webp"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/americaninoIcon.svg": {
+    "folder": "icons",
+    "filename": "americaninoIcon_bc39d4302b.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/americaninoIcon_bc39d4302b.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_03/w=100,h=100,fit=pad": {
+    "folder": "images",
+    "filename": "w_100_h_100_fit_pad_058cf2c737.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_100_h_100_fit_pad_058cf2c737.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_01/w=100,h=100,fit=pad": {
+    "folder": "images",
+    "filename": "w_100_h_100_fit_pad_e78408556c.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_100_h_100_fit_pad_e78408556c.webp"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/metroIcon.svg": {
+    "folder": "icons",
+    "filename": "metroIcon_2dba3baa3e.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/metroIcon_2dba3baa3e.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_27/w=100,h=100,fit=pad": {
+    "folder": "images",
+    "filename": "w_100_h_100_fit_pad_6e27263d94.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_100_h_100_fit_pad_6e27263d94.webp"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/aldoIcon.svg": {
+    "folder": "icons",
+    "filename": "aldoIcon_3ceeed669f.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/aldoIcon_3ceeed669f.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_26/w=100,h=100,fit=pad": {
+    "folder": "images",
+    "filename": "w_100_h_100_fit_pad_e27a578719.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_100_h_100_fit_pad_e27a578719.webp"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/clarksIcon.svg": {
+    "folder": "icons",
+    "filename": "clarksIcon_df5b3f6e61.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/clarksIcon_df5b3f6e61.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_12/w=100,h=100,fit=pad": {
+    "folder": "images",
+    "filename": "w_100_h_100_fit_pad_ae3aed4727.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_100_h_100_fit_pad_ae3aed4727.webp"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/mangoIcon.svg": {
+    "folder": "icons",
+    "filename": "mangoIcon_66b32593f6.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/mangoIcon_66b32593f6.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_001/w=1200,h=1200,fit=cover": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_cover_c6d3eae6c1.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_cover_c6d3eae6c1.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_03/w=1200,h=1200,fit=cover": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_cover_b94972e755.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_cover_b94972e755.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_01/w=1200,h=1200,fit=cover": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_cover_610126f1a8.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_cover_610126f1a8.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_27/w=1200,h=1200,fit=cover": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_cover_7db1e11e53.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_cover_7db1e11e53.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_26/w=1200,h=1200,fit=cover": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_cover_1b9328757c.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_cover_1b9328757c.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_12/w=1200,h=1200,fit=cover": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_cover_44cf0f8dd6.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_cover_44cf0f8dd6.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_13/w=1200,h=1200,fit=cover": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_cover_46e379f9c1.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_cover_46e379f9c1.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_21/w=1200,h=1200,fit=cover": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_cover_be8855722f.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_cover_be8855722f.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_001/w=1200,h=1200,fit=pad": {
+    "folder": "images",
+    "filename": "w_1200_h_1200_fit_pad_e0659727b6.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_1200_h_1200_fit_pad_e0659727b6.webp"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/maestroIcon.svg": {
+    "folder": "icons",
+    "filename": "maestroIcon_099797a1a6.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/maestroIcon_099797a1a6.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/blueexpressIcon.svg": {
+    "folder": "icons",
+    "filename": "blueexpressIcon_afe4af40a1.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/blueexpressIcon_afe4af40a1.svg"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/cartersIcon.svg": {
+    "folder": "icons",
+    "filename": "cartersIcon_9f8a361d66.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/cartersIcon_9f8a361d66.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_001/w=200,h=200,fit=pad": {
+    "folder": "images",
+    "filename": "w_200_h_200_fit_pad_570e9fc2c2.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_200_h_200_fit_pad_570e9fc2c2.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_27/w=200,h=200,fit=pad": {
+    "folder": "images",
+    "filename": "w_200_h_200_fit_pad_ce6513d6de.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_200_h_200_fit_pad_ce6513d6de.webp"
+  },
+  "https://www.sodimac.com.mx/a/fa/product/static/styles/svg/HeaderIcons/close.svg": {
+    "folder": "icons",
+    "filename": "close_1cbcddb7b9.svg",
+    "ext": ".svg",
+    "relativePath": "assets/icons/close_1cbcddb7b9.svg"
+  },
+  "https://media.falabella.com/sodimacMX/900699_03/w=200,h=200,fit=pad": {
+    "folder": "images",
+    "filename": "w_200_h_200_fit_pad_16cc851d3f.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_200_h_200_fit_pad_16cc851d3f.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_26/w=200,h=200,fit=pad": {
+    "folder": "images",
+    "filename": "w_200_h_200_fit_pad_108d2fb86b.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_200_h_200_fit_pad_108d2fb86b.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_12/w=200,h=200,fit=pad": {
+    "folder": "images",
+    "filename": "w_200_h_200_fit_pad_42024c529b.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_200_h_200_fit_pad_42024c529b.webp"
+  },
+  "https://media.falabella.com/sodimacMX/900699_01/w=200,h=200,fit=pad": {
+    "folder": "images",
+    "filename": "w_200_h_200_fit_pad_578ee3d8e0.webp",
+    "ext": ".webp",
+    "relativePath": "assets/images/w_200_h_200_fit_pad_578ee3d8e0.webp"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltd64b6f9b7feaa4e0/64811f5a595392828fa0363f/S6uyw4BMUTPHjx4wXiWtFCc.woff2": {
+    "folder": "fonts",
+    "filename": "S6uyw4BMUTPHjx4wXiWtFCc_93e880e6e0.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/S6uyw4BMUTPHjx4wXiWtFCc_93e880e6e0.woff2"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltdf7fa1168facfb40/64811f5aee65498fd0ccc17d/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2": {
+    "folder": "fonts",
+    "filename": "S6u9w4BMUTPHh6UVSwiPGQ3q5d0_fc06d70cec.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/S6u9w4BMUTPHh6UVSwiPGQ3q5d0_fc06d70cec.woff2"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blteac5a0dd711138e5/64811f599601bc92e907f245/S6u9w4BMUTPHh50XSwiPGQ3q5d0.woff2": {
+    "folder": "fonts",
+    "filename": "S6u9w4BMUTPHh50XSwiPGQ3q5d0_e81c98ddab.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/S6u9w4BMUTPHh50XSwiPGQ3q5d0_e81c98ddab.woff2"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltb7f5e40cbbdce02b/64811f5a8b23a5d3ed051cce/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2": {
+    "folder": "fonts",
+    "filename": "S6uyw4BMUTPHjxAwXiWtFCfQ7A_a2d3072415.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/S6uyw4BMUTPHjxAwXiWtFCfQ7A_a2d3072415.woff2"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blt6e3872b028893092/64811f5a207042b92b86b237/S6u9w4BMUTPHh7USSwiPGQ3q5d0.woff2": {
+    "folder": "fonts",
+    "filename": "S6u9w4BMUTPHh7USSwiPGQ3q5d0_293fe11b0c.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/S6u9w4BMUTPHh7USSwiPGQ3q5d0_293fe11b0c.woff2"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltaff97e152a205ec8/64811f5a59539206f5a03643/S6u9w4BMUTPHh7USSwaPGQ3q5d0N7w.woff2": {
+    "folder": "fonts",
+    "filename": "S6u9w4BMUTPHh7USSwaPGQ3q5d0N_71958a8133.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/S6u9w4BMUTPHh7USSwaPGQ3q5d0N_71958a8133.woff2"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltc33163288677392a/64811f59ee6549be5eccc179/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2": {
+    "folder": "fonts",
+    "filename": "S6u9w4BMUTPHh6UVSwaPGQ3q5d0N_bbf0b0a035.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N_bbf0b0a035.woff2"
+  },
+  "https://assets.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/blt08f2813e3c417158/64811f5a1fb2d3b113493fff/S6u9w4BMUTPHh50XSwaPGQ3q5d0N7w.woff2": {
+    "folder": "fonts",
+    "filename": "S6u9w4BMUTPHh50XSwaPGQ3q5d0N_690eced4b4.woff2",
+    "ext": ".woff2",
+    "relativePath": "assets/fonts/S6u9w4BMUTPHh50XSwaPGQ3q5d0N_690eced4b4.woff2"
+  }
+}

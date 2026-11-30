@@ -1,0 +1,100 @@
+{
+  "externalRequests": [],
+  "failedLocalRequests": [],
+  "successfulLocalRequests": 627,
+  "views": {
+    "home-mobile": {
+      "title": "Cyber Days: Hasta 40% de ahorro - Sodimac MX",
+      "scrollHeight": 11893,
+      "activeRootDisplay": "block",
+      "inactiveRootDisplay": "none",
+      "headerVisible": true,
+      "headerHeight": 189,
+      "footerVisible": true,
+      "totalImagesInView": 147,
+      "brokenImagesCount": 0,
+      "brokenImages": [],
+      "placeholdersRemaining": 0,
+      "inventory": {
+        "heroSlides": 7,
+        "categoryBubbles": 0,
+        "collapsedCategories": 18,
+        "popularityCards": 0,
+        "hasMueblesBlock": true,
+        "hasJardinBlock": true,
+        "hasLineaBlancaBlock": true,
+        "hasOrganizaBlock": true,
+        "hasHerramientasBlock": true,
+        "hasTodoHogarBlock": true,
+        "hasVolandoBlock": true,
+        "hasFerreteriaBlock": true,
+        "hasAccesosRapidos": true
+      }
+    },
+    "home-desktop": {
+      "title": "Cyber Days: Hasta 40% de ahorro - Sodimac MX",
+      "scrollHeight": 9875,
+      "activeRootDisplay": "block",
+      "inactiveRootDisplay": "none",
+      "headerVisible": true,
+      "headerHeight": 120,
+      "footerVisible": true,
+      "totalImagesInView": 190,
+      "brokenImagesCount": 0,
+      "brokenImages": [],
+      "placeholdersRemaining": 0,
+      "inventory": {
+        "heroSlides": 7,
+        "collapsedCategories": 39,
+        "popularityCards": 0,
+        "productPriceCards": 120,
+        "hasStickyMenu": true,
+        "hasMueblesBlock": true,
+        "hasJardinBlock": true,
+        "hasLineaBlancaBlock": true,
+        "hasOrganizaBlock": true,
+        "hasHerramientasBlock": true,
+        "hasTodoHogarBlock": true,
+        "hasVolandoBlock": true,
+        "hasFerreteriaBlock": true,
+        "hasAccesosRapidos": true
+      }
+    },
+    "pdp-mobile": {
+      "title": "Colchón Matrimonial Burdeos Spring Air | Sodimac",
+      "scrollHeight": 3854,
+      "activeRootDisplay": "block",
+      "inactiveRootDisplay": "none",
+      "headerVisible": true,
+      "headerHeight": 189,
+      "footerVisible": true,
+      "totalImagesInView": 19,
+      "brokenImagesCount": 0,
+      "brokenImages": [],
+      "placeholdersRemaining": 0
+    },
+    "pdp-desktop": {
+      "title": "Colchón Matrimonial Burdeos Spring Air | Sodimac",
+      "scrollHeight": 3639,
+      "activeRootDisplay": "block",
+      "inactiveRootDisplay": "none",
+      "headerVisible": true,
+      "headerHeight": 120,
+      "footerVisible": true,
+      "totalImagesInView": 43,
+      "brokenImagesCount": 0,
+      "brokenImages": [],
+      "placeholdersRemaining": 0,
+      "interaction": {
+        "h1": "Colchón Matrimonial Burdeos Spring Air",
+        "thumbsCount": 6,
+        "beforeSrc": "assets/images/w_1200_h_1200_fit_pad_e0659727b6.webp",
+        "afterSrc": "assets/images/w_1200_h_1200_fit_cover_b94972e755.webp",
+        "switchedCleanly": true,
+        "mainImgNaturalWidth": 1200,
+        "hasSpecsAccordion": true,
+        "hasReviews": true
+      }
+    }
+  }
+}
