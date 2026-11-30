@@ -4,7 +4,3 @@
 node_modules/
 .vercel/
 *.log
-.DS_Store
-*.png
-*.jpg
-Gemini_Generated_Image_*.jpeg
