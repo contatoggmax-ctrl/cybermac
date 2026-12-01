@@ -120,7 +120,7 @@
               '</div>' +
             '</div>' +
             '<div class="jsx-3144482293 cs-cart-item-quantity">' +
-              '<span class="cyber-limit-pill">Cantidad: 1 · Límite Cyber Days (1 por cliente)</span>' +
+              '<span class="cyber-limit-pill">Cantidad: 1</span>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -438,9 +438,9 @@
       });
     });
 
-    // Wire "Agregar al Carro" (Desktop #add-to-cart-button & Mobile .fa--add-to-cart__mobile button)
+    // Wire "Agregar al Carro" (Desktop #add-to-cart-button, Mobile inline & sticky buttons)
     const addToCartBtns = root.querySelectorAll(
-      '#add-to-cart-button, .fa--add-to-cart__mobile button, [data-testid="product-quantity-selection__add-to-cart"] button.button-mkp-primary'
+      '#add-to-cart-button, .mob-add-cart-btn, .fa--add-to-cart__mobile button, [data-testid="product-quantity-selection__add-to-cart"] button.button-mkp-primary'
     );
     addToCartBtns.forEach(function (btn) {
       btn.style.cursor = 'pointer';
@@ -814,5 +814,19 @@
       initViewportRoot(root, cartApi);
     });
     initMobileSideMenu(cartApi);
+
+    // Show mobile bottom sticky CTA only when user scrolls past the inline Agregar al Carro button
+    const mobInlineBtn = document.getElementById('mob-inline-add-to-cart');
+    const mobStickyBar = document.getElementById('mobile-sticky-cta-bar');
+    if (mobInlineBtn && mobStickyBar) {
+      function syncMobSticky() {
+        const rect = mobInlineBtn.getBoundingClientRect();
+        const passed = rect.height > 0 && rect.bottom < 0;
+        mobStickyBar.classList.toggle('is-visible', passed);
+      }
+      window.addEventListener('scroll', syncMobSticky, { passive: true });
+      window.addEventListener('resize', syncMobSticky, { passive: true });
+      syncMobSticky();
+    }
   });
 })();
