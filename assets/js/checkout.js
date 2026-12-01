@@ -182,9 +182,14 @@
     if (paySpeiMob) paySpeiMob.style.display = stageName === 'payment' ? 'inline-flex' : 'none';
 
     if (stageName === 'payment') {
-      document.getElementById('review-address-line').textContent = formatFullAddress(state.address);
+      const recEl = document.getElementById('review-recipient-name');
+      if (recEl) {
+        const cleanName = normalizeTextCase(state.address.fullName);
+        recEl.textContent = cleanName ? ('Enviar a ' + cleanName) : 'Entrega a domicilio';
+      }
+      document.getElementById('review-address-line').textContent = formatCleanReviewAddress(state.address);
       document.getElementById('review-shipping-line').textContent =
-        state.shippingMethod === 'express' ? 'Envío Express (MX$ 49.99)' : 'Envío Estándar (Gratis)';
+        state.shippingMethod === 'express' ? 'Envío Express · MX$ 49.99' : 'Envío Estándar · Gratis';
     }
 
     updateTimeline();
@@ -411,11 +416,31 @@
     return ok;
   }
 
+  function normalizeTextCase(str) {
+    const s = String(str || '').trim();
+    if (!s) return '';
+    // Only normalize if the user typed everything in ALL CAPS
+    if (s === s.toUpperCase() && s !== s.toLowerCase()) {
+      return s.toLowerCase().replace(/(?:^|\s)\S/g, function (ch) { return ch.toUpperCase(); });
+    }
+    return s;
+  }
+
+  function formatCleanReviewAddress(a) {
+    const street = normalizeTextCase(a.street);
+    const ext = a.extNumber ? (' ' + a.extNumber) : '';
+    const intPart = a.intNumber ? (' (Int. ' + a.intNumber + ')') : '';
+    const col = normalizeTextCase(a.colonia);
+    return street + ext + intPart + ', Col. ' + col + ' — C.P. ' + a.postalCode + ', ' + a.city + ', ' + a.state;
+  }
+
   function formatFullAddress(a) {
-    const numPart = a.extNumber ? (' #' + a.extNumber) : '';
-    const intPart = a.intNumber ? (', Int. ' + a.intNumber) : '';
+    const street = normalizeTextCase(a.street);
+    const ext = a.extNumber ? (' ' + a.extNumber) : '';
+    const intPart = a.intNumber ? (' (Int. ' + a.intNumber + ')') : '';
+    const col = normalizeTextCase(a.colonia);
     const refPart = a.references ? (' · Ref: ' + a.references) : '';
-    return a.street + numPart + intPart + ', Col. ' + a.colonia + ', CP ' + a.postalCode + ', ' + a.city + ', ' + a.state + refPart;
+    return street + ext + intPart + ', Col. ' + col + ' — C.P. ' + a.postalCode + ', ' + a.city + ', ' + a.state + refPart;
   }
 
   function bindCopyButton(btnId, getTextFn, defaultLabel) {

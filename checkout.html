@@ -276,12 +276,20 @@
       <div class="layout-content-container">
         <div class="layout-left-section">
           <div class="spei-review-strip">
-            <div>
-              <strong>Entrega a domicilio:</strong> <span id="review-address-line"></span>
-              <span style="margin:0 8px; color:#CCC;">|</span>
-              <span id="review-shipping-line"></span>
+            <div class="spei-review-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="spei-review-pin" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <div class="spei-review-texts">
+                <div class="spei-review-top-row">
+                  <strong class="spei-review-recipient" id="review-recipient-name">Entrega a domicilio</strong>
+                  <span class="spei-review-ship-pill" id="review-shipping-line">Envío Estándar · Gratis</span>
+                </div>
+                <p class="spei-review-addr" id="review-address-line"></p>
+              </div>
             </div>
-            <button type="button" id="backToDeliveryBtn" class="address-edit-link">Editar entrega</button>
+            <button type="button" id="backToDeliveryBtn" class="address-edit-link">Cambiar</button>
           </div>
 
           <div class="checkout-card">
@@ -320,7 +328,7 @@
             <div>
               <h3 class="security-trust-title">Compra 100% segura y protegida</h3>
               <p class="security-trust-text">
-                Tus datos personales y tu transferencia SPEI se procesan mediante conexión cifrada. Tu pedido queda respaldado por la Garantía de Satisfacción de Sodimac México.
+                Tus datos personales y tu transferencia SPEI se procesan mediante conexión cifrada. Tu pedido queda respaldado por la Garantía de Satisfacción de Cybermac México.
               </p>
             </div>
           </div>
