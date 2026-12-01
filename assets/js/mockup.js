@@ -12,7 +12,7 @@
     oldPrice: 2409,
     discount: '-75%',
     image: 'assets/images/taladro/1.jpg',
-    maxQty: 81
+    maxQty: 1
   };
 
   let memoryCart = [];
@@ -23,7 +23,9 @@
       if (raw) {
         const parsed = JSON.parse(raw);
         if (Array.isArray(parsed)) {
-          memoryCart = parsed;
+          memoryCart = parsed.map(function (it) {
+            return Object.assign({}, it, { qty: 1, maxQty: 1 });
+          });
           return memoryCart;
         }
       }
@@ -90,7 +92,7 @@
                     '<div class="jsx-894333770 ">' +
                       '<div data-testid="cross-price" class="jsx-117617630 cross-price">' +
                         (item.discount
-                          ? '<div class="jsx-117617630 price-badge-wrapper"><span class="jsx-893646702 badge-content"><span class="jsx-893646702 badge" style="background-color: rgb(228, 2, 45); color: rgb(255, 255, 255);">' + escapeHtml(item.discount) + '</span></span></div>'
+                          ? '<div class="jsx-117617630 price-badge-wrapper"><span class="jsx-893646702 badge-content"><span class="jsx-893646702 badge" style="background-color: #0072CE; color: #FFFFFF;">' + escapeHtml(item.discount) + '</span></span></div>'
                           : '') +
                         '<div data-testid="cross-price-container" class="jsx-117617630 cross-price-container">' +
                           '<div data-testid="cross-price-item-container" class="jsx-2240793000 cross-price-item cross-small-size-price">' +
@@ -118,21 +120,7 @@
               '</div>' +
             '</div>' +
             '<div class="jsx-3144482293 cs-cart-item-quantity">' +
-              '<div aria-busy="false" class="jsx-3144482293 cs-cart-item-stepper">' +
-                '<div data-testid="quantity-input" aria-disabled="false">' +
-                  '<div data-testid="counter-input" class="jsx-3554436588 counter-input">' +
-                    '<button type="button"' + (isMinQty ? ' disabled=""' : '') + ' data-testid="counter-input-decrement" class="jsx-729647226 button button--generic button--medium" style="width: 32px; height: 32px; padding: 0px;">' +
-                      '<div class="jsx-3554436588 icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="16" height="2"><path d="M1 1h14"></path></svg></div>' +
-                    '</button>' +
-                    '<div class="jsx-2762109935 input-box">' +
-                      '<input type="number" min="1" max="' + (item.maxQty || 81) + '" data-testid="counter-input-value" class="jsx-2762109935 input-box__content" value="' + item.qty + '" style="width: 48px;">' +
-                    '</div>' +
-                    '<button type="button"' + (isMaxQty ? ' disabled=""' : '') + ' data-testid="counter-input-increment" class="jsx-729647226 button button--generic button--medium" style="width: 32px; height: 32px; padding: 0px;">' +
-                      '<div class="jsx-3554436588 icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="15" height="15"><path d="M1 8h14"></path><path d="M8 1v14"></path></svg></div>' +
-                    '</button>' +
-                  '</div>' +
-                '</div>' +
-              '</div>' +
+              '<span class="cyber-limit-pill">Cantidad: 1 · Límite Cyber Days (1 por cliente)</span>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -217,12 +205,12 @@
       document.body.style.overflow = '';
     }
 
-    function addItemAndOpen(product, qtyToAdd) {
-      const qty = Math.max(1, Math.min(product.maxQty || 81, Number(qtyToAdd) || 1));
+    function addItemAndOpen(product) {
       const items = loadCart().slice();
       const idx = items.findIndex(function (it) { return it.id === product.id; });
       if (idx >= 0) {
-        items[idx].qty = Math.min(product.maxQty || 81, (Number(items[idx].qty) || 0) + qty);
+        items[idx].qty = 1;
+        items[idx].maxQty = 1;
         items[idx].selected = true;
       } else {
         items.push({
@@ -233,8 +221,8 @@
           oldPrice: product.oldPrice,
           discount: product.discount,
           image: product.image,
-          maxQty: product.maxQty || 81,
-          qty: qty,
+          maxQty: 1,
+          qty: 1,
           selected: true
         });
       }

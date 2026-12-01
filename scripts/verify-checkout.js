@@ -31,12 +31,22 @@ const ROOT_DIR = path.join(__dirname, '..');
 
     await dPage.locator('#ship-opt-express').click();
     await dPage.fill('#addr-name', 'Juan Pérez López');
-    await dPage.fill('#addr-phone', '5512345678');
     await dPage.fill('#addr-cp', '06700');
-    await dPage.selectOption('#addr-state', 'Ciudad de México');
-    await dPage.fill('#addr-city', 'Cuauhtémoc');
-    await dPage.fill('#addr-colonia', 'Roma Norte');
-    await dPage.fill('#addr-street', 'Av. Álvaro Obregón 185, Depto 4');
+    await dPage.waitForSelector('#addr-colonia-select', { state: 'visible', timeout: 5000 });
+
+    const sepomexDesktopCheck = await dPage.evaluate(() => ({
+      statesCount: document.querySelectorAll('#addr-state option[value]:not([value=""])').length,
+      autoState: document.getElementById('addr-state').value,
+      autoCity: document.getElementById('addr-city').value,
+      autoColonia: document.getElementById('addr-colonia-select').value,
+      cpBadge: document.getElementById('cp-status-badge').textContent.trim()
+    }));
+    console.log('Desktop SEPOMEX & 32 States Check:', sepomexDesktopCheck);
+
+    await dPage.fill('#addr-street', 'Av. Álvaro Obregón');
+    await dPage.fill('#addr-ext', '185');
+    await dPage.fill('#addr-int', 'Depto 4');
+    await dPage.fill('#addr-ref', 'Entre Insurgentes y Tonalá');
     await dPage.waitForTimeout(150);
     await dPage.screenshot({ path: path.join(ROOT_DIR, 'checkout-stage2-desktop.png') });
 
@@ -87,12 +97,18 @@ const ROOT_DIR = path.join(__dirname, '..');
     await mPage.waitForSelector('#stage-delivery.is-active');
     await mPage.locator('#ship-opt-express').click();
     await mPage.fill('#addr-name', 'María López');
-    await mPage.fill('#addr-phone', '3312345678');
-    await mPage.fill('#addr-cp', '44100');
-    await mPage.selectOption('#addr-state', 'Jalisco');
-    await mPage.fill('#addr-city', 'Guadalajara');
-    await mPage.fill('#addr-colonia', 'Centro');
-    await mPage.fill('#addr-street', 'Av. Juárez 420');
+    await mPage.fill('#addr-cp', '62000');
+    await mPage.waitForSelector('#addr-colonia-select', { state: 'visible', timeout: 5000 });
+    const sepomexMobileCheck = await mPage.evaluate(() => ({
+      autoState: document.getElementById('addr-state').value,
+      autoCity: document.getElementById('addr-city').value,
+      autoColonia: document.getElementById('addr-colonia-select').value
+    }));
+    console.log('Mobile SEPOMEX Check (Morelos 62000):', sepomexMobileCheck);
+    await mPage.fill('#addr-street', 'Av. Morelos Sur');
+    await mPage.fill('#addr-ext', '420');
+    await mPage.fill('#addr-int', 'Local B');
+    await mPage.fill('#addr-ref', 'Frente al Jardín Borda');
     await mPage.waitForTimeout(150);
     await mPage.screenshot({ path: path.join(ROOT_DIR, 'checkout-stage2-mobile.png') });
 

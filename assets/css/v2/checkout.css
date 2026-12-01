@@ -400,15 +400,68 @@ html, body {
   flex-shrink: 0;
 }
 
-/* Mexican Address Form Grid */
+/* Mexican Address Form Grid (6 cols desktop, 2 cols mobile) */
 .address-form-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 9px 12px;
+}
+
+.address-form-grid .col-3 {
+  grid-column: span 3;
+}
+
+.address-form-grid .col-2 {
+  grid-column: span 2;
+}
+
+.address-form-grid .col-4 {
+  grid-column: span 4;
+}
+
+.address-form-grid .col-1 {
+  grid-column: span 1;
 }
 
 .address-form-grid .full-span {
   grid-column: 1 / -1;
+}
+
+.cp-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 4px;
+  min-height: 16px;
+}
+
+.cp-status-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #007F2A;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cp-status-badge.is-muted {
+  color: #6B7280;
+  font-weight: 600;
+}
+
+.colonia-switch-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sodimac-blue);
+  cursor: pointer;
+}
+
+.checkout-select.is-invalid {
+  border-color: var(--sodimac-red);
 }
 
 /* Delivery Options (Standard Gratis vs Express MX$ 49.99) */
@@ -841,6 +894,13 @@ html, body {
     gap: 8px 10px;
   }
 
+  .address-form-grid .col-3,
+  .address-form-grid .col-2,
+  .address-form-grid .col-1 {
+    grid-column: span 1;
+  }
+
+  .address-form-grid .col-4,
   .address-form-grid .mobile-full-span {
     grid-column: 1 / -1;
   }

@@ -112,62 +112,87 @@
               <span style="color:#0072CE; font-weight:700; font-size:13px;">Cambiar</span>
             </div>
 
-            <!-- Inline Mexican Address Form -->
+            <!-- Inline Mexican Address Form (SEPOMEX Autocomplete + 32 Estados + Sin Teléfono + Calle/Ext/Int) -->
             <form id="address-form" class="address-form-grid" novalidate>
-              <div class="mobile-full-span">
+              <div class="col-4 mobile-full-span">
                 <label class="checkout-label" for="addr-name">Nombre y apellido *</label>
-                <input id="addr-name" type="text" class="checkout-input" placeholder="Ej. Juan Pérez López" required />
+                <input id="addr-name" type="text" autocomplete="name" class="checkout-input" placeholder="Ej. Juan Pérez López" required />
               </div>
-              <div>
-                <label class="checkout-label" for="addr-phone">Teléfono (opcional)</label>
-                <input id="addr-phone" type="tel" maxlength="10" class="checkout-input" placeholder="Ej. 5512345678" />
+              <div class="col-2">
+                <div class="cp-label-row">
+                  <label class="checkout-label" for="addr-cp" style="margin-bottom:0;">Código Postal *</label>
+                  <span id="cp-status-badge" class="cp-status-badge" aria-live="polite"></span>
+                </div>
+                <input id="addr-cp" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code" class="checkout-input" placeholder="Ej. 06700" required />
               </div>
-              <div>
-                <label class="checkout-label" for="addr-cp">Código Postal *</label>
-                <input id="addr-cp" type="text" inputmode="numeric" maxlength="5" class="checkout-input" placeholder="Ej. 06700" required />
-              </div>
-              <div>
+              <div class="col-2">
                 <label class="checkout-label" for="addr-state">Estado *</label>
                 <select id="addr-state" class="checkout-select" required>
                   <option value="">Selecciona un estado</option>
+                  <option value="Aguascalientes">Aguascalientes</option>
+                  <option value="Baja California">Baja California</option>
+                  <option value="Baja California Sur">Baja California Sur</option>
+                  <option value="Campeche">Campeche</option>
+                  <option value="Chiapas">Chiapas</option>
+                  <option value="Chihuahua">Chihuahua</option>
                   <option value="Ciudad de México">Ciudad de México</option>
+                  <option value="Coahuila">Coahuila</option>
+                  <option value="Colima">Colima</option>
+                  <option value="Durango">Durango</option>
                   <option value="Estado de México">Estado de México</option>
+                  <option value="Guanajuato">Guanajuato</option>
+                  <option value="Guerrero">Guerrero</option>
+                  <option value="Hidalgo">Hidalgo</option>
                   <option value="Jalisco">Jalisco</option>
+                  <option value="Michoacán">Michoacán</option>
+                  <option value="Morelos">Morelos</option>
+                  <option value="Nayarit">Nayarit</option>
                   <option value="Nuevo León">Nuevo León</option>
+                  <option value="Oaxaca">Oaxaca</option>
                   <option value="Puebla">Puebla</option>
                   <option value="Querétaro">Querétaro</option>
-                  <option value="Guanajuato">Guanajuato</option>
-                  <option value="Veracruz">Veracruz</option>
-                  <option value="Yucatán">Yucatán</option>
                   <option value="Quintana Roo">Quintana Roo</option>
-                  <option value="Baja California">Baja California</option>
-                  <option value="Chihuahua">Chihuahua</option>
-                  <option value="Coahuila">Coahuila</option>
-                  <option value="Michoacán">Michoacán</option>
                   <option value="San Luis Potosí">San Luis Potosí</option>
                   <option value="Sinaloa">Sinaloa</option>
                   <option value="Sonora">Sonora</option>
-                  <option value="Otro">Otro estado de México</option>
+                  <option value="Tabasco">Tabasco</option>
+                  <option value="Tamaulipas">Tamaulipas</option>
+                  <option value="Tlaxcala">Tlaxcala</option>
+                  <option value="Veracruz">Veracruz</option>
+                  <option value="Yucatán">Yucatán</option>
+                  <option value="Zacatecas">Zacatecas</option>
                 </select>
               </div>
-              <div>
+              <div class="col-2">
                 <label class="checkout-label" for="addr-city">Alcaldía o Municipio *</label>
                 <input id="addr-city" type="text" class="checkout-input" placeholder="Ej. Cuauhtémoc" required />
               </div>
-              <div class="mobile-full-span">
-                <label class="checkout-label" for="addr-colonia">Colonia *</label>
+              <div class="col-2">
+                <div class="cp-label-row">
+                  <label class="checkout-label" for="addr-colonia" style="margin-bottom:0;">Colonia *</label>
+                  <button type="button" id="switch-colonia-select-btn" class="colonia-switch-link" style="display:none;">Lista</button>
+                </div>
+                <select id="addr-colonia-select" class="checkout-select" aria-label="Selecciona tu colonia" style="display:none;"></select>
                 <input id="addr-colonia" type="text" class="checkout-input" placeholder="Ej. Roma Norte" required />
               </div>
-              <div class="full-span">
-                <label class="checkout-label" for="addr-street">Calle, número exterior e interior *</label>
-                <input id="addr-street" type="text" class="checkout-input" placeholder="Ej. Av. Álvaro Obregón 185, Depto 4" required />
+              <div class="col-4 mobile-full-span">
+                <label class="checkout-label" for="addr-street">Calle *</label>
+                <input id="addr-street" type="text" autocomplete="address-line1" class="checkout-input" placeholder="Ej. Av. Álvaro Obregón" required />
+              </div>
+              <div class="col-1">
+                <label class="checkout-label" for="addr-ext">Núm. exterior *</label>
+                <input id="addr-ext" type="text" class="checkout-input" placeholder="Ej. 185 o S/N" required />
+              </div>
+              <div class="col-1">
+                <label class="checkout-label" for="addr-int">Núm. int. / Depto</label>
+                <input id="addr-int" type="text" class="checkout-input" placeholder="Opcional" />
               </div>
               <div class="full-span">
-                <label class="checkout-label" for="addr-ref">Referencias de entrega (opcional)</label>
-                <input id="addr-ref" type="text" class="checkout-input" placeholder="Entre qué calles, color de fachada, etc." />
+                <label class="checkout-label" for="addr-ref">Entre calles y referencias de entrega (opcional)</label>
+                <input id="addr-ref" type="text" class="checkout-input" placeholder="Ej. Entre Insurgentes y Tonalá, fachada blanca con portón negro" />
               </div>
-              <div class="full-span" id="address-form-error" class="field-error" style="color:#DD0021; font-size:12px; display:none;">
-                Por favor completa todos los campos obligatorios con datos válidos (CP de 5 dígitos).
+              <div id="address-form-error" class="full-span field-error" style="color:#DD0021; font-size:12px; display:none;">
+                Por favor completa todos los campos obligatorios (CP de 5 dígitos, estado, colonia, calle y número exterior).
               </div>
             </form>
           </div>

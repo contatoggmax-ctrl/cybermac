@@ -355,6 +355,50 @@ table[class*="specification"] th {
   border-radius: 999px;
 }
 
+.buybox-cta-single {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.buybox-full-add-btn {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 999px;
+  background-color: #0072CE;
+  color: #FFFFFF;
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.buybox-full-add-btn:hover {
+  background-color: #005AA3;
+}
+
+.buybox-limit-note {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6B7280;
+  text-align: center;
+}
+
+.cyber-limit-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: #F0F7FF;
+  border: 1px solid #BFDBFE;
+  color: #005AA3;
+  font-size: 12px;
+  font-weight: 700;
+}
+
 .buybox-delivery-single {
   display: inline-flex;
   align-items: center;

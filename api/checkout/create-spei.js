@@ -31,9 +31,6 @@ module.exports = async function handler(req, res) {
   if (!fullName || fullName.length < 2) {
     return sendJson(res, 400, { ok: false, error: 'Ingresa tu nombre completo.', error_code: 'invalid_name' });
   }
-  if (phoneDigits.length > 0 && phoneDigits.length !== 10) {
-    return sendJson(res, 400, { ok: false, error: 'El teléfono debe tener 10 dígitos si decides proporcionarlo.', error_code: 'invalid_phone' });
-  }
   if (postalCode.length !== 5) {
     return sendJson(res, 400, { ok: false, error: 'El código postal debe tener 5 dígitos.', error_code: 'invalid_postal_code' });
   }
@@ -66,6 +63,16 @@ module.exports = async function handler(req, res) {
     email,
     phone: phoneDigits,
     fullName,
+    address: {
+      postalCode,
+      state: String(address.state || '').trim(),
+      city: String(address.city || '').trim(),
+      colonia: String(address.colonia || '').trim(),
+      street: String(address.street || '').trim(),
+      extNumber: String(address.extNumber || '').trim(),
+      intNumber: String(address.intNumber || '').trim(),
+      references: String(address.references || '').trim()
+    },
     fbp: tracking.fbp || '',
     fbc: tracking.fbc || '',
     eventSourceUrl: tracking.eventSourceUrl || '',

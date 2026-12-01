@@ -10,17 +10,21 @@
     express: 49.99
   };
 
+  const sepomexShardCache = {};
+  let currentSepomexColonias = [];
+
   let state = {
     stage: 'email', // empty | email | delivery | payment | confirmed
     email: '',
     address: {
       fullName: '',
-      phone: '',
       postalCode: '',
       state: '',
       city: '',
       colonia: '',
       street: '',
+      extNumber: '',
+      intNumber: '',
       references: ''
     },
     shippingMethod: 'standard',
@@ -192,50 +196,198 @@
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(val || '').trim());
   }
 
+  function getSelectedColoniaValue() {
+    const sel = document.getElementById('addr-colonia-select');
+    const inp = document.getElementById('addr-colonia');
+    if (sel && sel.style.display !== 'none' && sel.value && sel.value !== '__other__') {
+      return sel.value.trim();
+    }
+    return (inp?.value || '').trim();
+  }
+
+  function showManualColoniaInput(clearVal) {
+    const sel = document.getElementById('addr-colonia-select');
+    const inp = document.getElementById('addr-colonia');
+    const switchBtn = document.getElementById('switch-colonia-select-btn');
+    if (sel) sel.style.display = 'none';
+    if (inp) {
+      inp.style.display = '';
+      if (clearVal) inp.value = '';
+    }
+    if (switchBtn) {
+      switchBtn.style.display = currentSepomexColonias.length > 0 ? 'inline-block' : 'none';
+    }
+  }
+
+  function renderSepomexColonias(colonias, preferredColonia) {
+    currentSepomexColonias = Array.isArray(colonias) ? colonias : [];
+    const sel = document.getElementById('addr-colonia-select');
+    const inp = document.getElementById('addr-colonia');
+    const switchBtn = document.getElementById('switch-colonia-select-btn');
+
+    if (!sel || !inp || currentSepomexColonias.length === 0) {
+      showManualColoniaInput(false);
+      return;
+    }
+
+    const pref = String(preferredColonia || '').trim();
+    const matchedIdx = pref
+      ? currentSepomexColonias.findIndex(function (c) { return c.toLowerCase() === pref.toLowerCase(); })
+      : -1;
+
+    // If user already typed a custom colonia not in SEPOMEX list, keep manual input visible
+    if (pref && matchedIdx === -1) {
+      inp.value = pref;
+      showManualColoniaInput(false);
+      return;
+    }
+
+    sel.innerHTML = currentSepomexColonias.map(function (c) {
+      return '<option value="' + escapeHtml(c) + '">' + escapeHtml(c) + '</option>';
+    }).join('') + '<option value="__other__">Otra colonia (escribir manualmente)...</option>';
+
+    const chosen = matchedIdx >= 0 ? currentSepomexColonias[matchedIdx] : currentSepomexColonias[0];
+    sel.value = chosen;
+    inp.value = chosen;
+    sel.style.display = '';
+    inp.style.display = 'none';
+    if (switchBtn) switchBtn.style.display = 'none';
+  }
+
+  async function lookupSepomex(cp, preserveCustomColonia) {
+    const cleanCp = String(cp || '').replace(/\D/g, '');
+    const badge = document.getElementById('cp-status-badge');
+    if (cleanCp.length !== 5) {
+      currentSepomexColonias = [];
+      showManualColoniaInput(false);
+      if (badge) {
+        badge.textContent = '';
+        badge.classList.remove('is-muted');
+      }
+      return;
+    }
+
+    const prefix = cleanCp.slice(0, 2);
+    if (badge) {
+      badge.textContent = 'Buscando CP...';
+      badge.classList.add('is-muted');
+    }
+
+    try {
+      if (!sepomexShardCache[prefix]) {
+        const res = await fetch('assets/data/sepomex/' + prefix + '.json');
+        sepomexShardCache[prefix] = res.ok ? await res.json() : {};
+      }
+      const entry = sepomexShardCache[prefix][cleanCp];
+      if (!entry) {
+        currentSepomexColonias = [];
+        showManualColoniaInput(false);
+        if (badge) {
+          badge.textContent = 'Ingresa estado y colonia';
+          badge.classList.add('is-muted');
+        }
+        return;
+      }
+
+      const stateName = entry[0] || '';
+      const municipio = entry[1] || '';
+      const colonias = entry[2] || [];
+
+      const stateEl = document.getElementById('addr-state');
+      const cityEl = document.getElementById('addr-city');
+      if (stateEl && stateName) {
+        stateEl.value = stateName;
+        stateEl.classList.remove('is-invalid');
+      }
+      if (cityEl && municipio) {
+        cityEl.value = municipio;
+        cityEl.classList.remove('is-invalid');
+      }
+
+      const preferred = preserveCustomColonia ? state.address.colonia : '';
+      renderSepomexColonias(colonias, preferred);
+
+      if (badge) {
+        badge.textContent = colonias.length > 1
+          ? ('✓ ' + colonias.length + ' colonias')
+          : '✓ Verificado';
+        badge.classList.remove('is-muted');
+      }
+
+      readAddressFromInputs();
+      saveDraft();
+    } catch (e) {
+      currentSepomexColonias = [];
+      showManualColoniaInput(false);
+      if (badge) badge.textContent = '';
+    }
+  }
+
   function readAddressFromInputs() {
     state.address = {
       fullName: (document.getElementById('addr-name')?.value || '').trim(),
-      phone: (document.getElementById('addr-phone')?.value || '').replace(/\D/g, ''),
       postalCode: (document.getElementById('addr-cp')?.value || '').replace(/\D/g, ''),
       state: (document.getElementById('addr-state')?.value || '').trim(),
       city: (document.getElementById('addr-city')?.value || '').trim(),
-      colonia: (document.getElementById('addr-colonia')?.value || '').trim(),
+      colonia: getSelectedColoniaValue(),
       street: (document.getElementById('addr-street')?.value || '').trim(),
+      extNumber: (document.getElementById('addr-ext')?.value || '').trim(),
+      intNumber: (document.getElementById('addr-int')?.value || '').trim(),
       references: (document.getElementById('addr-ref')?.value || '').trim()
     };
   }
 
   function populateAddressInputs() {
     if (document.getElementById('addr-name')) document.getElementById('addr-name').value = state.address.fullName || '';
-    if (document.getElementById('addr-phone')) document.getElementById('addr-phone').value = state.address.phone || '';
     if (document.getElementById('addr-cp')) document.getElementById('addr-cp').value = state.address.postalCode || '';
     if (document.getElementById('addr-state')) document.getElementById('addr-state').value = state.address.state || '';
     if (document.getElementById('addr-city')) document.getElementById('addr-city').value = state.address.city || '';
     if (document.getElementById('addr-colonia')) document.getElementById('addr-colonia').value = state.address.colonia || '';
     if (document.getElementById('addr-street')) document.getElementById('addr-street').value = state.address.street || '';
+    if (document.getElementById('addr-ext')) document.getElementById('addr-ext').value = state.address.extNumber || '';
+    if (document.getElementById('addr-int')) document.getElementById('addr-int').value = state.address.intNumber || '';
     if (document.getElementById('addr-ref')) document.getElementById('addr-ref').value = state.address.references || '';
+
+    if (state.address.postalCode && state.address.postalCode.length === 5) {
+      lookupSepomex(state.address.postalCode, true);
+    }
+  }
+
+  function setFieldInvalid(id, invalid) {
+    const el = document.getElementById(id);
+    if (el) el.classList.toggle('is-invalid', Boolean(invalid));
   }
 
   function validateAddress() {
     readAddressFromInputs();
     const a = state.address;
-    const phoneValid = a.phone.length === 0 || a.phone.length === 10;
-    const ok = (
-      a.fullName.length >= 2 &&
-      phoneValid &&
-      a.postalCode.length === 5 &&
-      a.state.length > 0 &&
-      a.city.length >= 2 &&
-      a.colonia.length >= 2 &&
-      a.street.length >= 4
-    );
+    const checks = {
+      name: a.fullName.length >= 2,
+      cp: a.postalCode.length === 5,
+      state: a.state.length > 0,
+      city: a.city.length >= 2,
+      colonia: a.colonia.length >= 2,
+      street: a.street.length >= 2,
+      ext: a.extNumber.length >= 1
+    };
+
+    setFieldInvalid('addr-name', !checks.name);
+    setFieldInvalid('addr-cp', !checks.cp);
+    setFieldInvalid('addr-state', !checks.state);
+    setFieldInvalid('addr-city', !checks.city);
+    setFieldInvalid('addr-colonia', !checks.colonia);
+    setFieldInvalid('addr-colonia-select', !checks.colonia);
+    setFieldInvalid('addr-street', !checks.street);
+    setFieldInvalid('addr-ext', !checks.ext);
+
+    const ok = Object.keys(checks).every(function (k) { return checks[k]; });
     const errEl = document.getElementById('address-form-error');
     if (errEl) {
       if (!ok) {
-        if (!phoneValid) {
-          errEl.textContent = 'El teléfono debe tener 10 dígitos si decides proporcionarlo.';
+        if (!checks.cp) {
+          errEl.textContent = 'Ingresa un Código Postal válido de 5 dígitos.';
         } else {
-          errEl.textContent = 'Por favor completa todos los campos obligatorios con datos válidos (CP de 5 dígitos).';
+          errEl.textContent = 'Por favor completa todos los campos obligatorios marcados con *.';
         }
         errEl.style.display = 'block';
       } else {
@@ -246,7 +398,10 @@
   }
 
   function formatFullAddress(a) {
-    return a.street + ', Col. ' + a.colonia + ', CP ' + a.postalCode + ', ' + a.city + ', ' + a.state;
+    const numPart = a.extNumber ? (' #' + a.extNumber) : '';
+    const intPart = a.intNumber ? (', Int. ' + a.intNumber) : '';
+    const refPart = a.references ? (' · Ref: ' + a.references) : '';
+    return a.street + numPart + intPart + ', Col. ' + a.colonia + ', CP ' + a.postalCode + ', ' + a.city + ', ' + a.state + refPart;
   }
 
   function bindCopyButton(btnId, getTextFn, defaultLabel) {
@@ -461,6 +616,47 @@
         saveDraft();
         populateAddressInputs();
         setStage('delivery');
+      });
+    }
+
+    const cpInput = document.getElementById('addr-cp');
+    if (cpInput) {
+      cpInput.addEventListener('input', function () {
+        const digits = cpInput.value.replace(/\D/g, '').slice(0, 5);
+        if (cpInput.value !== digits) cpInput.value = digits;
+        cpInput.classList.remove('is-invalid');
+        if (digits.length === 5) {
+          lookupSepomex(digits, false);
+        } else {
+          const badge = document.getElementById('cp-status-badge');
+          if (badge) badge.textContent = '';
+          currentSepomexColonias = [];
+          showManualColoniaInput(false);
+        }
+      });
+    }
+
+    const coloniaSelect = document.getElementById('addr-colonia-select');
+    const coloniaInput = document.getElementById('addr-colonia');
+    const switchColoniaBtn = document.getElementById('switch-colonia-select-btn');
+    if (coloniaSelect) {
+      coloniaSelect.addEventListener('change', function () {
+        if (coloniaSelect.value === '__other__') {
+          showManualColoniaInput(true);
+          coloniaInput?.focus();
+        } else {
+          if (coloniaInput) coloniaInput.value = coloniaSelect.value;
+          coloniaSelect.classList.remove('is-invalid');
+          readAddressFromInputs();
+          saveDraft();
+        }
+      });
+    }
+    if (switchColoniaBtn) {
+      switchColoniaBtn.addEventListener('click', function () {
+        if (currentSepomexColonias.length > 0) {
+          renderSepomexColonias(currentSepomexColonias, '');
+        }
       });
     }
 
