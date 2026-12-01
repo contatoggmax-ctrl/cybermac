@@ -1231,15 +1231,32 @@ html, body {
 }
 
 /* Stage 3: Payment Method Selector & Security Trust Card */
+.payment-methods-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .payment-method-card {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 14px 16px;
-  border: 2px solid var(--sodimac-blue);
+  gap: 7px;
+  padding: 13px 15px;
+  border: 1.5px solid #D1D5DB;
   border-radius: 6px;
-  background-color: #F4F9FF;
+  background-color: #FFFFFF;
   cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.payment-method-card:hover:not(.is-selected) {
+  border-color: #9CA3AF;
+  background-color: #FAFAFA;
+}
+
+.payment-method-card.is-selected {
+  border: 2px solid var(--sodimac-blue);
+  background-color: #F4F9FF;
 }
 
 .payment-method-top {
@@ -1253,6 +1270,27 @@ html, body {
   display: flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
+}
+
+.payment-method-title-wrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-width: 0;
+}
+
+.payment-instant-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background-color: #E8F5E9;
+  color: var(--sodimac-green);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .payment-method-left input[type="radio"] {
@@ -1261,6 +1299,7 @@ html, body {
   height: 17px;
   margin: 0;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .payment-method-name {
@@ -1271,17 +1310,73 @@ html, body {
 }
 
 .payment-spei-logo {
-  height: 26px;
+  height: 27px;
   width: auto;
   display: block;
+  flex-shrink: 0;
 }
 
 .payment-method-desc {
   margin: 0;
-  font-size: 13px;
+  font-size: 12.5px;
   color: #4A5568;
   line-height: 1.4;
   padding-left: 27px;
+}
+
+/* OXXO Modal Barcode Card */
+.oxxo-barcode-card {
+  background-color: #FFFFFF;
+  border: 1.5px solid #DCE6F2;
+  border-radius: 6px;
+  padding: 10px 14px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.oxxo-barcode-caption {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 7px;
+}
+
+.oxxo-barcode-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFFFF;
+  padding: 3px 4px;
+  min-height: 62px;
+}
+
+.oxxo-barcode-img {
+  display: block;
+  max-width: 100%;
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+}
+
+.oxxo-barcode-fallback svg {
+  display: block;
+  max-width: 100%;
+  height: 62px;
+  width: auto;
+}
+
+.oxxo-cash-pill {
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: #F0F7FF;
+  border: 1px solid #BFDBFE;
+  color: #005AA3;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .security-trust-card {
@@ -1349,7 +1444,7 @@ html, body {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 18px 24px;
+  padding: 14px 20px;
   border-bottom: 1px solid #E5E7EB;
   background-color: #FAFAFA;
   border-radius: 8px 8px 0 0;
@@ -1379,7 +1474,7 @@ html, body {
 }
 
 .spei-modal-body {
-  padding: 22px 24px 24px;
+  padding: 16px 20px 20px;
 }
 
 @media (max-width: 600px) {
@@ -1390,16 +1485,16 @@ html, body {
 
   .spei-modal-panel {
     max-width: 100%;
-    max-height: 90vh;
+    max-height: 92vh;
     border-radius: 14px 14px 0 0;
   }
 
   .spei-modal-header {
-    padding: 16px 18px;
+    padding: 13px 16px;
     border-radius: 14px 14px 0 0;
   }
 
   .spei-modal-body {
-    padding: 18px 18px 24px;
+    padding: 14px 16px 20px;
   }
 }

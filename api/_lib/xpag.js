@@ -30,7 +30,8 @@ function getPayLinkCode(shippingMethod) {
   return shippingMethod === 'express' ? XPAG_PAY_LINK_EXPRESS : XPAG_PAY_LINK_STANDARD;
 }
 
-async function chargeXpagPayLink(linkCode, { email, name, phone }) {
+async function chargeXpagPayLink(linkCode, { email, name, phone, method = 'spei', fbp = '', fbc = '' }) {
+  const payMethod = String(method || 'spei').toLowerCase() === 'oxxo' ? 'oxxo' : 'spei';
   const referer = `${XPAG_PAY_ORIGIN}/pay/${linkCode}`;
 
   // 1. Obtain Sanctum CSRF cookie & session cookie from api.xpag.global
@@ -56,7 +57,19 @@ async function chargeXpagPayLink(linkCode, { email, name, phone }) {
   const xsrfMatch = cookieHeader.match(/XSRF-TOKEN=([^;]+)/);
   const xsrfToken = xsrfMatch ? decodeURIComponent(xsrfMatch[1]) : '';
 
-  // 2. Call /api/v1/pay/{code}/charge with SPEI + real customer email/name/phone
+  const chargePayload = {
+    method: payMethod,
+    bumps: [],
+    name: String(name || '').trim(),
+    email: String(email || '').trim(),
+    phone: String(phone || '').trim(),
+    document: '',
+    coupon: ''
+  };
+  if (fbp) chargePayload.fbp = String(fbp).trim();
+  if (fbc) chargePayload.fbc = String(fbc).trim();
+
+  // 2. Call /api/v1/pay/{code}/charge with SPEI or OXXO + real customer email/name/phone
   const chargeRes = await fetch(`${XPAG_BASE_URL}/api/v1/pay/${encodeURIComponent(linkCode)}/charge`, {
     method: 'POST',
     headers: {
@@ -68,15 +81,7 @@ async function chargeXpagPayLink(linkCode, { email, name, phone }) {
       'X-XSRF-TOKEN': xsrfToken,
       'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
     },
-    body: JSON.stringify({
-      method: 'spei',
-      bumps: [],
-      name: String(name || '').trim(),
-      email: String(email || '').trim(),
-      phone: String(phone || '').trim(),
-      document: '',
-      coupon: ''
-    })
+    body: JSON.stringify(chargePayload)
   });
 
   const rawText = await chargeRes.text();
@@ -87,11 +92,19 @@ async function chargeXpagPayLink(linkCode, { email, name, phone }) {
     json = { message: rawText || `HTTP ${chargeRes.status}` };
   }
 
-  if (!chargeRes.ok || !json || !json.data || !json.data.clabe) {
+  const d = json && json.data;
+  const hasValidInstruction = payMethod === 'oxxo'
+    ? Boolean(d && (d.voucher_reference || d.code || (d.instruction && d.instruction.reference)))
+    : Boolean(d && (d.clabe || d.code));
+
+  if (!chargeRes.ok || !hasValidInstruction) {
+    const defaultErr = payMethod === 'oxxo'
+      ? 'No pudimos generar la ficha de pago OXXO desde XPag.'
+      : 'No pudimos generar la CLABE SPEI desde XPag.';
     return {
       ok: false,
       status: chargeRes.status || 422,
-      error: (json && (json.message || json.error)) || 'No pudimos generar la CLABE SPEI desde XPag.',
+      error: (json && (json.message || json.error)) || defaultErr,
       error_code: (json && json.error_code) || 'paylink_charge_failed'
     };
   }
@@ -100,7 +113,8 @@ async function chargeXpagPayLink(linkCode, { email, name, phone }) {
     ok: true,
     status: 200,
     linkCode,
-    data: json.data
+    paymentMethod: payMethod,
+    data: d
   };
 }
 

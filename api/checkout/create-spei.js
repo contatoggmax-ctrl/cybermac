@@ -36,12 +36,17 @@ module.exports = async function handler(req, res) {
   }
 
   const shippingMethod = body.shippingMethod === 'express' ? 'express' : 'standard';
+  const paymentMethod = String(body.paymentMethod || 'spei').toLowerCase() === 'oxxo' ? 'oxxo' : 'spei';
   const linkCode = getPayLinkCode(shippingMethod);
+  const tracking = body.tracking || {};
 
   const result = await chargeXpagPayLink(linkCode, {
     email,
     name: fullName,
-    phone: phoneDigits
+    phone: phoneDigits,
+    method: paymentMethod,
+    fbp: tracking.fbp || '',
+    fbc: tracking.fbc || ''
   });
 
   if (!result.ok) {
@@ -57,9 +62,9 @@ module.exports = async function handler(req, res) {
   const shippingCost = shippingMethod === 'express' ? 49.99 : 0.00;
   const subtotal = Math.round((amount - shippingCost) * 100) / 100;
 
-  const tracking = body.tracking || {};
   const forwardedFor = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
   saveOrderTrackingContext(d.reference, {
+    paymentMethod,
     email,
     phone: phoneDigits,
     fullName,
@@ -80,15 +85,25 @@ module.exports = async function handler(req, res) {
     userAgent: req.headers['user-agent'] || ''
   });
 
+  const oxxoRef = paymentMethod === 'oxxo'
+    ? String(d.voucher_reference || (d.instruction && d.instruction.reference) || d.code || '').trim()
+    : '';
+  const barcodeUrl = paymentMethod === 'oxxo'
+    ? String(d.barcode || (d.instruction && d.instruction.barcode) || '').trim()
+    : '';
+
   return sendJson(res, 200, {
     ok: true,
     sandbox: false,
+    paymentMethod,
     linkCode,
     external_id: d.reference,
     reference: d.reference,
-    clabe: d.clabe || d.code,
+    clabe: paymentMethod === 'spei' ? (d.clabe || d.code || '') : '',
     bank_name: d.bank || 'FINCO PAY',
     beneficiary: d.beneficiary || 'XPag Global',
+    oxxo_reference: oxxoRef,
+    barcode_url: barcodeUrl,
     amount,
     subtotal,
     shippingCost,

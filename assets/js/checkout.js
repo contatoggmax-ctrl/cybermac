@@ -28,6 +28,7 @@
       references: ''
     },
     shippingMethod: 'standard',
+    paymentMethod: 'spei',
     cartItems: [],
     speiOrder: null,
     pollTimer: null
@@ -80,7 +81,8 @@
       window.sessionStorage.setItem(DRAFT_KEY, JSON.stringify({
         email: state.email,
         address: state.address,
-        shippingMethod: state.shippingMethod
+        shippingMethod: state.shippingMethod,
+        paymentMethod: state.paymentMethod
       }));
     } catch (e) {}
   }
@@ -95,8 +97,80 @@
         if (d.shippingMethod === 'express' || d.shippingMethod === 'standard') {
           state.shippingMethod = d.shippingMethod;
         }
+        if (d.paymentMethod === 'oxxo' || d.paymentMethod === 'spei') {
+          state.paymentMethod = d.paymentMethod;
+        }
       }
     } catch (e) {}
+  }
+
+  function syncPaymentMethodUI() {
+    const isOxxo = state.paymentMethod === 'oxxo';
+    document.querySelectorAll('.payment-method-card').forEach(function (card) {
+      const m = card.getAttribute('data-payment');
+      const match = m === state.paymentMethod;
+      card.classList.toggle('is-selected', match);
+      const radio = card.querySelector('input[type="radio"]');
+      if (radio) radio.checked = match;
+    });
+    const ctaText = isOxxo ? 'Pagar en OXXO' : 'Pagar con SPEI';
+    ['payWithSpeiDesktop', 'payWithSpeiMobile'].forEach(function (id) {
+      const btn = document.getElementById(id);
+      if (btn) btn.textContent = ctaText;
+    });
+  }
+
+  // Code-128B SVG fallback generator if external barcode PNG is blocked
+  const CODE128_PATTERNS = [
+    '11011001100','11001101100','11001100110','10010011000','10010001100','10001001100','10011001000','10011000100',
+    '10001100100','11001001000','11001000100','11000100100','10110011100','10011011100','10011001110','10111001100',
+    '10011101100','10011100110','11001110010','11001011100','11001001110','11011100100','11001110100','11101101110',
+    '11101001100','11100101100','11100100110','11101100100','11100110100','11100110010','11011011000','11011000110',
+    '11000110110','10100011000','10001011000','10001000110','10110001000','10001101000','10001100010','11010001000',
+    '11000101000','11000100010','10110111000','10110001110','10001101110','10111011000','10111000110','10001110110',
+    '11101110110','11010001110','11000101110','11011101000','11011100010','11011101110','11101011000','11101000110',
+    '11100010110','11101101000','11101100010','11100011010','11101111010','11001000010','11110001010','10100110000',
+    '10100001100','10010110000','10010000110','10000101100','10000100110','10110010000','10110000100','10011010000',
+    '10011000010','10000110100','10000110010','11000010010','11001010000','11110111010','11000010100','10001111010',
+    '10100111100','10010111100','10010011110','10111100100','10011110100','10011110010','11110100100','11110010100',
+    '11110010010','11011011110','11011110110','11110110110','10101111000','10100011110','10001011110','10111101000',
+    '10111100010','11110101000','11110100010','10111011110','10111101110','11101011110','11110101110','11010000100',
+    '11010010000','11010011100','1100011101011'
+  ];
+
+  function buildCode128Svg(text) {
+    const clean = String(text || '').replace(/\s+/g, '');
+    if (!clean) return '';
+    const codes = [104]; // Start Code B
+    let checksum = 104;
+    for (let i = 0; i < clean.length; i++) {
+      const val = clean.charCodeAt(i) - 32;
+      if (val < 0 || val > 95) continue;
+      codes.push(val);
+      checksum += val * (i + 1);
+    }
+    codes.push(checksum % 103);
+    codes.push(106); // Stop
+    const bits = codes.map(function (c) { return CODE128_PATTERNS[c] || ''; }).join('');
+    const quiet = 10;
+    const totalW = bits.length + quiet * 2;
+    let rects = '';
+    let i = 0;
+    while (i < bits.length) {
+      if (bits[i] === '1') {
+        let run = 1;
+        while (i + run < bits.length && bits[i + run] === '1') run++;
+        rects += '<rect x="' + (quiet + i) + '" y="0" width="' + run + '" height="54" fill="#111111"/>';
+        i += run;
+      } else {
+        i++;
+      }
+    }
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + totalW + ' 68" role="img" aria-label="Código de barras ' + escapeHtml(clean) + '">' +
+      '<rect width="' + totalW + '" height="68" fill="#FFFFFF"/>' +
+      rects +
+      '<text x="' + (totalW / 2) + '" y="65" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#111111">' + escapeHtml(clean) + '</text>' +
+      '</svg>';
   }
 
   function getTotals() {
@@ -492,8 +566,15 @@
     closeSpeiModal();
 
     const order = state.speiOrder || {};
-    document.getElementById('conf-order-id').textContent = order.reference || order.external_id || 'SPEI-MX';
-    document.getElementById('conf-e2e').textContent = (statusData && statusData.ref) || order.reference || '---';
+    const isOxxo = order.paymentMethod === 'oxxo' || state.paymentMethod === 'oxxo';
+    const subEl = document.getElementById('conf-subtitle');
+    if (subEl) {
+      subEl.textContent = isOxxo
+        ? 'Tu pago en efectivo en OXXO ha sido confirmado exitosamente.'
+        : 'Tu pago vía SPEI ha sido confirmado exitosamente.';
+    }
+    document.getElementById('conf-order-id').textContent = order.reference || order.external_id || (isOxxo ? 'OXXO-MX' : 'SPEI-MX');
+    document.getElementById('conf-e2e').textContent = (statusData && statusData.ref) || order.oxxo_reference || order.reference || '---';
     document.getElementById('conf-email').textContent = state.email;
     document.getElementById('conf-address').textContent = formatFullAddress(state.address);
     document.getElementById('conf-shipping').textContent =
@@ -504,7 +585,7 @@
     if (window.CYBERMAC_META && window.CYBERMAC_META.trackPurchase) {
       const totalItems = state.cartItems.reduce(function (acc, it) { return acc + (Number(it.qty) || 1); }, 0) || 1;
       window.CYBERMAC_META.trackPurchase({
-        eventId: order.reference || order.external_id || ('spei_' + Date.now()),
+        eventId: order.reference || order.external_id || ('pay_' + Date.now()),
         value: Number(order.amount || getTotals().total),
         id: '1428654',
         numItems: totalItems
@@ -515,11 +596,16 @@
 
   async function pollSpeiStatus(isManual) {
     if (!state.speiOrder || !state.speiOrder.reference) return;
-    const msgEl = document.getElementById('manualCheckSpeiMsg');
-    const btnEl = document.getElementById('manualCheckSpeiBtn');
+    const isOxxo = state.speiOrder.paymentMethod === 'oxxo';
+    const msgEl = document.getElementById(isOxxo ? 'manualCheckOxxoMsg' : 'manualCheckSpeiMsg');
+    const btnEl = document.getElementById(isOxxo ? 'manualCheckOxxoBtn' : 'manualCheckSpeiBtn');
+    const defaultBtnLabel = isOxxo
+      ? 'Ya realicé mi pago en OXXO · Verificar estado'
+      : 'Ya realicé mi transferencia · Verificar pago';
+
     if (isManual && btnEl) {
       btnEl.disabled = true;
-      btnEl.textContent = 'Verificando transferencia...';
+      btnEl.textContent = 'Verificando estado del pago...';
     }
     try {
       const url = '/api/checkout/status?link=' +
@@ -532,28 +618,58 @@
         return;
       }
       if (isManual && msgEl) {
-        msgEl.textContent = 'Aún en espera del banco. Esta ventana se actualizará sola en cuanto se acredite tu SPEI.';
+        msgEl.textContent = isOxxo
+          ? 'Aún en espera de confirmación de OXXO. Esta ventana se actualizará automáticamente en cuanto se registre tu pago.'
+          : 'Aún en espera del banco. Esta ventana se actualizará sola en cuanto se acredite tu SPEI.';
         msgEl.style.display = 'block';
       }
     } catch (e) {}
     if (isManual && btnEl) {
       btnEl.disabled = false;
-      btnEl.textContent = 'Ya realicé mi transferencia · Verificar pago';
+      btnEl.textContent = defaultBtnLabel;
     }
   }
 
   async function createSpeiChargeInModal() {
+    const chosenMethod = state.paymentMethod === 'oxxo' ? 'oxxo' : 'spei';
+    const isOxxo = chosenMethod === 'oxxo';
+
+    const modalLogo = document.getElementById('pay-modal-logo');
+    const modalTitle = document.getElementById('spei-modal-title');
+    const loadingTitle = document.getElementById('spei-loading-title');
+    const loadingSub = document.getElementById('spei-loading-subtitle');
+
+    if (modalLogo) {
+      modalLogo.src = isOxxo ? 'assets/icons/oxxo-logo.svg' : 'assets/icons/spei-logo.svg';
+      modalLogo.alt = isOxxo ? 'OXXO' : 'SPEI';
+    }
+    if (modalTitle) {
+      modalTitle.textContent = isOxxo ? 'Ficha de Pago en OXXO' : 'Transferencia Bancaria SPEI';
+    }
+    if (loadingTitle) {
+      loadingTitle.textContent = isOxxo ? 'Generando tu ficha de pago OXXO...' : 'Generando tu CLABE SPEI única...';
+    }
+    if (loadingSub) {
+      loadingSub.textContent = isOxxo
+        ? 'Conectando de forma cifrada con la red OXXO Pay en México'
+        : 'Conexión cifrada con el sistema interbancario de México';
+    }
+
     openSpeiModal();
 
     const loadingEl = document.getElementById('spei-loading');
     const errorEl = document.getElementById('spei-error-box');
-    const instEl = document.getElementById('spei-instructions');
-    const manualMsgEl = document.getElementById('manualCheckSpeiMsg');
+    const speiInstEl = document.getElementById('spei-instructions');
+    const oxxoInstEl = document.getElementById('oxxo-instructions');
+    const manualSpeiMsg = document.getElementById('manualCheckSpeiMsg');
+    const manualOxxoMsg = document.getElementById('manualCheckOxxoMsg');
 
     loadingEl.style.display = 'flex';
     errorEl.style.display = 'none';
-    instEl.style.display = 'none';
-    if (manualMsgEl) manualMsgEl.style.display = 'none';
+    if (speiInstEl) speiInstEl.style.display = 'none';
+    if (oxxoInstEl) oxxoInstEl.style.display = 'none';
+    if (manualSpeiMsg) manualSpeiMsg.style.display = 'none';
+    if (manualOxxoMsg) manualOxxoMsg.style.display = 'none';
 
     if (state.pollTimer) { clearInterval(state.pollTimer); state.pollTimer = null; }
 
@@ -570,6 +686,7 @@
           email: state.email,
           address: state.address,
           shippingMethod: state.shippingMethod,
+          paymentMethod: chosenMethod,
           items: state.cartItems.map(function (it) { return { id: it.id, qty: it.qty }; }),
           tracking: tracking
         })
@@ -580,26 +697,52 @@
         loadingEl.style.display = 'none';
         errorEl.style.display = 'block';
         document.getElementById('spei-error-msg').textContent =
-          (data && data.error) || 'No pudimos generar la transferencia SPEI.';
+          (data && data.error) || (isOxxo ? 'No pudimos generar la ficha OXXO.' : 'No pudimos generar la transferencia SPEI.');
         return;
       }
 
       state.speiOrder = data;
       loadingEl.style.display = 'none';
-      instEl.style.display = 'block';
 
-      document.getElementById('spei-clabe-display').textContent = formatClabe(data.clabe);
-      document.getElementById('spei-amount-display').textContent = formatMxn(data.amount);
-      document.getElementById('spei-bank-display').textContent = data.bank_name || 'FINCO PAY';
-      document.getElementById('spei-beneficiary-display').textContent = data.beneficiary || 'XPag Global';
-      document.getElementById('spei-ref-display').textContent = data.reference || data.external_id;
+      if (data.paymentMethod === 'oxxo') {
+        if (oxxoInstEl) oxxoInstEl.style.display = 'block';
+        const oxxoCode = String(data.oxxo_reference || '').trim();
+        document.getElementById('oxxo-code-display').textContent = formatClabe(oxxoCode);
+        document.getElementById('oxxo-amount-display').textContent = formatMxn(data.amount);
+
+        const bcImg = document.getElementById('oxxo-barcode-img');
+        const bcFallback = document.getElementById('oxxo-barcode-fallback');
+        if (bcFallback) {
+          bcFallback.innerHTML = buildCode128Svg(oxxoCode);
+        }
+        if (bcImg && data.barcode_url) {
+          bcImg.style.display = 'block';
+          if (bcFallback) bcFallback.style.display = 'none';
+          bcImg.onerror = function () {
+            bcImg.style.display = 'none';
+            if (bcFallback) bcFallback.style.display = 'block';
+          };
+          bcImg.src = data.barcode_url;
+        } else {
+          if (bcImg) bcImg.style.display = 'none';
+          if (bcFallback) bcFallback.style.display = 'block';
+        }
+      } else {
+        if (speiInstEl) speiInstEl.style.display = 'block';
+        document.getElementById('spei-clabe-display').textContent = formatClabe(data.clabe);
+        document.getElementById('spei-amount-display').textContent = formatMxn(data.amount);
+        document.getElementById('spei-bank-display').textContent = data.bank_name || 'FINCO PAY';
+        document.getElementById('spei-beneficiary-display').textContent = data.beneficiary || 'XPag Global';
+        document.getElementById('spei-ref-display').textContent = data.reference || data.external_id;
+      }
 
       state.pollTimer = setInterval(pollSpeiStatus, 4000);
     } catch (err) {
       loadingEl.style.display = 'none';
       errorEl.style.display = 'block';
-      document.getElementById('spei-error-msg').textContent =
-        'Error de conexión al generar el pago SPEI. Por favor intenta de nuevo.';
+      document.getElementById('spei-error-msg').textContent = isOxxo
+        ? 'Error de conexión al generar la ficha OXXO. Por favor intenta de nuevo.'
+        : 'Error de conexión al generar el pago SPEI. Por favor intenta de nuevo.';
     }
   }
 
@@ -836,7 +979,18 @@
       }
     });
 
-    // Stage 3 -> Click "Pagar con SPEI" opens Modal and generates CLABE
+    // Stage 3 -> Payment Method Radio Cards (SPEI vs OXXO)
+    document.querySelectorAll('.payment-method-card').forEach(function (card) {
+      card.addEventListener('click', function () {
+        const method = card.getAttribute('data-payment');
+        state.paymentMethod = method === 'oxxo' ? 'oxxo' : 'spei';
+        syncPaymentMethodUI();
+        saveDraft();
+      });
+    });
+    syncPaymentMethodUI();
+
+    // Stage 3 -> Click "Pagar con SPEI" / "Pagar en OXXO" opens Modal and generates fresh code
     ['payWithSpeiDesktop', 'payWithSpeiMobile'].forEach(function (btnId) {
       const btn = document.getElementById(btnId);
       if (btn) {
@@ -861,10 +1015,17 @@
     document.getElementById('manualCheckSpeiBtn')?.addEventListener('click', function () {
       pollSpeiStatus(true);
     });
+    document.getElementById('manualCheckOxxoBtn')?.addEventListener('click', function () {
+      pollSpeiStatus(true);
+    });
 
     bindCopyButton('copy-clabe-btn', function () {
       return state.speiOrder ? String(state.speiOrder.clabe || '').replace(/\s+/g, '') : '';
     }, 'Copiar CLABE');
+
+    bindCopyButton('copy-oxxo-btn', function () {
+      return state.speiOrder ? String(state.speiOrder.oxxo_reference || '').replace(/\s+/g, '') : '';
+    }, 'Copiar código');
 
     bindCopyButton('copy-amount-btn', function () {
       return state.speiOrder ? Number(state.speiOrder.amount).toFixed(2) : '';

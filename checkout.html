@@ -293,33 +293,56 @@
           </div>
 
           <div class="checkout-card">
-            <div class="checkout-card-header" style="margin-bottom:14px;">
+            <div class="checkout-card-header" style="margin-bottom:12px;">
               <h2 class="checkout-card-title">Selecciona tu método de pago</h2>
             </div>
 
-            <label class="payment-method-card" for="pay-method-spei" id="pay-method-spei-card">
-              <div class="payment-method-top">
-                <div class="payment-method-left">
-                  <input type="radio" id="pay-method-spei" name="paymentMethod" value="spei" checked />
-                  <div>
-                    <p class="payment-method-name">Transferencia bancaria SPEI</p>
+            <div class="payment-methods-list" role="radiogroup" aria-label="Métodos de pago">
+              <label class="payment-method-card is-selected" data-payment="spei" for="pay-method-spei" id="pay-method-spei-card">
+                <div class="payment-method-top">
+                  <div class="payment-method-left">
+                    <input type="radio" id="pay-method-spei" name="paymentMethod" value="spei" checked />
+                    <div class="payment-method-title-wrap">
+                      <p class="payment-method-name">Transferencia bancaria SPEI</p>
+                      <span class="payment-instant-pill">Acreditación inmediata</span>
+                    </div>
                   </div>
+                  <img src="assets/icons/spei-logo.svg" alt="SPEI" class="payment-spei-logo" />
                 </div>
-                <img src="assets/icons/spei-logo.svg" alt="SPEI" class="payment-spei-logo" />
-              </div>
-              <p class="payment-method-desc">
-                Paga al instante desde la aplicación o banca en línea de cualquier banco en México. Confirmación automática sin comisiones adicionales.
-              </p>
-              <div class="spei-banks-row" style="margin-bottom:0; padding-left:30px;" aria-label="Bancos compatibles">
-                <span class="spei-bank-pill">BBVA</span>
-                <span class="spei-bank-pill">Banorte</span>
-                <span class="spei-bank-pill">Santander</span>
-                <span class="spei-bank-pill">Citibanamex</span>
-                <span class="spei-bank-pill">Nu México</span>
-                <span class="spei-bank-pill">Banco Azteca</span>
-                <span class="spei-bank-pill">Mercado Pago</span>
-              </div>
-            </label>
+                <p class="payment-method-desc">
+                  Paga al instante desde la app o banca en línea de cualquier banco en México sin comisiones adicionales.
+                </p>
+                <div class="spei-banks-row" style="margin-bottom:0; padding-left:27px;" aria-label="Bancos compatibles">
+                  <span class="spei-bank-pill">BBVA</span>
+                  <span class="spei-bank-pill">Banorte</span>
+                  <span class="spei-bank-pill">Santander</span>
+                  <span class="spei-bank-pill">Citibanamex</span>
+                  <span class="spei-bank-pill">Nu México</span>
+                  <span class="spei-bank-pill">Banco Azteca</span>
+                  <span class="spei-bank-pill">Mercado Pago</span>
+                </div>
+              </label>
+
+              <label class="payment-method-card" data-payment="oxxo" for="pay-method-oxxo" id="pay-method-oxxo-card">
+                <div class="payment-method-top">
+                  <div class="payment-method-left">
+                    <input type="radio" id="pay-method-oxxo" name="paymentMethod" value="oxxo" />
+                    <div class="payment-method-title-wrap">
+                      <p class="payment-method-name">Pago en efectivo en OXXO</p>
+                    </div>
+                  </div>
+                  <img src="assets/icons/oxxo-logo.svg" alt="OXXO" class="payment-spei-logo" />
+                </div>
+                <p class="payment-method-desc">
+                  Genera tu código de barras OXXO Pay y paga en efectivo en cualquiera de las más de 22,000 tiendas OXXO en todo México.
+                </p>
+                <div class="spei-banks-row" style="margin-bottom:0; padding-left:27px;" aria-label="Ventajas OXXO">
+                  <span class="spei-bank-pill">Pago en efectivo</span>
+                  <span class="spei-bank-pill">+22,000 sucursales</span>
+                  <span class="spei-bank-pill">Sin tarjeta ni cuenta bancaria</span>
+                </div>
+              </label>
+            </div>
           </div>
 
           <!-- Card de Seguridad y Protección -->
@@ -328,7 +351,7 @@
             <div>
               <h3 class="security-trust-title">Compra 100% segura y protegida</h3>
               <p class="security-trust-text">
-                Tus datos personales y tu transferencia SPEI se procesan mediante conexión cifrada. Tu pedido queda respaldado por la Garantía de Satisfacción de Cybermac México.
+                Tus datos personales y tu pago vía SPEI u OXXO se procesan mediante conexión cifrada. Tu pedido queda respaldado por la Garantía de Satisfacción de Cybermac México.
               </p>
             </div>
           </div>
@@ -367,11 +390,11 @@
           </svg>
         </div>
         <h1 style="margin:0 0 8px; font-size:24px; color:#343E49;">¡Gracias por tu compra!</h1>
-        <p style="margin:0; font-size:15px; color:#555;">Tu pago vía SPEI ha sido confirmado exitosamente.</p>
+        <p id="conf-subtitle" style="margin:0; font-size:15px; color:#555;">Tu pago ha sido confirmado exitosamente.</p>
 
         <div class="success-details-box">
           <div><strong>Número de pedido:</strong> <span id="conf-order-id">---</span></div>
-          <div><strong>Folio SPEI / Referencia:</strong> <span id="conf-e2e">---</span></div>
+          <div><strong>Folio / Referencia:</strong> <span id="conf-e2e">---</span></div>
           <div><strong>Correo de confirmación:</strong> <span id="conf-email">---</span></div>
           <div><strong>Dirección de envío:</strong> <span id="conf-address">---</span></div>
           <div><strong>Método de envío:</strong> <span id="conf-shipping">---</span></div>
@@ -383,12 +406,12 @@
     </section>
   </main>
 
-  <!-- Modal de Pago SPEI (se abre al hacer clic en Pagar con SPEI, sin cronómetro) -->
+  <!-- Modal de Pago (SPEI / OXXO, sin cronómetro) -->
   <div id="spei-modal-backdrop" class="spei-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="spei-modal-title">
     <div class="spei-modal-panel" data-testid="spei-payment-modal">
       <div class="spei-modal-header">
         <div class="spei-modal-title-group">
-          <img src="assets/icons/spei-logo.svg" alt="SPEI" style="height:26px; width:auto;" />
+          <img id="pay-modal-logo" src="assets/icons/spei-logo.svg" alt="SPEI" style="height:26px; width:auto;" />
           <h2 id="spei-modal-title" style="margin:0; font-size:17px; font-weight:700; color:#343E49;">Transferencia Bancaria SPEI</h2>
         </div>
         <button type="button" id="closeSpeiModalBtn" class="spei-modal-close" aria-label="Cerrar">
@@ -403,8 +426,8 @@
         <!-- Loading State -->
         <div id="spei-loading" class="spei-loading-wrap">
           <div class="spei-spinner" aria-hidden="true"></div>
-          <p style="font-size:15px; font-weight:700; color:#343E49; margin:0 0 4px;">Generando tu CLABE SPEI única...</p>
-          <p style="font-size:12.5px; color:#6B7280; margin:0;">Conexión cifrada con el sistema interbancario de México</p>
+          <p id="spei-loading-title" style="font-size:15px; font-weight:700; color:#343E49; margin:0 0 4px;">Generando tu CLABE SPEI única...</p>
+          <p id="spei-loading-subtitle" style="font-size:12.5px; color:#6B7280; margin:0;">Conexión cifrada con el sistema interbancario de México</p>
         </div>
 
         <!-- Error State -->
@@ -466,6 +489,54 @@
             <li>Abre la app de tu banco y elige <strong>Transferir / SPEI</strong>.</li>
             <li>Pega la <strong>CLABE de 18 dígitos</strong> e ingresa el <strong>monto exacto</strong>.</li>
             <li>Confirma el envío; esta pantalla aprobará tu pedido automáticamente.</li>
+          </ol>
+        </div>
+
+        <!-- Active OXXO Instructions -->
+        <div id="oxxo-instructions" style="display:none;" data-testid="oxxo-instructions">
+          <div class="spei-status-banner">
+            <div><span class="spei-pulse-dot"></span><span>Esperando confirmación de tu pago en OXXO</span></div>
+          </div>
+
+          <div class="oxxo-barcode-card">
+            <div class="oxxo-barcode-caption">Muestra este código de barras al cajero (OXXO Pay)</div>
+            <div class="oxxo-barcode-media">
+              <img id="oxxo-barcode-img" alt="Código de barras OXXO Pay" class="oxxo-barcode-img" data-testid="oxxo-barcode-img" />
+              <div id="oxxo-barcode-fallback" class="oxxo-barcode-fallback" style="display:none;"></div>
+            </div>
+          </div>
+
+          <div class="spei-data-grid">
+            <div class="spei-data-box is-clabe">
+              <div>
+                <div class="spei-data-label">Referencia OXXO Pay (16 dígitos)</div>
+                <div class="spei-data-value" id="oxxo-code-display" data-testid="oxxo-reference-value">---</div>
+              </div>
+              <button type="button" class="copy-btn is-primary" id="copy-oxxo-btn">Copiar código</button>
+            </div>
+
+            <div class="spei-data-box is-inline-row">
+              <div>
+                <div class="spei-data-label">Monto exacto a pagar en caja</div>
+                <div class="spei-data-value" id="oxxo-amount-display" data-testid="oxxo-amount-value">MX$ 0.00</div>
+              </div>
+              <span class="oxxo-cash-pill">Efectivo MXN</span>
+            </div>
+          </div>
+
+          <div class="spei-exact-warning">
+            <strong>Importante:</strong> Paga exactamente el monto indicado arriba y conserva tu ticket impreso como comprobante.
+          </div>
+
+          <button type="button" id="manualCheckOxxoBtn" class="spei-manual-check-btn">
+            Ya realicé mi pago en OXXO · Verificar estado
+          </button>
+          <p id="manualCheckOxxoMsg" class="spei-manual-check-msg" style="display:none;"></p>
+
+          <ol class="spei-steps-list">
+            <li>Acude a cualquier tienda <strong>OXXO</strong> e indica al cajero un pago <strong>OXXO Pay</strong>.</li>
+            <li>Escanea el <strong>código de barras</strong> o dicta los <strong>16 dígitos</strong> de referencia.</li>
+            <li>Paga en efectivo el monto exacto; tu pedido se acreditará automáticamente.</li>
           </ol>
         </div>
       </div>

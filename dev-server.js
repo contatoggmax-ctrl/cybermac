@@ -42,6 +42,7 @@ const MIME_TYPES = {
 
 const API_ROUTES = {
   '/api/checkout/create-spei': require('./api/checkout/create-spei'),
+  '/api/checkout/create-payment': require('./api/checkout/create-payment'),
   '/api/checkout/status': require('./api/checkout/status'),
   '/api/webhooks/xpag': require('./api/webhooks/xpag'),
   '/api/sandbox/simulate': require('./api/sandbox/simulate')
