@@ -125,9 +125,21 @@
                 </div>
                 <input id="addr-cp" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code" class="checkout-input" placeholder="Ej. 06700" required />
               </div>
-              <div class="col-2">
-                <label class="checkout-label" for="addr-state">Estado *</label>
-                <select id="addr-state" class="checkout-select" required>
+              <div class="col-2 state-picker-wrap" id="state-picker-wrap">
+                <label class="checkout-label" for="addr-state-trigger">Estado *</label>
+                <button type="button" id="addr-state-trigger" class="checkout-select state-picker-trigger" aria-haspopup="listbox" aria-expanded="false">
+                  <span id="addr-state-trigger-label" class="is-placeholder">Selecciona un estado</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div id="state-picker-backdrop" class="state-picker-backdrop">
+                  <div id="state-picker-panel" class="state-picker-panel" role="dialog" aria-label="Seleccionar estado">
+                    <div class="state-picker-search-box">
+                      <input type="text" id="state-picker-search" class="state-picker-search-input" placeholder="Buscar estado..." autocomplete="off" />
+                    </div>
+                    <ul id="state-picker-list" class="state-picker-list" role="listbox"></ul>
+                  </div>
+                </div>
+                <select id="addr-state" class="checkout-select" style="display:none;" required>
                   <option value="">Selecciona un estado</option>
                   <option value="Aguascalientes">Aguascalientes</option>
                   <option value="Baja California">Baja California</option>

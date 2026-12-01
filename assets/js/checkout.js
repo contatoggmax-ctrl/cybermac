@@ -298,6 +298,7 @@
       if (stateEl && stateName) {
         stateEl.value = stateName;
         stateEl.classList.remove('is-invalid');
+        syncStatePickerLabel();
       }
       if (cityEl && municipio) {
         cityEl.value = municipio;
@@ -337,10 +338,22 @@
     };
   }
 
+  function syncStatePickerLabel() {
+    const sel = document.getElementById('addr-state');
+    const lbl = document.getElementById('addr-state-trigger-label');
+    const trig = document.getElementById('addr-state-trigger');
+    if (!sel || !lbl) return;
+    const val = (sel.value || '').trim();
+    lbl.textContent = val || 'Selecciona un estado';
+    lbl.classList.toggle('is-placeholder', !val);
+    if (val && trig) trig.classList.remove('is-invalid');
+  }
+
   function populateAddressInputs() {
     if (document.getElementById('addr-name')) document.getElementById('addr-name').value = state.address.fullName || '';
     if (document.getElementById('addr-cp')) document.getElementById('addr-cp').value = state.address.postalCode || '';
     if (document.getElementById('addr-state')) document.getElementById('addr-state').value = state.address.state || '';
+    syncStatePickerLabel();
     if (document.getElementById('addr-city')) document.getElementById('addr-city').value = state.address.city || '';
     if (document.getElementById('addr-colonia')) document.getElementById('addr-colonia').value = state.address.colonia || '';
     if (document.getElementById('addr-street')) document.getElementById('addr-street').value = state.address.street || '';
@@ -374,6 +387,7 @@
     setFieldInvalid('addr-name', !checks.name);
     setFieldInvalid('addr-cp', !checks.cp);
     setFieldInvalid('addr-state', !checks.state);
+    setFieldInvalid('addr-state-trigger', !checks.state);
     setFieldInvalid('addr-city', !checks.city);
     setFieldInvalid('addr-colonia', !checks.colonia);
     setFieldInvalid('addr-colonia-select', !checks.colonia);
@@ -637,6 +651,86 @@
     }
 
     const coloniaSelect = document.getElementById('addr-colonia-select');
+    const stateSelect = document.getElementById('addr-state');
+    const stateTrigger = document.getElementById('addr-state-trigger');
+    const stateBackdrop = document.getElementById('state-picker-backdrop');
+    const stateSearch = document.getElementById('state-picker-search');
+    const stateList = document.getElementById('state-picker-list');
+
+    if (stateSelect && stateTrigger && stateBackdrop && stateList) {
+      const allStates = Array.from(stateSelect.querySelectorAll('option'))
+        .map(function (o) { return o.value; })
+        .filter(Boolean);
+
+      function stripAccents(s) {
+        return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      }
+
+      function renderStateOptions(filterText) {
+        const q = stripAccents(filterText).trim();
+        const cur = stateSelect.value;
+        const filtered = q
+          ? allStates.filter(function (st) { return stripAccents(st).indexOf(q) !== -1; })
+          : allStates;
+
+        stateList.innerHTML = filtered.map(function (st) {
+          const isSel = st === cur;
+          return (
+            '<li class="state-picker-option' + (isSel ? ' is-selected' : '') + '" role="option" data-state="' + escapeHtml(st) + '">' +
+              '<span>' + escapeHtml(st) + '</span>' +
+              (isSel ? '<span>✓</span>' : '') +
+            '</li>'
+          );
+        }).join('');
+      }
+
+      function openStatePicker() {
+        if (stateSearch) stateSearch.value = '';
+        renderStateOptions('');
+        stateBackdrop.classList.add('is-open');
+        stateTrigger.setAttribute('aria-expanded', 'true');
+        setTimeout(function () {
+          if (stateSearch && window.innerWidth > 900) stateSearch.focus();
+        }, 30);
+      }
+
+      function closeStatePicker() {
+        stateBackdrop.classList.remove('is-open');
+        stateTrigger.setAttribute('aria-expanded', 'false');
+      }
+
+      stateTrigger.addEventListener('click', function () {
+        if (stateBackdrop.classList.contains('is-open')) closeStatePicker();
+        else openStatePicker();
+      });
+
+      if (stateSearch) {
+        stateSearch.addEventListener('input', function () {
+          renderStateOptions(stateSearch.value);
+        });
+      }
+
+      stateList.addEventListener('click', function (e) {
+        const opt = e.target.closest('.state-picker-option');
+        if (!opt) return;
+        const chosen = opt.getAttribute('data-state') || '';
+        stateSelect.value = chosen;
+        syncStatePickerLabel();
+        closeStatePicker();
+        readAddressFromInputs();
+        saveDraft();
+      });
+
+      stateBackdrop.addEventListener('click', function (e) {
+        if (e.target === stateBackdrop) closeStatePicker();
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!stateBackdrop.classList.contains('is-open')) return;
+        const wrap = document.getElementById('state-picker-wrap');
+        if (wrap && !wrap.contains(e.target)) closeStatePicker();
+      });
+    }
     const coloniaInput = document.getElementById('addr-colonia');
     const switchColoniaBtn = document.getElementById('switch-colonia-select-btn');
     if (coloniaSelect) {
