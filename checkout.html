@@ -393,21 +393,22 @@
 
       <div class="spei-modal-body">
         <!-- Loading State -->
-        <div id="spei-loading" style="padding:36px 0; text-align:center;">
-          <p style="font-size:16px; font-weight:700; color:#343E49; margin:0 0 6px;">Generando tu CLABE interbancaria...</p>
-          <p style="font-size:13px; color:#666; margin:0;">Conectando con el sistema de pagos SPEI</p>
+        <div id="spei-loading" class="spei-loading-wrap">
+          <div class="spei-spinner" aria-hidden="true"></div>
+          <p style="font-size:15px; font-weight:700; color:#343E49; margin:0 0 4px;">Generando tu CLABE SPEI única...</p>
+          <p style="font-size:12.5px; color:#6B7280; margin:0;">Conexión cifrada con el sistema interbancario de México</p>
         </div>
 
         <!-- Error State -->
-        <div id="spei-error-box" style="display:none; padding:18px; border-radius:6px; background:#FEF2F2; border:1px solid #FECACA;">
-          <p id="spei-error-msg" style="margin:0 0 12px; color:#991B1B; font-weight:700; font-size:14px;"></p>
+        <div id="spei-error-box" style="display:none; padding:16px; border-radius:6px; background:#F8FAFC; border:1px solid #CBD5E1; text-align:center;">
+          <p id="spei-error-msg" style="margin:0 0 12px; color:#343E49; font-weight:700; font-size:13.5px;"></p>
           <button type="button" id="retrySpeiBtn" class="chakra-btn-secondary">Intentar nuevamente</button>
         </div>
 
         <!-- Active SPEI Instructions -->
         <div id="spei-instructions" style="display:none;">
           <div class="spei-status-banner">
-            <div><span class="spei-pulse-dot"></span>Esperando confirmación de tu transferencia</div>
+            <div><span class="spei-pulse-dot"></span><span id="spei-live-status-text">Esperando confirmación de tu transferencia</span></div>
           </div>
 
           <div class="spei-data-grid">
@@ -419,7 +420,7 @@
               <button type="button" class="copy-btn is-primary" id="copy-clabe-btn">Copiar CLABE</button>
             </div>
 
-            <div class="spei-data-box">
+            <div class="spei-data-box is-inline-row">
               <div>
                 <div class="spei-data-label">Monto exacto a transferir</div>
                 <div class="spei-data-value" id="spei-amount-display" data-testid="spei-amount-value">MX$ 0.00</div>
@@ -427,38 +428,36 @@
               <button type="button" class="copy-btn" id="copy-amount-btn">Copiar monto</button>
             </div>
 
-            <div class="spei-data-box">
-              <div>
-                <div class="spei-data-label">Banco destino</div>
-                <div class="spei-data-value" id="spei-bank-display">FINCO PAY</div>
+            <div class="spei-meta-two-col">
+              <div class="spei-data-box is-compact">
+                <div>
+                  <div class="spei-data-label">Banco destino</div>
+                  <div class="spei-data-value is-sm" id="spei-bank-display">FINCO PAY</div>
+                </div>
+              </div>
+              <div class="spei-data-box is-compact">
+                <div>
+                  <div class="spei-data-label">Beneficiario</div>
+                  <div class="spei-data-value is-sm" id="spei-beneficiary-display">XPag Global</div>
+                </div>
               </div>
             </div>
-
-            <div class="spei-data-box">
-              <div>
-                <div class="spei-data-label">Beneficiario</div>
-                <div class="spei-data-value" id="spei-beneficiary-display">XPag Global</div>
-              </div>
-            </div>
-
-            <div class="spei-data-box">
-              <div>
-                <div class="spei-data-label">Referencia</div>
-                <div class="spei-data-value" id="spei-ref-display">---</div>
-              </div>
-              <button type="button" class="copy-btn" id="copy-ref-btn">Copiar</button>
-            </div>
+            <span id="spei-ref-display" style="display:none;">---</span>
           </div>
 
           <div class="spei-exact-warning">
-            <strong>Importante:</strong> Transfiere el <strong>monto exacto</strong> indicado arriba para que tu pago se acredite de forma automática.
+            <strong>Importante:</strong> Transfiere el <strong>monto exacto</strong> indicado arriba para que tu pago se acredite al instante.
           </div>
 
-          <h4 style="margin:0 0 8px; font-size:14px; color:#343E49;">Instrucciones para pagar</h4>
+          <button type="button" id="manualCheckSpeiBtn" class="spei-manual-check-btn">
+            Ya realicé mi transferencia · Verificar pago
+          </button>
+          <p id="manualCheckSpeiMsg" class="spei-manual-check-msg" style="display:none;"></p>
+
           <ol class="spei-steps-list">
-            <li>Ingresa a la aplicación o banca en línea de tu banco y selecciona <strong>Transferir / SPEI</strong>.</li>
-            <li>Pega la <strong>CLABE de 18 dígitos</strong> y verifica el banco destino.</li>
-            <li>Ingresa el monto exacto y confirma. Esta ventana se actualizará automáticamente al recibir tu pago.</li>
+            <li>Abre la app de tu banco y elige <strong>Transferir / SPEI</strong>.</li>
+            <li>Pega la <strong>CLABE de 18 dígitos</strong> e ingresa el <strong>monto exacto</strong>.</li>
+            <li>Confirma el envío; esta pantalla aprobará tu pedido automáticamente.</li>
           </ol>
         </div>
       </div>

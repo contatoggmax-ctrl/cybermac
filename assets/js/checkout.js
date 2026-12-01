@@ -488,8 +488,14 @@
     setStage('confirmed');
   }
 
-  async function pollSpeiStatus() {
+  async function pollSpeiStatus(isManual) {
     if (!state.speiOrder || !state.speiOrder.reference) return;
+    const msgEl = document.getElementById('manualCheckSpeiMsg');
+    const btnEl = document.getElementById('manualCheckSpeiBtn');
+    if (isManual && btnEl) {
+      btnEl.disabled = true;
+      btnEl.textContent = 'Verificando transferencia...';
+    }
     try {
       const url = '/api/checkout/status?link=' +
         encodeURIComponent(state.speiOrder.linkCode || '') +
@@ -498,8 +504,17 @@
       const data = await res.json();
       if (data && data.ok && (data.paid === true || data.status === 'confirmed')) {
         showConfirmedScreen(data);
+        return;
+      }
+      if (isManual && msgEl) {
+        msgEl.textContent = 'Aún en espera del banco. Esta ventana se actualizará sola en cuanto se acredite tu SPEI.';
+        msgEl.style.display = 'block';
       }
     } catch (e) {}
+    if (isManual && btnEl) {
+      btnEl.disabled = false;
+      btnEl.textContent = 'Ya realicé mi transferencia · Verificar pago';
+    }
   }
 
   async function createSpeiChargeInModal() {
@@ -508,10 +523,12 @@
     const loadingEl = document.getElementById('spei-loading');
     const errorEl = document.getElementById('spei-error-box');
     const instEl = document.getElementById('spei-instructions');
+    const manualMsgEl = document.getElementById('manualCheckSpeiMsg');
 
-    loadingEl.style.display = 'block';
+    loadingEl.style.display = 'flex';
     errorEl.style.display = 'none';
     instEl.style.display = 'none';
+    if (manualMsgEl) manualMsgEl.style.display = 'none';
 
     if (state.pollTimer) { clearInterval(state.pollTimer); state.pollTimer = null; }
 
@@ -816,6 +833,9 @@
     });
 
     document.getElementById('retrySpeiBtn')?.addEventListener('click', createSpeiChargeInModal);
+    document.getElementById('manualCheckSpeiBtn')?.addEventListener('click', function () {
+      pollSpeiStatus(true);
+    });
 
     bindCopyButton('copy-clabe-btn', function () {
       return state.speiOrder ? String(state.speiOrder.clabe || '').replace(/\s+/g, '') : '';
